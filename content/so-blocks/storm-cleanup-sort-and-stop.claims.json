@@ -1,0 +1,346 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "stm_grapple_spec",
+      "object": "GARVEE 48 in. Economy Root Grapple (PHO_155TBLQL)",
+      "judgment": "The 48 in. Economy Root Grapple is an SSQA quick-tach root grapple bucket built around a single 3,000 PSI cylinder.",
+      "quote": "Garvee Attachments 48in Economy Skid Steer Root Grapple Bucket Attachment, 3/8in Thick Steel Frame, Quick Tach Mounting System",
+      "conditions": [
+        {
+          "key": "mount",
+          "value": "SSQA quick-tach",
+          "quote": "Quick Tach Mounting System"
+        },
+        {
+          "key": "width",
+          "value": "48 in.",
+          "quote": "48in"
+        },
+        {
+          "key": "cylinder",
+          "value": "single 3,000 PSI",
+          "quote": "a single 3,000 PSI cylinder"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gaomon-attachments-48in-economy-skid-pho-155tblql",
+        "quote": "Garvee Attachments 48in Economy Skid Steer Root Grapple Bucket Attachment, 3/8in Thick Steel Frame, Quick Tach Mounting System"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_grapple_limit",
+      "object": "GARVEE 48 in. Economy Root Grapple (PHO_155TBLQL)",
+      "judgment": "GARVEE's listing says the Economy Root Grapple is not intended for heavier-duty commercial-grade work and cannot dig or pull trees or rocks from the ground.",
+      "quote": "This grapple is NOT intended for heavier-duty, commercial-grade work. It cannot dig or pull trees or rocks from the ground.",
+      "conditions": [
+        {
+          "key": "duty",
+          "value": "not for heavier-duty commercial-grade work",
+          "quote": "NOT intended for heavier-duty, commercial-grade work"
+        },
+        {
+          "key": "pull_trees_or_rocks",
+          "value": "false",
+          "quote": "cannot dig or pull trees or rocks from the ground"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gaomon-attachments-48in-economy-skid-pho-155tblql",
+        "quote": "This grapple is NOT intended for heavier-duty, commercial-grade work. It cannot dig or pull trees or rocks from the ground."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_tongs",
+      "object": "GARVEE 28 in. 4-Claw Log Lifting Tongs (PHO_0ZJ3Q0XK)",
+      "judgment": "The 28 in. 4-claw log lifting tongs list a 32 in. maximum opening, 5,500 lb static capacity and 4,409 lb dynamic capacity.",
+      "quote": "Garvee 28\" 4-Claw Log Lifting Tongs, 5500 lb Static / 4409 lb Dynamic Steel Log Grapple with 32\" Opening for Tractor, ATV, Skid Steer & Forestry",
+      "conditions": [
+        {
+          "key": "max_opening",
+          "value": "32 in.",
+          "quote": "32\" Opening"
+        },
+        {
+          "key": "static_capacity",
+          "value": "5,500 lb",
+          "quote": "5500 lb Static"
+        },
+        {
+          "key": "dynamic_capacity",
+          "value": "4,409 lb",
+          "quote": "4409 lb Dynamic"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3",
+        "quote": "Garvee 28\" 4-Claw Log Lifting Tongs, 5500 lb Static / 4409 lb Dynamic Steel Log Grapple with 32\" Opening for Tractor, ATV, Skid Steer & Forestry"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_fork42",
+      "object": "GARVEE 42 in. Clamp-On Debris Forks (PAU_0HLGU4QH)",
+      "judgment": "The 42 in. clamp-on debris fork set is listed to fit 42–48 in. buckets, with a 2,500 lb weight capacity and five tines.",
+      "quote": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets",
+      "conditions": [
+        {
+          "key": "bucket_width",
+          "value": "42–48 in",
+          "quote": "Fits 42-48\" Buckets"
+        },
+        {
+          "key": "load_capacity",
+          "value": "2,500 lb",
+          "quote": "2500 lb"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh",
+        "quote": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_fork58",
+      "object": "GARVEE 58 in. Clamp-On Debris Forks (PHO_102RBO90)",
+      "judgment": "The 58 in. clamp-on debris fork set is designed for 60 in. tractor buckets, with a 4,000 lb load capacity and six steel tines.",
+      "quote": "Garvee 58\" Clamp-On Debris Forks for 60\" Tractor Buckets, 4000 LB Heavy-Duty 6-Tine Steel Attachment for Brush, Logs, Hay & Farm Cleanup",
+      "conditions": [
+        {
+          "key": "bucket_width",
+          "value": "60 in",
+          "quote": "for 60\" Tractor Buckets"
+        },
+        {
+          "key": "load_capacity",
+          "value": "4,000 lb",
+          "quote": "4000 LB"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-clamp-debris-forks-pho-102rbo90",
+        "quote": "Garvee 58\" Clamp-On Debris Forks for 60\" Tractor Buckets, 4000 LB Heavy-Duty 6-Tine Steel Attachment for Brush, Logs, Hay & Farm Cleanup"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_osha_10ft",
+      "object": "tree trimming and removal near power lines",
+      "judgment": "OSHA says all tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers.",
+      "quote": "All tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers.",
+      "conditions": [
+        {
+          "key": "distance_from_power_line",
+          "value": "10 ft",
+          "quote": "within ten feet of a power line"
+        },
+        {
+          "key": "worker",
+          "value": "trained and experienced line-clearance tree trimmers",
+          "quote": "trained and experienced line-clearance tree trimmers"
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/sites/default/files/tree_trimming_safety.pdf",
+        "quote": "All tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_aces_live",
+      "object": "fallen power lines after a storm",
+      "judgment": "Alabama Extension says to treat all fallen power lines as live, because an outage does not mean the line is de-energized.",
+      "quote": "Treat all fallen power lines as live. Just because your power is out does not mean the line is not energized.",
+      "conditions": [
+        {
+          "key": "line_state",
+          "value": "live",
+          "quote": "Treat all fallen power lines as live"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://www.aces.edu/blog/topics/disaster-home-family/restoring-storm-ravaged-trees-post-storm-landscape-safety/",
+        "quote": "Treat all fallen power lines as live. Just because your power is out does not mean the line is not energized."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_aces_never",
+      "object": "branches or trees on utility lines",
+      "judgment": "Never attempt to remove branches or trees from utility lines.",
+      "quote": "Never attempt to remove branches or trees from utility lines.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://www.aces.edu/blog/topics/disaster-home-family/restoring-storm-ravaged-trees-post-storm-landscape-safety/",
+        "quote": "Never attempt to remove branches or trees from utility lines."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_aces_hung",
+      "object": "hung trees",
+      "judgment": "Alabama Extension says to avoid working on large trees leaning or hanging on other trees or structures; those trees require heavy equipment to remove safely.",
+      "quote": "Avoid working on large trees leaning or hanging on other trees or structures (figure 16). These trees require heavy equipment to ensure they are removed safely.",
+      "conditions": [
+        {
+          "key": "tree_state",
+          "value": "leaning or hanging on other trees or structures",
+          "quote": "leaning or hanging on other trees or structures"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://www.aces.edu/blog/topics/disaster-home-family/restoring-storm-ravaged-trees-post-storm-landscape-safety/",
+        "quote": "Avoid working on large trees leaning or hanging on other trees or structures (figure 16). These trees require heavy equipment to ensure they are removed safely."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_uconn_stress",
+      "object": "downed trees under stress",
+      "judgment": "Even a downed tree or limb that appears stable is subject to unnatural stresses and tensions; if you are not familiar with those conditions, do not cut it yourself.",
+      "quote": "Remember that even if a downed tree or limb appears stable, it will be subject to many unnatural stresses and tensions. If you are not familiar with these conditions, do not attempt to cut the tree or limb yourself.",
+      "conditions": [
+        {
+          "key": "familiarity_with_conditions",
+          "value": "not familiar",
+          "quote": "If you are not familiar with these conditions"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.uconn.edu/2020/08/07/dealing-with-wind-and-storm-damaged-trees/",
+        "quote": "Remember that even if a downed tree or limb appears stable, it will be subject to many unnatural stresses and tensions. If you are not familiar with these conditions, do not attempt to cut the tree or limb yourself."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_mu_strain",
+      "object": "twisted and bent storm trees",
+      "judgment": "Branches and trees that are twisted and bent are usually under tremendous strain that is undetectable to the untrained eye.",
+      "quote": "Branches and trees that are twisted and bent are usually under tremendous strain that is undetectable to the untrained eye.",
+      "conditions": [
+        {
+          "key": "tree_condition",
+          "value": "twisted and bent",
+          "quote": "twisted and bent"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g6867",
+        "quote": "Branches and trees that are twisted and bent are usually under tremendous strain that is undetectable to the untrained eye."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_mu_6in",
+      "object": "bent trees and branches over 6 inches",
+      "judgment": "Missouri Extension says bent trees and branches larger than 6 inches in diameter should be removed by someone with more experience than the weekend woodcutter.",
+      "quote": "For safety's sake, bent trees and branches larger than 6 inches in diameter should be removed by someone with more experience than the weekend woodcutter.",
+      "conditions": [
+        {
+          "key": "diameter",
+          "value": "> 6 in",
+          "quote": "larger than 6 inches in diameter"
+        },
+        {
+          "key": "tree_condition",
+          "value": "bent",
+          "quote": "bent trees and branches"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g6867",
+        "quote": "For safety's sake, bent trees and branches larger than 6 inches in diameter should be removed by someone with more experience than the weekend woodcutter."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_mu_stack",
+      "object": "stacking firewood",
+      "judgment": "Stack cordwood in a sunny spot where wind can move freely through the stack, and cover it against rain and snow where practical.",
+      "quote": "Stack cord wood in a sunny spot where the wind can move freely through the stack. If it is practical to do so, cover the wood pile to protect it from rain and snow.",
+      "conditions": [
+        {
+          "key": "location",
+          "value": "sunny spot with free airflow",
+          "quote": "a sunny spot where the wind can move freely through the stack"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g5451",
+        "quote": "Stack cord wood in a sunny spot where the wind can move freely through the stack. If it is practical to do so, cover the wood pile to protect it from rain and snow."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stm_mu_length",
+      "object": "cutting firewood logs",
+      "judgment": "Logs should be cut in multiples of the desired final length.",
+      "quote": "Logs should be cut in multiples of the desired final length.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g5451",
+        "quote": "Logs should be cut in multiples of the desired final length."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    }
+  ]
+}

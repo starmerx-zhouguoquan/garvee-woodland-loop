@@ -1,0 +1,389 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "logs_g1_28_ratings",
+      "object": "GARVEE 28″ 4-Claw Log Lifting Tongs (PHO_0ZJ3Q0XK)",
+      "judgment": "The 28 in. four-claw lifting tongs list a 5,500 lb static load, a 4,409 lb dynamic load, a 32 in. maximum opening, a 28 in. maximum log diameter and 10 mm steel.",
+      "quote": "Static Load Capacity 5500 pounds Dynamic Load Capacity 4409 pounds Maximum Opening 32 inches",
+      "conditions": [
+        {
+          "key": "static_load",
+          "value": "5,500 lb",
+          "quote": "Static Load Capacity 5500 pounds"
+        },
+        {
+          "key": "dynamic_load",
+          "value": "4,409 lb",
+          "quote": "Dynamic Load Capacity 4409 pounds"
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "28 in",
+          "quote": "Maximum Log Diameter 28\""
+        },
+        {
+          "key": "steel_thickness",
+          "value": "10 mm",
+          "quote": "Steel Thickness 10mm"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3",
+        "quote": "Static Load Capacity 5500 pounds Dynamic Load Capacity 4409 pounds Maximum Opening 32 inches"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE product page fetched 16 Dec 2026; price and stock match catalog.json."
+      }
+    },
+    {
+      "id": "logs_g1_36_ratings",
+      "object": "GARVEE 36\" 4-Claw Log Lifting Tongs (PHO_0ZJ3HK1R)",
+      "judgment": "The 36 in. four-claw lifting tongs list a 5,500 lb static load, a 4,409 lb dynamic load, a 36 in. maximum opening and 10 mm steel; no separate maximum log diameter is listed.",
+      "quote": "Static Load Capacity 5500 pounds Dynamic Load Capacity 4409 pounds Maximum Opening 36 inches",
+      "conditions": [
+        {
+          "key": "static_load",
+          "value": "5,500 lb",
+          "quote": "Static Load Capacity 5500 pounds"
+        },
+        {
+          "key": "dynamic_load",
+          "value": "4,409 lb",
+          "quote": "Dynamic Load Capacity 4409 pounds"
+        },
+        {
+          "key": "max_opening",
+          "value": "36 in",
+          "quote": "Maximum Opening 36 inches"
+        },
+        {
+          "key": "steel_thickness",
+          "value": "10 mm",
+          "quote": "Steel Thickness 10mm"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3-sold-out-1",
+        "quote": "Static Load Capacity 5500 pounds Dynamic Load Capacity 4409 pounds Maximum Opening 36 inches"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE product page fetched 16 Dec 2026; page showed In Stock despite the URL slug."
+      }
+    },
+    {
+      "id": "logs_g1_only_two",
+      "object": "GARVEE logs-stage lifting tongs catalogue",
+      "judgment": "In catalog.json's logs-stage 'Log tongs & hooks' family (51 listings), only the 28 in. and 36 in. 10 mm four-claw tongs carry both a Static Load Capacity and a Dynamic Load Capacity field.",
+      "quote": "\"name\": \"Static Load Capacity\"",
+      "conditions": [
+        {
+          "key": "family_size",
+          "value": "51 log tongs & hooks listings",
+          "quote": "\"family\": \"Log tongs & hooks\""
+        },
+        {
+          "key": "dynamic_field",
+          "value": "present only on the two 10 mm four-claw models",
+          "quote": "\"name\": \"Dynamic Load Capacity\""
+        }
+      ],
+      "source": {
+        "type": "editor",
+        "path": "catalog.json",
+        "quote": "\"name\": \"Static Load Capacity\""
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Counted directly in catalog.json on 16 Dec 2026; a catalogue audit, not an independent test."
+      }
+    },
+    {
+      "id": "logs_g1_pls_single",
+      "object": "GARVEE 28\" Log Lifting Tongs (PLS_33QDRBY8)",
+      "judgment": "The orange 28 in. lifting tongs list a 32 in. maximum log diameter, a single 2,500 lb maximum load capacity, four serrated claws and 8 mm alloy steel; no separate static or dynamic rating is listed.",
+      "quote": "Maximum Log Diameter 32\" Maximum Load Capacity 2500 lbs",
+      "conditions": [
+        {
+          "key": "max_log_diameter",
+          "value": "32 in",
+          "quote": "Maximum Log Diameter 32\""
+        },
+        {
+          "key": "max_load",
+          "value": "2,500 lb (single figure)",
+          "quote": "Maximum Load Capacity 2500 lbs"
+        },
+        {
+          "key": "claws",
+          "value": "4 serrated claw hooks",
+          "quote": "4 Serrated Claw Hooks"
+        },
+        {
+          "key": "steel_thickness",
+          "value": "8 mm",
+          "quote": "Steel Thickness 8 mm"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-28-log-lifting-tongs-2500lbs-4-claw-orange-pls-33qdrby8",
+        "quote": "Maximum Log Diameter 32\" Maximum Load Capacity 2500 lbs"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_ppg_single",
+      "object": "GARVEE Heavy-Duty Log Lifting Tongs 32in 4 Claw (PPG_33NQXTKM)",
+      "judgment": "The 32 in. four-claw tongs list a 3,400 lb maximum weight capacity and a 33.5 in. maximum jaw opening, with no separate static or dynamic rating.",
+      "quote": "Weight Capacity Max. 3400 lbs (1542 kg) Max Jaw Opening 33.5 inches",
+      "conditions": [
+        {
+          "key": "max_weight_capacity",
+          "value": "3,400 lb (single figure)",
+          "quote": "Weight Capacity Max. 3400 lbs (1542 kg)"
+        },
+        {
+          "key": "max_jaw_opening",
+          "value": "33.5 in",
+          "quote": "Max Jaw Opening 33.5 inches"
+        },
+        {
+          "key": "claws",
+          "value": "4-claw serrated design",
+          "quote": "4-Claw Serrated Design"
+        },
+        {
+          "key": "thickness",
+          "value": "8 mm",
+          "quote": "Material Thickness 8 mm"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-heavy-duty-log-lifting-tongs-ppg-33nqxtkm",
+        "quote": "Weight Capacity Max. 3400 lbs (1542 kg) Max Jaw Opening 33.5 inches"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_psu_mud",
+      "object": "tractor overturn risk on soft ground",
+      "judgment": "Soft, muddy soil can increase the loading on a tractor and contribute to an overturn.",
+      "quote": "Soft, muddy soil can increase the loading on the tractor and contribute to the overturn as well.",
+      "conditions": [
+        {
+          "key": "ground",
+          "value": "soft, muddy soil",
+          "quote": "Soft, muddy soil"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/tractors-in-the-woods",
+        "quote": "Soft, muddy soil can increase the loading on the tractor and contribute to the overturn as well."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_psu_fatal",
+      "object": "farm tractor overturns while dragging logs",
+      "judgment": "Penn State Extension records that over 50% of fatal incidents in Pennsylvania involved farm tractors overturning from dragging or pulling trees, logs and limbs.",
+      "quote": "over 50% of the fatal incidents in Pennsylvania involved farm tractors overturning from dragging or pulling trees, logs, and limbs.",
+      "conditions": [
+        {
+          "key": "activity",
+          "value": "dragging or pulling trees, logs, and limbs",
+          "quote": "from dragging or pulling trees, logs, and limbs"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/tractors-in-the-woods",
+        "quote": "over 50% of the fatal incidents in Pennsylvania involved farm tractors overturning from dragging or pulling trees, logs, and limbs."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_psu_slope",
+      "object": "skid steer rollover on slopes",
+      "judgment": "A skid steer rollover can occur anytime the machine is operated on steep slopes or uneven terrain.",
+      "quote": "A rollover can occur anytime the machine is being operated on steep slopes or uneven terrain.",
+      "conditions": [
+        {
+          "key": "terrain",
+          "value": "steep slopes or uneven terrain",
+          "quote": "steep slopes or uneven terrain"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/skid-steer-safety-for-farm-and-landscape",
+        "quote": "A rollover can occur anytime the machine is being operated on steep slopes or uneven terrain."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_psu_raised",
+      "object": "skid steer stability with a raised load",
+      "judgment": "Skid steers can become unstable when a heavy load in the loader bucket is raised high.",
+      "quote": "Skid steers can be unstable when combined with a heavy load in the loader bucket raised high.",
+      "conditions": [
+        {
+          "key": "load_height",
+          "value": "bucket raised high with a heavy load",
+          "quote": "heavy load in the loader bucket raised high"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/skid-steer-safety-for-farm-and-landscape",
+        "quote": "Skid steers can be unstable when combined with a heavy load in the loader bucket raised high."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_osu_low",
+      "object": "tractor loader carrying loads on an incline",
+      "judgment": "Keep the loader low while carrying loads or driving on an incline.",
+      "quote": "Keep the loader low while carrying loads and/or while driving on an incline.",
+      "conditions": [
+        {
+          "key": "operation",
+          "value": "carrying loads and/or driving on an incline",
+          "quote": "while carrying loads and/or while driving on an incline"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://ohioline.osu.edu/factsheet/aex-892280",
+        "quote": "Keep the loader low while carrying loads and/or while driving on an incline."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_uk_tractors",
+      "object": "farm tractors used to drag logs in woodland",
+      "judgment": "Most farm tractors are not designed to work in rugged terrain or to pull heavy loads where the load can hang.",
+      "quote": "most farm tractors are not designed to work in rugged terrain, nor are they designed to pull heavy loads under conditions where the load can hang",
+      "conditions": [
+        {
+          "key": "machine",
+          "value": "farm tractors",
+          "quote": "most farm tractors"
+        },
+        {
+          "key": "load_condition",
+          "value": "load can hang",
+          "quote": "where the load can hang"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://kywoodlandsmagazine.mgcafe.uky.edu/sites/kywoodlandsmagazine.ca.uky.edu/files/moving_logs.pdf",
+        "quote": "most farm tractors are not designed to work in rugged terrain, nor are they designed to pull heavy loads under conditions where the load can hang"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "University of Kentucky Cooperative Extension, Kentucky Woodlands Magazine Vol. 8 Issue 2, Jeff Stringer."
+      }
+    },
+    {
+      "id": "logs_g1_uk_winch",
+      "object": "skidding winch operation",
+      "judgment": "A skidding winch lets the operator stand to the side while its cable reaches locations that are unsafe for the tractor.",
+      "quote": "the operator standing to the side, making this a very safe operation.",
+      "conditions": [
+        {
+          "key": "reach_advantage",
+          "value": "cable reaches difficult locations that are unsafe for the tractor",
+          "quote": "These winches have the advantage of using the cable to reach difficult locations that are unsafe for the tractor"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://kywoodlandsmagazine.mgcafe.uky.edu/sites/kywoodlandsmagazine.ca.uky.edu/files/moving_logs.pdf",
+        "quote": "the operator standing to the side, making this a very safe operation."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g1_rig_defs",
+      "object": "static and dynamic loads",
+      "judgment": "In rigging terms, static loads are stationary forces acting on a load, while dynamic loads are forces acting on a load in motion.",
+      "quote": "Static Loads: Stationary (non-moving) forces acting on a load. Dynamic Loads: Forces acting on a load that is in motion.",
+      "conditions": [],
+      "source": {
+        "type": "editor",
+        "url": "https://www.rigging.com/the-insidious-threat-shock-loads-in-rigging-operations.html",
+        "quote": "Static Loads: Stationary (non-moving) forces acting on a load. Dynamic Loads: Forces acting on a load that is in motion.",
+        "publisher": "Rigging.com (Toolwell) education article"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Industry education article, not a standards body; definitions align with the general rigging usage."
+      }
+    },
+    {
+      "id": "logs_g1_debris_scope",
+      "object": "GARVEE clamp-on debris forks catalogue fields",
+      "judgment": "GARVEE's clamp-on debris forks sit in the clear-stage 'Debris forks' family; their catalogue spec fields give load capacity and bucket fit, with no slope or gradient rating.",
+      "quote": "\"family\": \"Debris forks\"",
+      "conditions": [
+        {
+          "key": "stage",
+          "value": "clear",
+          "quote": "\"stage\": \"clear\""
+        },
+        {
+          "key": "spec_example",
+          "value": "maximum weight capacity in pounds",
+          "quote": "\"name\": \"Maximum Weight Capacity\""
+        }
+      ],
+      "source": {
+        "type": "editor",
+        "path": "catalog.json",
+        "quote": "\"family\": \"Debris forks\""
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Field audit of catalog.json on 16 Dec 2026. Absence of a slope field describes the dataset; it is not a slope rating."
+      }
+    }
+  ]
+}

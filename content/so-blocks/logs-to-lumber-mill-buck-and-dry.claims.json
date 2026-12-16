@@ -1,0 +1,442 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "logs_g3_cant_hook",
+      "object": "GARVEE 60″ Steel Cant Hook (PHO_0ZJ84PP4)",
+      "judgment": "The 60 in. steel cant hook lists a 60 in. handle, carbon steel, a 14 lb item weight and a 'Weight Limit 35 Pounds' whose meaning the listing does not explain.",
+      "quote": "Handle Length 60 inches Weight Limit 35 Pounds Item Weight 14 pounds",
+      "conditions": [
+        {
+          "key": "handle_length",
+          "value": "60 in",
+          "quote": "Handle Length 60 inches"
+        },
+        {
+          "key": "weight_limit_as_printed",
+          "value": "35 lb, meaning unexplained",
+          "quote": "Weight Limit 35 Pounds"
+        },
+        {
+          "key": "item_weight",
+          "value": "14 lb",
+          "quote": "Item Weight 14 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-wood-peavey-log-turner-tool-pho-0zj84pp4",
+        "quote": "Handle Length 60 inches Weight Limit 35 Pounds Item Weight 14 pounds"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Live GARVEE page fetched 16 Dec 2026; In Stock."
+      }
+    },
+    {
+      "id": "logs_g3_rail9",
+      "object": "GARVEE 9 ft Rail Mill Guide System (PHO_12AI01SC)",
+      "judgment": "The 9 ft aluminum rail mill guide system includes one rail with three crossbar kits and lists 15.29 lb; no maximum log length, stroke or kerf is listed.",
+      "quote": "Size 9FT Item Weight 15.29 pounds Material Aluminum Package Includes 1 x Rail Mill Guide System with 3 Crossbar Kits",
+      "conditions": [
+        {
+          "key": "rail_length",
+          "value": "9 ft",
+          "quote": "Size 9FT"
+        },
+        {
+          "key": "crossbars",
+          "value": "3 crossbar kits",
+          "quote": "1 x Rail Mill Guide System with 3 Crossbar Kits"
+        },
+        {
+          "key": "item_weight",
+          "value": "15.29 lb",
+          "quote": "Item Weight 15.29 pounds"
+        },
+        {
+          "key": "material",
+          "value": "aluminum",
+          "quote": "Material Aluminum"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/9ft-rail-mill-guide-system-pho-12ai01sc",
+        "quote": "Size 9FT Item Weight 15.29 pounds Material Aluminum Package Includes 1 x Rail Mill Guide System with 3 Crossbar Kits"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Live GARVEE page fetched 16 Dec 2026; showed Out of Stock."
+      }
+    },
+    {
+      "id": "logs_g3_rail12",
+      "object": "GARVEE 12 ft Rail Mill Guide System (PPG_339HGBYP)",
+      "judgment": "The 12 ft aluminum rail mill guide system includes four tree felling wedges and lists 19.29 lb; no maximum log length or stroke is listed.",
+      "quote": "Size 12FT",
+      "conditions": [
+        {
+          "key": "rail_length",
+          "value": "12 ft",
+          "quote": "Size 12FT"
+        },
+        {
+          "key": "wedges",
+          "value": "4 tree felling wedges",
+          "quote": "with 4 Tree Felling Wedges, 12 Ft Aluminum"
+        },
+        {
+          "key": "item_weight",
+          "value": "19.29 lb",
+          "quote": "Item Weight 19.29 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-rail-mill-guide-system-with-ppg-339hgbyp",
+        "quote": "Size 12FT"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Live GARVEE page fetched 16 Dec 2026; showed Out of Stock."
+      }
+    },
+    {
+      "id": "logs_g3_rail15",
+      "object": "GARVEE Rail Mill Guide System with 2 Tree Felling Wedges, 15 ft (PPG_339H7F5G)",
+      "judgment": "The 15 ft aluminum rail mill guide system includes two tree felling wedges and lists 24.8 lb; no maximum log length or stroke is listed.",
+      "quote": "Size 15FT Product Dimensions 37.01 x 6.89 x 4.53 inches Weight 24.8 pounds",
+      "conditions": [
+        {
+          "key": "rail_length",
+          "value": "15 ft",
+          "quote": "Size 15FT"
+        },
+        {
+          "key": "wedges",
+          "value": "2 tree felling wedges",
+          "quote": "with 2 Tree Felling Wedges, 15 Ft Aluminum"
+        },
+        {
+          "key": "item_weight",
+          "value": "24.8 lb",
+          "quote": "Weight 24.8 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-rail-mill-guide-system-with-ppg-339h7f5g",
+        "quote": "Size 15FT Product Dimensions 37.01 x 6.89 x 4.53 inches Weight 24.8 pounds"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Live GARVEE page fetched 16 Dec 2026; showed Out of Stock."
+      }
+    },
+    {
+      "id": "logs_g3_rails_scope",
+      "object": "GARVEE logs-stage catalogue",
+      "judgment": "The 55 GARVEE logs-stage listings are 51 'Log tongs & hooks' and four 'Mill & rail guides'; all four rail listings are 9–15 ft, none lists a maximum log length or stroke, all four are out of stock, and no chainsaw mill, bar, chain or kiln is listed.",
+      "quote": "\"family\": \"Mill & rail guides\"",
+      "conditions": [
+        {
+          "key": "stage",
+          "value": "logs",
+          "quote": "\"stage\": \"logs\""
+        },
+        {
+          "key": "tongs_family",
+          "value": "Log tongs & hooks",
+          "quote": "\"family\": \"Log tongs & hooks\""
+        },
+        {
+          "key": "rail_stock",
+          "value": "all four out of stock",
+          "quote": "\"available\": false"
+        }
+      ],
+      "source": {
+        "type": "editor",
+        "path": "catalog.json",
+        "quote": "\"family\": \"Mill & rail guides\""
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Counted and sorted from catalog.json on 16 Dec 2026; all four rail pages also showed Out of Stock when fetched."
+      }
+    },
+    {
+      "id": "logs_g3_kit_ambiguous",
+      "object": "GARVEE Rail Mill Guide System (PPG_339GPG7U)",
+      "judgment": "The fourth rail listing is titled and specified as a 9 ft rail at $147.99, out of stock, while its description also claims a 36-inch chainsaw mill and a 9-foot rail mill guide system are included.",
+      "quote": "A portable 36-inch chainsaw mill (compatible with chainsaw bars ranging from 14 inches to 36 inches) and a 9-foot rail mill guide system",
+      "conditions": [
+        {
+          "key": "price",
+          "value": "$147.99",
+          "quote": "\"priceCents\": 14799"
+        },
+        {
+          "key": "listed_size",
+          "value": "9 ft",
+          "quote": "\"value\": \"9FT\""
+        },
+        {
+          "key": "stock",
+          "value": "out of stock",
+          "quote": "\"available\": false"
+        }
+      ],
+      "source": {
+        "type": "editor",
+        "path": "catalog.json",
+        "quote": "A portable 36-inch chainsaw mill (compatible with chainsaw bars ranging from 14 inches to 36 inches) and a 9-foot rail mill guide system"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Catalogue content conflict; the buyer should ask GARVEE what the box contains."
+      }
+    },
+    {
+      "id": "logs_g3_granberg_rail",
+      "object": "chainsaw mill guide rail length",
+      "judgment": "Granberg International, a chainsaw-mill manufacturer, pairs a 10 ft EZ rail with an ideal log length of 8 ft.",
+      "quote": "If using a 10-foot EZ rail, the ideal length is 8 feet.",
+      "conditions": [
+        {
+          "key": "rail_length",
+          "value": "10 ft",
+          "quote": "10-foot EZ rail"
+        },
+        {
+          "key": "ideal_log_length",
+          "value": "8 ft",
+          "quote": "ideal length is 8 feet"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.granberg.com/optimizing-log-preparation-for-chainsaw-milling-best-practices-and-techniques/",
+        "quote": "If using a 10-foot EZ rail, the ideal length is 8 feet."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g3_granberg_straight",
+      "object": "log selection for chainsaw milling",
+      "judgment": "Granberg International says large, straight logs make cutting logs easier and result in higher-quality mill lumber, and suggests using a cant hook to position the log before the first cut.",
+      "quote": "Large, straight logs make cutting logs easier and result in higher-quality mill lumber",
+      "conditions": [
+        {
+          "key": "positioning",
+          "value": "use a cant hook to maneuver the log into position before the first cut",
+          "quote": "Use a cant hook to maneuver the log into position before making your first cut"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.granberg.com/optimizing-log-preparation-for-chainsaw-milling-best-practices-and-techniques/",
+        "quote": "Large, straight logs make cutting logs easier and result in higher-quality mill lumber"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g3_psu_defects",
+      "object": "hardwood lumber defects",
+      "judgment": "Penn State Extension says imperfections such as knots, splits and decay may greatly reduce the value of hardwood lumber.",
+      "quote": "Imperfections or \"defects\" like knots, splits, and decay may greatly reduce the value of hardwood lumber.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/from-the-woods-hardwood-lumber",
+        "quote": "Imperfections or \"defects\" like knots, splits, and decay may greatly reduce the value of hardwood lumber."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Extension explainer updated 1 January 2000; used only for the general point about defects."
+      }
+    },
+    {
+      "id": "logs_g3_psu_dry",
+      "object": "air drying lumber",
+      "judgment": "Air-drying time depends on weather, species, thickness and location; the one-year-per-inch rule is a saying, most lumber air-dries faster, and air-dried lumber is likely not dry enough for most interior home uses.",
+      "quote": "It is often said that it takes one year for every inch in thickness. Most lumber will air-dry much quicker than that.",
+      "conditions": [
+        {
+          "key": "measurement",
+          "value": "monitor moisture content to know when it is dry",
+          "quote": "Monitoring the moisture content of the lumber is the only way to really know when the lumber is as dry as it is going to get through the air drying process."
+        },
+        {
+          "key": "unheated_shed",
+          "value": "12–15% EMC use; air drying sufficient",
+          "quote": "If the lumber is going to be used where the EMC is between 12 to 15% (such as an unheated shed), then air drying the lumber will be sufficient."
+        },
+        {
+          "key": "interior_use",
+          "value": "likely not dry enough for most interior home uses",
+          "quote": "The bottom line is that air-dried lumber is likely not dry enough for most interior home uses."
+        },
+        {
+          "key": "dependencies",
+          "value": "weather, species, thickness and location",
+          "quote": "The length of time it takes to air dry the lumber depends on the weather conditions, the species and thickness of the wood, and the location of the lumber while it is drying."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/air-drying-lumber-from-your-own-forest",
+        "quote": "It is often said that it takes one year for every inch in thickness. Most lumber will air-dry much quicker than that."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Scott Weikert, Extension Educator; updated 23 March 2026."
+      }
+    },
+    {
+      "id": "logs_g3_psu_stickers",
+      "object": "stacking lumber for air drying",
+      "judgment": "Keep air-drying lumber on stickers about 3/4 in. thick, no more than two feet apart and aligned between courses; protect the top from rain and sun and put weight on it.",
+      "quote": "Keep the lumber well supported in the packs with stickers about ¾\" thick between each course of lumber.",
+      "conditions": [
+        {
+          "key": "spacing",
+          "value": "no more than two feet apart",
+          "quote": "Make sure to keep the stickers no more than two feet apart from each other."
+        },
+        {
+          "key": "alignment",
+          "value": "stickers in each course aligned with the course above and below",
+          "quote": "Keep the stickers in each course perfectly aligned with the stickers in the course above it and below it to distribute the weight evenly through the pack."
+        },
+        {
+          "key": "top_protection",
+          "value": "cover from rain and sun and add weight",
+          "quote": "Protect the top of the pack from rain and sun and put as much weight on top of the lumber as possible."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/air-drying-lumber-from-your-own-forest",
+        "quote": "Keep the lumber well supported in the packs with stickers about ¾\" thick between each course of lumber."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g3_ego_support",
+      "object": "bucking a log",
+      "judgment": "When possible, raise and support the log on limbs, logs or chocks; if it is supported on both ends, cut one-third of the diameter from the top and finish by underbucking the lower two-thirds; on a slope, stand on the uphill side.",
+      "quote": "When possible, the log should be raised and supported by the use of limbs, logs, or chocks.",
+      "conditions": [
+        {
+          "key": "supported_both_ends",
+          "value": "cut 1/3 diameter from the top, finish by underbucking the lower 2/3",
+          "quote": "When the log is supported on both ends, as Fig. U3 shown, cut 1/3 the diameter from the top (overbuck). Then make the finished cut by underbucking the lower 2/3 to meet the first cut."
+        },
+        {
+          "key": "slope",
+          "value": "stand on the uphill side",
+          "quote": "When bucking on a slope, always stand on the uphill side of the log, as Fig. V shown."
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://help.egopowerplus.eu/en/chainsaws/How-to-buck-a-log-a82a",
+        "quote": "When possible, the log should be raised and supported by the use of limbs, logs, or chocks."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g3_stihl",
+      "object": "bucking technique and guide-bar choice",
+      "judgment": "STIHL's MS 261 manual says to select the shortest bar that meets your cutting needs, make sure the log is secure and will not roll downhill, start with a relieving cut on the compression side then cut the tension side, and if a pinch traps the bar/chain, shut off the engine and engage the chain brake before removing the saw.",
+      "quote": "Select the shortest bar that will meet your cutting needs. Longer bars add weight and may be more difficult to control.",
+      "conditions": [
+        {
+          "key": "secure_log",
+          "value": "secure and will not roll downhill; chock if needed",
+          "quote": "Make sure the log is secure and will not roll downhill before starting your cut."
+        },
+        {
+          "key": "chocks",
+          "value": "sturdy wedges, shims or chocks",
+          "quote": "use sturdy wedges, shims or chocks"
+        },
+        {
+          "key": "relieving_cut",
+          "value": "compression side first, then tension side",
+          "quote": "Always start with a relieving cut (1) at the compression side of the log, and then make a bucking cut (2) at the tension side."
+        },
+        {
+          "key": "pinch_response",
+          "value": "shut off engine and engage chain brake before removing the saw",
+          "quote": "If a pinch occurs that traps the bar/chain, shut off the engine and activate the chain brake before attempting to remove the saw from the log, exercising caution that the limb does not suddenly snap or release."
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://ssc.stihl.com/tsa/techdoc-documents/DVS_STIHL%2FZBA%2FZBA%2F0458-573-8621-E_ZBA_02_01.pdf",
+        "quote": "Select the shortest bar that will meet your cutting needs. Longer bars add weight and may be more difficult to control."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "STIHL MS 261 instruction manual, 0458-573-8621-E."
+      }
+    },
+    {
+      "id": "logs_g3_woodmizer",
+      "object": "small-scale sawmilling economics",
+      "judgment": "A New York Forest Owner author reported sawing around 350 logs in his most recent year; the article calls chainsaw mills a good economical way to start, with basic mill attachments $75–$250 before the powerhead, bar, ripping chain and guide rails, and non-hydraulic bandsaw mills $2,500–$23,000.",
+      "quote": "I was able to saw around 350 logs in the last year.",
+      "conditions": [
+        {
+          "key": "startup_cost",
+          "value": "$75–$250 for a basic chainsaw mill attachment before the saw, bar, chain and rails",
+          "quote": "There are a variety of chainsaw mills available, with prices ranging from $75 to $250 for the basic mill attachment; the saw powerhead, bar, ripping chain, and guide rails will of course add to the cost."
+        },
+        {
+          "key": "assessment",
+          "value": "chainsaw mills are a good economical way to start",
+          "quote": "Chainsaw mills are a good economical way to start cutting your own lumber."
+        },
+        {
+          "key": "bandsaw_alternative",
+          "value": "non-hydraulic bandsaw mills $2,500–$23,000",
+          "quote": "bandsaw mills can range in price from $2,500 to $23,000, depending on the size of the mill you want and the features that you select."
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://woodmizer.com/us/learning-center/practical-considerations-before-purchasing-a-portable-sawmill",
+        "quote": "I was able to saw around 350 logs in the last year."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Guest article by Ed Neuhauser, NYFOA president, published on Wood-Mizer, 16 July 2025."
+      }
+    }
+  ]
+}

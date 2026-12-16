@@ -1,0 +1,346 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "clr_fit_42",
+      "object": "GARVEE 42 in. Clamp-On Debris Forks (PAU_0HLGU4QH)",
+      "judgment": "The 42 in. clamp-on debris fork set is listed to fit 42–48 in. buckets, with a 2,500 lb weight capacity and five tines.",
+      "quote": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets",
+      "conditions": [
+        {
+          "key": "bucket_width",
+          "value": "42–48 in",
+          "quote": "Fits 42-48\" Buckets"
+        },
+        {
+          "key": "load_capacity",
+          "value": "2,500 lb",
+          "quote": "2500 lb"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh",
+        "quote": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_fit_58",
+      "object": "GARVEE 58 in. Clamp-On Debris Forks (PHO_102RBO90)",
+      "judgment": "The 58 in. clamp-on debris fork set is designed for 60 in. tractor buckets, with a 4,000 lb load capacity and six steel tines.",
+      "quote": "Garvee 58\" Clamp-On Debris Forks for 60\" Tractor Buckets, 4000 LB Heavy-Duty 6-Tine Steel Attachment for Brush, Logs, Hay & Farm Cleanup",
+      "conditions": [
+        {
+          "key": "bucket_width",
+          "value": "60 in",
+          "quote": "for 60\" Tractor Buckets"
+        },
+        {
+          "key": "load_capacity",
+          "value": "4,000 lb",
+          "quote": "4000 LB"
+        },
+        {
+          "key": "tines",
+          "value": "6",
+          "quote": "6-Tine"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-clamp-debris-forks-pho-102rbo90",
+        "quote": "Garvee 58\" Clamp-On Debris Forks for 60\" Tractor Buckets, 4000 LB Heavy-Duty 6-Tine Steel Attachment for Brush, Logs, Hay & Farm Cleanup"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_grapple_limit",
+      "object": "GARVEE 48 in. Economy Root Grapple (PHO_155TBLQL)",
+      "judgment": "GARVEE's listing says the Economy Root Grapple is not intended for heavier-duty commercial-grade work and cannot dig or pull trees or rocks from the ground.",
+      "quote": "This grapple is NOT intended for heavier-duty, commercial-grade work. It cannot dig or pull trees or rocks from the ground.",
+      "conditions": [
+        {
+          "key": "duty",
+          "value": "not for heavier-duty, commercial-grade work",
+          "quote": "NOT intended for heavier-duty, commercial-grade work"
+        },
+        {
+          "key": "pull_trees_or_rocks",
+          "value": "false",
+          "quote": "cannot dig or pull trees or rocks from the ground"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gaomon-attachments-48in-economy-skid-pho-155tblql",
+        "quote": "This grapple is NOT intended for heavier-duty, commercial-grade work. It cannot dig or pull trees or rocks from the ground."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_rake_60",
+      "object": "GARVEE 60 in. Pine Straw Rake (PHO_11A87HMT)",
+      "judgment": "The 60 in. pine straw rake lists a Cat 0/1 three-point hitch, 26 8 mm coil-spring tines and a 60 in. working width.",
+      "quote": "Garvee 60 Inch Pine Straw Rake - 26pcs 8mm Coil Spring Tines Durable Powder Coated Steel Tow Behind Landscape Rake with 3 Point Hitch Receiver Attachment Fit to Cat0 Cat 1 Tractors for Leaves Grass, Yellow",
+      "conditions": [
+        {
+          "key": "hitch",
+          "value": "Cat 0/1 three-point",
+          "quote": "Fit to Cat0 Cat 1 Tractors"
+        },
+        {
+          "key": "tines",
+          "value": "26",
+          "quote": "26pcs 8mm Coil Spring Tines"
+        },
+        {
+          "key": "width",
+          "value": "60 in",
+          "quote": "60 Inch"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gaomon-pine-straw-rake-60-pho-0ztwyy84-1",
+        "quote": "Garvee 60 Inch Pine Straw Rake - 26pcs 8mm Coil Spring Tines Durable Powder Coated Steel Tow Behind Landscape Rake with 3 Point Hitch Receiver Attachment Fit to Cat0 Cat 1 Tractors for Leaves Grass, Yellow"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_rake_48",
+      "object": "GARVEE 48 in. Pine Straw Rake (PPG_33MTQ7DU)",
+      "judgment": "The 48 in. pine straw rake fits a 2 in. receiver and is listed for lawn tractors or ATV/UTV; it is not listed as a three-point hitch implement.",
+      "quote": "Garvee 48\" Durable Pine Straw Rake Steel Spring Landscape Rake Fits 2\" Receiver for Lawn Tractors or ATV/UTV，Black",
+      "conditions": [
+        {
+          "key": "mount",
+          "value": "2 in. receiver",
+          "quote": "Fits 2\" Receiver"
+        },
+        {
+          "key": "vehicle",
+          "value": "lawn tractors or ATV/UTV",
+          "quote": "for Lawn Tractors or ATV/UTV"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-4ft-durable-pine-straw-rake-ppg-33mtq7du",
+        "quote": "Garvee 48\" Durable Pine Straw Rake Steel Spring Landscape Rake Fits 2\" Receiver for Lawn Tractors or ATV/UTV，Black"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_umaine_cog",
+      "object": "front-end loader stability",
+      "judgment": "Front-end loaders change the center of gravity and stability of the tractor-loader combination and can be dangerous if not operated properly.",
+      "quote": "Front-end loaders are versatile and can be a valuable tool for farm work. However, they change the center of gravity and the stability in the tractor-loader combination, so they can be dangerous if not operated properly.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umaine.edu/publications/2294e/",
+        "quote": "Front-end loaders are versatile and can be a valuable tool for farm work. However, they change the center of gravity and the stability in the tractor-loader combination, so they can be dangerous if not operated properly."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_umaine_turn",
+      "object": "turning with a front-end loader",
+      "judgment": "A front-end loader needs extra room to turn and maneuver because the bucket extends the machine's envelope.",
+      "quote": "Allow extra room to turn and maneuver because of the extension of the bucket.",
+      "conditions": [
+        {
+          "key": "attachment",
+          "value": "bucket on front-end loader",
+          "quote": "the extension of the bucket"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umaine.edu/publications/2294e/",
+        "quote": "Allow extra room to turn and maneuver because of the extension of the bucket."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_umaine_overhead",
+      "object": "raised loader overhead clearance",
+      "judgment": "Watch for overhead wires and obstacles when the loader is raised; low beams and doorways can pin or crush the operator.",
+      "quote": "Watch for overhead wire and obstacles when the loader is raised. If working inside buildings, watch for low ceiling beams and doorways to prevent being pinned or crushed between them and the tractor.",
+      "conditions": [
+        {
+          "key": "loader_position",
+          "value": "raised",
+          "quote": "when the loader is raised"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umaine.edu/publications/2294e/",
+        "quote": "Watch for overhead wire and obstacles when the loader is raised. If working inside buildings, watch for low ceiling beams and doorways to prevent being pinned or crushed between them and the tractor."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_umaine_load",
+      "object": "loading and carrying with a front-end loader",
+      "judgment": "Load the bucket evenly, do not exceed the operator's-manual load limits, and keep the bucket low while carrying loads and operating on hills.",
+      "quote": "Load the bucket evenly, and avoid overloading to prevent upsets. Do not exceed the load limits listed in the operator's manual. Keep the bucket low while carrying loads and operating on hills.",
+      "conditions": [
+        {
+          "key": "loading",
+          "value": "even",
+          "quote": "Load the bucket evenly"
+        },
+        {
+          "key": "terrain",
+          "value": "hills",
+          "quote": "operating on hills"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umaine.edu/publications/2294e/",
+        "quote": "Load the bucket evenly, and avoid overloading to prevent upsets. Do not exceed the load limits listed in the operator's manual. Keep the bucket low while carrying loads and operating on hills."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_clemson_valve",
+      "object": "grapple hydraulic control",
+      "judgment": "A tractor needs a third-function valve added for its front-end loader to open and close a grapple.",
+      "quote": "Lastly, do know that your tractor will need to have a third function valve added for the front end loader to have the ability to open/close the grapple.",
+      "conditions": [
+        {
+          "key": "attachment",
+          "value": "grapple",
+          "quote": "open/close the grapple"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://blogs.clemson.edu/fnr/2022/03/14/tractors-and-implements-for-forest-landowners-part-3-implements-and-attachments-for-property-maintenance/",
+        "quote": "Lastly, do know that your tractor will need to have a third function valve added for the front end loader to have the ability to open/close the grapple."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_clemson_weight",
+      "object": "matching a grapple to loader capacity",
+      "judgment": "Loader capacity must cover the weight of the grapple plus the weight of the material being lifted.",
+      "quote": "One major factor to consider when buying a grapple bucket is weight. Make sure that your loader capacity meets not only the weight of the grapple but also the weight of the material you’ll be lifting.",
+      "conditions": [
+        {
+          "key": "load",
+          "value": "material being lifted",
+          "quote": "the weight of the material you’ll be lifting"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://blogs.clemson.edu/fnr/2022/03/14/tractors-and-implements-for-forest-landowners-part-3-implements-and-attachments-for-property-maintenance/",
+        "quote": "One major factor to consider when buying a grapple bucket is weight. Make sure that your loader capacity meets not only the weight of the grapple but also the weight of the material you’ll be lifting."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_lsu_adjust",
+      "object": "pine straw rake height",
+      "judgment": "Rake height adjustment matters: too high misses pine straw and too low can damage turf and tines.",
+      "quote": "Proper adjustment is essential: too high and you will miss pine straw; too low and you will damage the turf and possibly the tines.",
+      "conditions": [
+        {
+          "key": "too_high",
+          "value": "miss pine straw",
+          "quote": "too high and you will miss pine straw"
+        },
+        {
+          "key": "too_low",
+          "value": "damage the turf and possibly the tines",
+          "quote": "too low and you will damage the turf and possibly the tines"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://www.lsuagcenter.com/topics/lawn_garden/ornamentals/equipment/compact_tractors/raking-pine-straw",
+        "quote": "Proper adjustment is essential: too high and you will miss pine straw; too low and you will damage the turf and possibly the tines."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_ctdeep_chip",
+      "object": "chipping clean wood",
+      "judgment": "Connecticut DEEP promotes chipping and reusing source-separated clean wood to reduce disposal needs.",
+      "quote": "DEEP promotes the chipping and reuse of source-separated clean wood as an efficient use of natural resources and to reduce disposal needs at landfills and resource recovery facilities.",
+      "conditions": [
+        {
+          "key": "material",
+          "value": "source-separated clean wood",
+          "quote": "source-separated clean wood"
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://portal.ct.gov/deep/waste-management-and-disposal/organics-recycling/brush-and-stump-management",
+        "quote": "DEEP promotes the chipping and reuse of source-separated clean wood as an efficient use of natural resources and to reduce disposal needs at landfills and resource recovery facilities."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clr_ctdeep_treated",
+      "object": "reuse of untreated wood",
+      "judgment": "DEEP cautions that only untreated wood is suitable for reuse.",
+      "quote": "DEEP cautions that only untreated wood is suitable for reuse",
+      "conditions": [],
+      "source": {
+        "type": "official",
+        "url": "https://portal.ct.gov/deep/waste-management-and-disposal/organics-recycling/brush-and-stump-management",
+        "quote": "DEEP cautions that only untreated wood is suitable for reuse"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    }
+  ]
+}

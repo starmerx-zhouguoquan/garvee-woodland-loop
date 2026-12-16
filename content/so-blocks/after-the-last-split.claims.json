@@ -1,0 +1,418 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "after_splitter",
+      "object": "GARVEE 12-Ton Manual Log Splitter (PHO_33VU45B3)",
+      "judgment": "The PHO_33VU45B3 lists a 12-ton manual hydraulic splitter with an 18.7 in. maximum log length, 8.0 in. maximum diameter, a 36.25 in. handle, a 4 in. wedge with an integrated log cradle, a two-speed pump and a spring-assisted return, at $249.99 in the catalog.",
+      "quote": "Max Log Capacity: 18.7\" Length x 8.0\" Diameter (475 mm x 203 mm)",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "18.7 in",
+          "quote": "18.7\" Length"
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "8.0 in",
+          "quote": "8.0\" Diameter"
+        },
+        {
+          "key": "handle_length",
+          "value": "36.25 in",
+          "quote": "Handle Bar Length: 36.25 inches / 920.7 mm"
+        },
+        {
+          "key": "wedge_height",
+          "value": "4 in",
+          "quote": "4.0\" Wedge Height"
+        },
+        {
+          "key": "pump",
+          "value": "two-speed",
+          "quote": "2-SPEED DUAL-LEVER OPERATION"
+        },
+        {
+          "key": "ram_return",
+          "value": "spring-assisted",
+          "quote": "SPRING-LOADED AUTO RETURN AND BUILT-IN WHEELS"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-12-ton-hydraulic-log-splitter-pho-33vu45b3",
+        "quote": "Max Log Capacity: 18.7\" Length x 8.0\" Diameter (475 mm x 203 mm)"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE listing recorded in catalog.json (catalog checked 2026-12-15); priceCents 24999."
+      }
+    },
+    {
+      "id": "after_clamp_forks",
+      "object": "GARVEE 43″ Clamp-On Pallet Forks (PAU_0GDQ9D9B)",
+      "judgment": "The PAU_0GDQ9D9B is a 43 in. clamp-on pallet fork set listed at 1,500 lb capacity, with 30 in. fork blades, a 2.48 in. bucket lip gap, an adjustable stabilizer bar from 17.5 to 35 in. and a 55.9 lb item weight, at $112.99; the listing does not name a bucket-width range or a bucket-lip thickness range.",
+      "quote": "Load Capacity: 1500lbs",
+      "conditions": [
+        {
+          "key": "load_capacity",
+          "value": "1,500 lb",
+          "quote": "Load Capacity: 1500lbs"
+        },
+        {
+          "key": "fork_length",
+          "value": "30 in",
+          "quote": "Fork Length: 30 inches"
+        },
+        {
+          "key": "total_length",
+          "value": "43 in",
+          "quote": "Total Length: 43 inches"
+        },
+        {
+          "key": "bucket_lip_gap",
+          "value": "2.48 in",
+          "quote": "Bucket lip gap: 2.48 inches"
+        },
+        {
+          "key": "stabilizer_bar",
+          "value": "17.5-35 in",
+          "quote": "Adjustable Bar Range: 17.5\" to 35\" W"
+        },
+        {
+          "key": "item_weight",
+          "value": "55.9 lb",
+          "quote": "Item Weight: 55.9 pounds / 25.36KG"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/clamp-on-pallet-forks-pau_0gdq9d9b",
+        "quote": "Load Capacity: 1500lbs"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE listing recorded in catalog.json; priceCents 11299. No bucket-width or lip-thickness range is present in title, description or specs."
+      }
+    },
+    {
+      "id": "after_3pt_forks",
+      "object": "GARVEE 50″ 3-Point Pallet Forks (PHO_0ZWZCI0M)",
+      "judgment": "The PHO_0ZWZCI0M title lists a 50 in. Category 1 three-point pallet fork set with 1,500 lb capacity; the description lists 47 in. × 3 in. × 2 in. fork tines, an overall size of 50 in. L × 55 in. W × 25.4 in. H and one top pin plus two bottom pins, at $310.99.",
+      "quote": "This pallet fork has a 3-point attachment. It includes 1 top pin and 2 bottom pins.",
+      "conditions": [
+        {
+          "key": "load_capacity",
+          "value": "1,500 lb",
+          "quote": "With a maximum capacity of 1500 pounds, this adjustable pallet fork easily handles daily requirements without the risk of bending within its load-bearing range."
+        },
+        {
+          "key": "tines",
+          "value": "47 in. × 3 in. × 2 in.",
+          "quote": "The size of the fork tines is 47\" L x 3\" W x 2\" H."
+        },
+        {
+          "key": "hitch_category",
+          "value": "Category 1",
+          "quote": "3 Point Hitch Pallet Forks for Tractor Category 1"
+        },
+        {
+          "key": "overall_size",
+          "value": "50 in. L × 55 in. W × 25.4 in. H",
+          "quote": "The overall size of the pallet fork is 50\" L x 55\" W x 25.4\" H."
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-50-3-point-pallet-forks-pho-0zwzci0m",
+        "quote": "This pallet fork has a 3-point attachment. It includes 1 top pin and 2 bottom pins."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE listing recorded in catalog.json; priceCents 31099. Category 1 appears in the title; the catalog's specs table lists only item weight and package size, so the detail comes from the description."
+      }
+    },
+    {
+      "id": "after_3pt_conflict",
+      "object": "GARVEE 50″ 3-Point Pallet Forks (PHO_0ZWZCI0M) listing consistency",
+      "judgment": "The PHO_0ZWZCI0M listing gives conflicting adjustable-width figures — 28–45 in. in the title and 29–40 in. in the description — and conflicting weights — approximately 91.7 lb in the description and 99.21 lb in the item-weight spec.",
+      "quote": "The adjustment size ranges from 29\" to 40” and the pallet fork can handle a capacity of up to 1500 lbs.",
+      "conditions": [
+        {
+          "key": "title_width_range",
+          "value": "28-45 in",
+          "quote": "Adjustable Width Range(28\"-45\")"
+        },
+        {
+          "key": "description_width_range",
+          "value": "29-40 in",
+          "quote": "The adjustment size ranges from 29\" to 40”"
+        },
+        {
+          "key": "description_weight",
+          "value": "about 91.7 lb",
+          "quote": "With a weight of approximately 91.7 lbs"
+        },
+        {
+          "key": "spec_weight",
+          "value": "99.21 lb",
+          "quote": "Item Weight: 99.21 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-50-3-point-pallet-forks-pho-0zwzci0m",
+        "quote": "The adjustment size ranges from 29\" to 40” and the pallet fork can handle a capacity of up to 1500 lbs."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "The conflict is inside the GARVEE listing itself. No corrected figure is published in the catalog; confirm with the seller."
+      }
+    },
+    {
+      "id": "after_60_2000",
+      "object": "GARVEE 60″ 2000 LB Clamp on Pallet Forks with Adjustable Stabilizer Bar (18″-34″) (PAU_0HKXWZYQ)",
+      "judgment": "The PAU_0HKXWZYQ lists a 60 in. clamp-on pallet fork set with a 2,000 lb maximum weight capacity, an adjustable stabilizer bar from 18 to 34 in. and a 64.6 lb item weight, at $145.99; fork length is not listed.",
+      "quote": "Maximum Weight Capacity: 2000 lbs",
+      "conditions": [
+        {
+          "key": "load_capacity",
+          "value": "2,000 lb",
+          "quote": "Maximum Weight Capacity: 2000 lbs"
+        },
+        {
+          "key": "size",
+          "value": "60 in",
+          "quote": "Size: 60 Inch"
+        },
+        {
+          "key": "stabilizer_bar",
+          "value": "18-34 in",
+          "quote": "Adjustable Stabilizer Bar, 18\"-34\" Width"
+        },
+        {
+          "key": "item_weight",
+          "value": "64.6 lb",
+          "quote": "Item Weight: 64.6 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-43-to-60-4000-lbs-pau-0hkxwzyq",
+        "quote": "Maximum Weight Capacity: 2000 lbs"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE listing recorded in catalog.json; priceCents 14599. No fork-length field appears in title, description or specs; '60 Inch' is the stated size. The URL slug mentions 4000 lbs, but the title and specs say 2000 lb."
+      }
+    },
+    {
+      "id": "after_mu_year",
+      "object": "air-drying firewood",
+      "judgment": "University of Missouri Extension says it takes a year for wood to air-dry to about 20 percent moisture content.",
+      "quote": "It takes a year for wood to air-dry to about 20 percent moisture content.",
+      "conditions": [
+        {
+          "key": "target_moisture",
+          "value": "about 20 percent",
+          "quote": "about 20 percent moisture content"
+        },
+        {
+          "key": "time",
+          "value": "a year",
+          "quote": "It takes a year"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g5452",
+        "quote": "It takes a year for wood to air-dry to about 20 percent moisture content."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "MU Extension G5452, 'How to Buy and Sell Firewood' (reviewed August 2025)."
+      }
+    },
+    {
+      "id": "after_psu_year",
+      "object": "firewood drying time",
+      "judgment": "Penn State Extension says many recommendations suggest a minimum of six months of drying, but that one full year or even two is better.",
+      "quote": "If you cut your own wood, let it dry before using; many recommendations suggest a minimum of six months of drying, but one full year or even two is better.",
+      "conditions": [
+        {
+          "key": "minimum",
+          "value": "six months",
+          "quote": "a minimum of six months of drying"
+        },
+        {
+          "key": "better",
+          "value": "one full year or even two",
+          "quote": "one full year or even two is better"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/using-your-wood-stove-efficiently-and-effectively",
+        "quote": "If you cut your own wood, let it dry before using; many recommendations suggest a minimum of six months of drying, but one full year or even two is better."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Penn State Extension, 'Using Your Wood Stove Efficiently and Effectively' (updated 8 July 2024)."
+      }
+    },
+    {
+      "id": "after_umd_oak",
+      "object": "oak firewood drying time",
+      "judgment": "A University of Maryland Extension drying study found denser woods such as black locust and hickory require longer periods, even when covered, and says oak was not in the study but its drying characteristics would likely be similar to hickory or black locust.",
+      "quote": "Unfortunately, oak was not available for this study but its drying characteristics would likely be similar to that of hickory or black locust.",
+      "conditions": [
+        {
+          "key": "denser_woods",
+          "value": "longer periods",
+          "quote": "denser woods such as black locust and hickory require longer periods of time, even if they are covered."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umd.edu/sites/extension.umd.edu/files/publications/MeasuringWoodMoisture_FS-1074.pdf",
+        "quote": "Unfortunately, oak was not available for this study but its drying characteristics would likely be similar to that of hickory or black locust."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "UMD Extension FS-1074 (November 2018) tested black locust, hickory, black cherry and hackberry; oak was not in the trial."
+      }
+    },
+    {
+      "id": "after_psu_base",
+      "object": "stacking firewood off the ground",
+      "judgment": "Penn State Extension says to keep the firewood stack off the ground on pallets or metal tubes to reduce moisture seeping into the bottom logs from the ground.",
+      "quote": "The stack of wood should be kept off the ground on pallets or metal tubes to reduce moisture from the ground from seeping into the bottom logs.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/heating-with-wood-an-introduction",
+        "quote": "The stack of wood should be kept off the ground on pallets or metal tubes to reduce moisture from the ground from seeping into the bottom logs."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Penn State Extension, 'Heating with Wood: An Introduction' (updated 15 June 2026)."
+      }
+    },
+    {
+      "id": "after_psu_cover",
+      "object": "covering a firewood stack",
+      "judgment": "Penn State Extension says a stack should never be fully covered in tarp, plastic or canvas because that creates a tent that holds moisture and causes wood to rapidly decompose.",
+      "quote": "The stack should never be fully covered in tarp, plastic, or canvas, as this creates a tent that holds moisture and will cause wood to rapidly decompose.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/heating-with-wood-an-introduction",
+        "quote": "The stack should never be fully covered in tarp, plastic, or canvas, as this creates a tent that holds moisture and will cause wood to rapidly decompose."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Penn State Extension, 'Heating with Wood: An Introduction' (updated 15 June 2026)."
+      }
+    },
+    {
+      "id": "after_cornell_top",
+      "object": "covering firewood",
+      "judgment": "Cornell Cooperative Extension says to cover only the top of a firewood stack, leaving the sides exposed so air can flow through.",
+      "quote": "Just be sure to cover only the top, leaving the sides exposed so that air can flow through.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://tioga.cce.cornell.edu/your-home/heating-with-wood/storing-and-drying-firewood",
+        "quote": "Just be sure to cover only the top, leaving the sides exposed so that air can flow through."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Cornell Cooperative Extension Tioga County, 'Storing and Drying Firewood' (last updated 26 July 2019)."
+      }
+    },
+    {
+      "id": "after_umaine_low",
+      "object": "front-end loader with a load",
+      "judgment": "University of Maine Extension says to keep the bucket low while carrying loads and operating on hills, warning that a hole or sudden bump can easily upset the tractor and that rougher terrain increases the danger; it also says not to exceed the load limits listed in the operator's manual.",
+      "quote": "Keep the bucket low while carrying loads and operating on hills. A hole or sudden bump can easily upset the tractor if the bucket is carried and the rougher the terrain, the greater the danger of an upset.",
+      "conditions": [
+        {
+          "key": "load_limit",
+          "value": "operator's manual",
+          "quote": "Do not exceed the load limits listed in the operator's manual."
+        },
+        {
+          "key": "terrain",
+          "value": "rougher terrain increases upset danger",
+          "quote": "the rougher the terrain, the greater the danger of an upset"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umaine.edu/publications/2294e/",
+        "quote": "Keep the bucket low while carrying loads and operating on hills. A hole or sudden bump can easily upset the tractor if the bucket is carried and the rougher the terrain, the greater the danger of an upset."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "University of Maine Cooperative Extension Bulletin #2294, 'Front-End Loader Safety'."
+      }
+    },
+    {
+      "id": "after_ohio_uncompacted",
+      "object": "tractor loaders on uncompacted soil",
+      "judgment": "Ohio State University Extension's tractor-loader safety module says to use special care when driving over uncompacted soil, which can be unstable.",
+      "quote": "Use special care when driving over uncompacted soil, which can be unstable.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://ohioline.osu.edu/factsheet/aex-892280",
+        "quote": "Use special care when driving over uncompacted soil, which can be unstable."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Ohio State University Extension, Ohioline AEX-892.2.80, 'Tractor Loader Safety for Trainers and Supervisors' (11 June 2018)."
+      }
+    },
+    {
+      "id": "after_il_clean",
+      "object": "garden tool storage and rust prevention",
+      "judgment": "University of Illinois Extension says tools must be clean and dry before storage, to oil metal surfaces lightly with a lubricant such as WD-40 to prevent rust, and to store tools off the ground and away from the elements in a shed, garage or barn.",
+      "quote": "To preserve tools and keep them in proper working order, they must be clean and dry before storage.",
+      "conditions": [
+        {
+          "key": "rust_prevention",
+          "value": "oil metal surfaces lightly",
+          "quote": "Oil metal surfaces lightly with a lubricant such as WD-40 to prevent rust."
+        },
+        {
+          "key": "storage_location",
+          "value": "off the ground, in a shed, garage or barn",
+          "quote": "Store tools off the ground and away from the elements in a shed, garage, or barn."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.illinois.edu/sites/default/files/garden_tool_maintenance.pdf",
+        "quote": "To preserve tools and keep them in proper working order, they must be clean and dry before storage."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "University of Illinois Extension, 'Garden Tool Maintenance' (2021). General tool-care guidance, not a procedure specific to pallet forks or log splitters."
+      }
+    }
+  ]
+}

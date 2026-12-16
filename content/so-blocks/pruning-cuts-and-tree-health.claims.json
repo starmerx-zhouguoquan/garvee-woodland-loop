@@ -1,0 +1,366 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "prune_shears",
+      "object": "GARVEE Heavy-Duty Pruning Shears, 2-Pack",
+      "judgment": "The GARVEE Heavy-Duty Pruning Shears 2-pack is an 8 in. set of curved and straight shears with high-carbon steel blades; the listing publishes no maximum cutting diameter.",
+      "quote": "8 in",
+      "conditions": [
+        {
+          "key": "size",
+          "value": "8 in",
+          "quote": "8 in"
+        },
+        {
+          "key": "set_contents",
+          "value": "curved shears and straight shears",
+          "quote": "Curved Shears and Straight Shears"
+        },
+        {
+          "key": "blade_material",
+          "value": "high-carbon steel",
+          "quote": "High-Carbon Steel"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-heavy-duty-pruning-shears-set-ppg-34fxaw35",
+        "quote": "Curved Shears and Straight Shears"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Product page specification table and description were checked for a cutting-capacity value; none is listed."
+      }
+    },
+    {
+      "id": "prune_loppers",
+      "object": "GARVEE 23″ Bypass Loppers",
+      "judgment": "The GARVEE 23 in. bypass loppers list a 35 mm maximum cutting capacity and compound leverage, and were out of stock on the product page checked 16 Dec 2026.",
+      "quote": "Maximum Cutting Capacity 35 mm",
+      "conditions": [
+        {
+          "key": "max_cutting_capacity",
+          "value": "35 mm",
+          "quote": "35 mm"
+        },
+        {
+          "key": "overall_length",
+          "value": "23 in",
+          "quote": "Overall Length 23 in"
+        },
+        {
+          "key": "mechanism",
+          "value": "compound leverage",
+          "quote": "Compound Leverage"
+        },
+        {
+          "key": "stock_status",
+          "value": "out of stock",
+          "quote": "Out of Stock"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-23-heavy-duty-bypass-loppers-ppg-34htye34",
+        "quote": "Maximum Cutting Capacity 35 mm"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_pole52",
+      "object": "GARVEE 52cc Gas Pole Saw",
+      "judgment": "The 52cc gas pole saw lists a 12 in. guide bar, a 7–9.5 ft adjustable pole and up to 16 ft working reach.",
+      "quote": "Maximum Working Reach Up to 16 ft",
+      "conditions": [
+        {
+          "key": "guide_bar_length",
+          "value": "12 in",
+          "quote": "Guide Bar Length 12 in"
+        },
+        {
+          "key": "pole_length",
+          "value": "7–9.5 ft",
+          "quote": "Adjustable Tool Length 7–9.5 ft"
+        },
+        {
+          "key": "working_reach",
+          "value": "up to 16 ft",
+          "quote": "Maximum Working Reach Up to 16 ft"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gas-powered-pole-saw-52cc-ppg-348qgglv",
+        "quote": "Maximum Working Reach Up to 16 ft"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_pole43",
+      "object": "GARVEE 43cc Gas Pole Saw",
+      "judgment": "The 43cc gas pole saw lists a 12 in. guide bar, up to 16 ft working reach, a 6.7 ft collapsed length, a tool length up to 10 ft, and a description claim of branches up to 20 cm thick.",
+      "quote": "Working Reach Up to 16 ft",
+      "conditions": [
+        {
+          "key": "guide_bar",
+          "value": "12 in",
+          "quote": "Guide Bar 12 Inches"
+        },
+        {
+          "key": "working_reach",
+          "value": "up to 16 ft",
+          "quote": "Working Reach Up to 16 ft"
+        },
+        {
+          "key": "collapsed_tool_length",
+          "value": "6.7 ft",
+          "quote": "Collapsed Tool Length 6.7 ft"
+        },
+        {
+          "key": "extended_tool_length",
+          "value": "up to 10 ft",
+          "quote": "Extended Tool Length Up to 10 ft"
+        },
+        {
+          "key": "branch_diameter_description",
+          "value": "up to 20 cm",
+          "quote": "easily handling branches up to 20 cm thick"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-43cc-2-stroke-gas-pole-saw-ppg-348q6iv9",
+        "quote": "Working Reach Up to 16 ft"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Branch diameter comes from the description; the specification table has no cutting-diameter field."
+      }
+    },
+    {
+      "id": "prune_wsu_collar",
+      "object": "branch-collar pruning cut",
+      "judgment": "A proper pruning cut is made just outside the branch collar to maximize the tree's ability to compartmentalize the wound.",
+      "quote": "To maximize the ability of the plant to compartmentalize the wound, the cut should also be made at the right location on the branch which is just outside the branch collar.",
+      "conditions": [
+        {
+          "key": "cut_location",
+          "value": "just outside the branch collar",
+          "quote": "just outside the branch collar"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-23-pruning-woody-landscape-plants/",
+        "quote": "To maximize the ability of the plant to compartmentalize the wound, the cut should also be made at the right location on the branch which is just outside the branch collar."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_wsu_stub",
+      "object": "natural target pruning cuts",
+      "judgment": "Natural target pruning cuts made correctly will not damage the branch collar or leave a stub of excess tissue.",
+      "quote": "Natural target pruning cuts performed correctly will not damage the branch collar or leave a stub of excess tissue.",
+      "conditions": [
+        {
+          "key": "branch_collar",
+          "value": "not damaged",
+          "quote": "will not damage the branch collar"
+        },
+        {
+          "key": "stub",
+          "value": "none left",
+          "quote": "or leave a stub of excess tissue"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-23-pruning-woody-landscape-plants/",
+        "quote": "Natural target pruning cuts performed correctly will not damage the branch collar or leave a stub of excess tissue."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_il_collar",
+      "object": "branch-collar pruning cut",
+      "judgment": "Illinois Extension says to make pruning cuts at the outer edge of the collar, leave the collar intact, and not leave stubs.",
+      "quote": "Make pruning cuts at the outer edge of the collar (Figure N-19.). Leave the collar intact, but do not leave stubs.",
+      "conditions": [
+        {
+          "key": "cut_location",
+          "value": "outer edge of the collar",
+          "quote": "at the outer edge of the collar"
+        },
+        {
+          "key": "branch_collar",
+          "value": "intact",
+          "quote": "Leave the collar intact"
+        },
+        {
+          "key": "stub",
+          "value": "do not leave",
+          "quote": "do not leave stubs"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.illinois.edu/fruit-trees/making-pruning-cuts",
+        "quote": "Make pruning cuts at the outer edge of the collar (Figure N-19.). Leave the collar intact, but do not leave stubs."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_umass_arborist",
+      "object": "pruning a tree from a ladder or roof",
+      "judgment": "UMass Amherst Extension advises calling a certified arborist once pruning a tree would require lifting a second foot off the ground.",
+      "quote": "If when pruning a tree, you feel the need to lift the second foot off the ground, it is then time to call in a Massachusetts Certified Arborist (MCA), who has compensation and liability insurance.",
+      "conditions": [
+        {
+          "key": "leaves_ground",
+          "value": "true",
+          "quote": "feel the need to lift the second foot off the ground"
+        },
+        {
+          "key": "action",
+          "value": "call a Massachusetts Certified Arborist (MCA)",
+          "quote": "time to call in a Massachusetts Certified Arborist (MCA)"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/pruning-ladder-safety",
+        "quote": "If when pruning a tree, you feel the need to lift the second foot off the ground, it is then time to call in a Massachusetts Certified Arborist (MCA), who has compensation and liability insurance."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_umass_trained",
+      "object": "removing trees or large branches",
+      "judgment": "UMass Amherst Extension says removing trees or large branches should be done by someone trained, experienced, following safety procedures, using safety equipment and carrying proper insurance.",
+      "quote": "That is why it is important, when removing trees or large branches, that the work is done by someone who is trained, experienced, follows safety procedures, uses safety equipment, and carries the proper insurance.",
+      "conditions": [
+        {
+          "key": "job",
+          "value": "removing trees or large branches",
+          "quote": "when removing trees or large branches"
+        },
+        {
+          "key": "worker",
+          "value": "trained, experienced, safety-equipped and insured",
+          "quote": "trained, experienced, follows safety procedures, uses safety equipment, and carries the proper insurance"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/pruning-ladder-safety",
+        "quote": "That is why it is important, when removing trees or large branches, that the work is done by someone who is trained, experienced, follows safety procedures, uses safety equipment, and carries the proper insurance."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_psu_timing",
+      "object": "stone fruit tree pruning timing",
+      "judgment": "Penn State Extension says most stone fruit trees should be pruned in late winter, from just before bloom to two weeks after petal fall.",
+      "quote": "Always prune most stone fruit trees in late winter. The best time to prune is from just before bloom to 2 weeks after petal fall.",
+      "conditions": [
+        {
+          "key": "species",
+          "value": "most stone fruit trees",
+          "quote": "most stone fruit trees"
+        },
+        {
+          "key": "timing",
+          "value": "late winter, just before bloom to 2 weeks after petal fall",
+          "quote": "from just before bloom to 2 weeks after petal fall"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/pruning-and-training-home-fruit-trees-to-an-open-center",
+        "quote": "Always prune most stone fruit trees in late winter. The best time to prune is from just before bloom to 2 weeks after petal fall."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_il_annual",
+      "object": "annual pruning of older fruit trees",
+      "judgment": "Illinois Extension says annual pruning as a tree grows older keeps it productive and prevents it from becoming too large and too dense.",
+      "quote": "As the tree grows older, annual pruning is necessary to keep the tree productive and to prevent it from becoming too large and too dense.",
+      "conditions": [
+        {
+          "key": "tree_age",
+          "value": "older tree",
+          "quote": "As the tree grows older"
+        },
+        {
+          "key": "purpose",
+          "value": "keep productive and prevent excessive size and density",
+          "quote": "keep the tree productive and to prevent it from becoming too large and too dense"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.illinois.edu/fruit-trees/making-pruning-cuts",
+        "quote": "As the tree grows older, annual pruning is necessary to keep the tree productive and to prevent it from becoming too large and too dense."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prune_osha_lines",
+      "object": "tree work within ten feet of a power line",
+      "judgment": "OSHA says all tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers.",
+      "quote": "All tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers.",
+      "conditions": [
+        {
+          "key": "distance",
+          "value": "within ten feet of a power line",
+          "quote": "within ten feet of a power line"
+        },
+        {
+          "key": "workers",
+          "value": "trained and experienced line-clearance tree trimmers",
+          "quote": "trained and experienced line-clearance tree trimmers"
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/sites/default/files/tree_trimming_safety.pdf",
+        "quote": "All tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    }
+  ]
+}

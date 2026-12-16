@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__BLOG_TITLE__</title>
+<meta name="description" content="__BLOG_DESC__">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#0e3050">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GARVEE">
+<meta property="og:title" content="__BLOG_TITLE__">
+<meta property="og:description" content="__BLOG_DESC__">
+<link rel="stylesheet" href="__ROOT__assets/blog.css">
+<script type="application/ld+json">__BLOG_JSON_LD__</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="__ROOT__index.html#top" aria-label="GARVEE Woodland Solutions home">
+      <span class="brand-mark">GARVEE</span>
+      <span class="brand-sub">WOODLAND<br>SOLUTIONS</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="__ROOT__index.html#guide">The guide</a>
+      <a class="is-current" href="__ROOT__blog.html" aria-current="page">Blog</a>
+      <a href="__ROOT__index.html#faq">FAQ</a>
+      <a href="__ROOT__products.html">Catalog</a>
+    </nav>
+    <a class="header-cta" href="__ROOT__index.html#guide">Find my stage</a>
+  </div>
+</header>
+
+<main>
+  <section class="blog-hero" aria-labelledby="blog-title">
+    <div class="wrap blog-hero-grid">
+      <div class="blog-hero-copy">
+        <p class="eyebrow">GARVEE Field Guides</p>
+        <h1 id="blog-title">Field guides for<br><span>the work outside.</span></h1>
+        <p class="sub">Practical answers for clearing brush, handling logs and getting firewood ready. Pick a stage, then open a guide.</p>
+        <a class="hero-guide-link" href="__ROOT__index.html#guide">Open the stage guide <span aria-hidden="true">→</span></a>
+      </div>
+      __BLOG_FEATURE__
+    </div>
+  </section>
+
+  <section class="blog-index" id="stories" aria-label="Field guides">
+    <div class="wrap">
+      <div class="browse-row">
+        <p class="browse-label">Browse by stage</p>
+        <div class="stage-filter" role="group" aria-label="Filter field guides by stage">
+__BLOG_FILTERS__
+        </div>
+      </div>
+      <p class="sr-only" aria-live="polite"><span id="story-count">__N_GUIDES__</span> field guides shown</p>
+      <div class="story-grid" id="story-grid">
+__BLOG_CARDS__
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="blog-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">GARVEE</span>
+      <span class="brand-sub">WOODLAND<br>SOLUTIONS</span>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="__ROOT__index.html#guide">The stage guide</a>
+      <a href="__ROOT__blog.html">All field guides</a>
+      <a href="__ROOT__products.html">Catalog</a>
+      <a href="__ROOT__index.html#safety">Safety &amp; local rules</a>
+    </nav>
+  </div>
+  <div class="wrap footer-note">Field guides are general guidance from GARVEE Editorial, updated December 15, 2026. Follow your owner's manual and local rules. Prices and availability are checked on garvee.com.</div>
+</footer>
+
+<script>
+(function () {
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.story-card'));
+  var count = document.getElementById('story-count');
+  var grid = document.getElementById('story-grid');
+
+  function apply(stage, push) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var on = stage === 'all' || card.getAttribute('data-stages').split(' ').indexOf(stage) !== -1;
+      card.hidden = !on;
+      if (on) shown += 1;
+    });
+    buttons.forEach(function (btn) {
+      var on = btn.getAttribute('data-stage') === stage;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    count.textContent = String(shown);
+    if (push) {
+      try {
+        history.replaceState(null, '', window.location.pathname + (stage === 'all' ? '' : '?stage=' + stage));
+      } catch (e) {}
+      if (grid) grid.scrollIntoView({ block: 'start' });
+    }
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () { apply(btn.getAttribute('data-stage'), true); });
+  });
+
+  var wanted = new URLSearchParams(window.location.search).get('stage') || 'all';
+  if (!document.querySelector('.filter-btn[data-stage="' + wanted + '"]')) wanted = 'all';
+  apply(wanted, false);
+})();
+</script>
+</body>
+</html>

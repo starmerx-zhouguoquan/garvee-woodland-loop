@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "checked": "2026-12-15",
+  "currency": "USD",
+  "source": "https://www.garvee.com",
+  "note": "Price and availability snapshot from garvee.com product pages."
+ },
+ "products": {
+  "PAU_0HLGU4QH": {
+   "code": "PAU_0HLGU4QH",
+   "name": "42″ Clamp-On Debris Forks",
+   "spec": "2,500 lb · fits 42–48″ buckets",
+   "cat": "clearing",
+   "title": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets",
+   "priceCents": 18699,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh",
+   "image": "assets/products/PAU_0HLGU4QH.webp"
+  },
+  "PHO_102RBO90": {
+   "code": "PHO_102RBO90",
+   "name": "58″ Clamp-On Debris Forks",
+   "spec": "4,000 lb · for 60″ buckets",
+   "cat": "clearing",
+   "title": "Garvee 58\" Clamp-On Debris Forks for 60\" Tractor Buckets, 4000 LB Heavy-Duty 6-Tine Steel Attachment for Brush, Logs, Hay & Farm Cleanup",
+   "priceCents": 27599,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-clamp-debris-forks-pho-102rbo90",
+   "image": "assets/products/PHO_102RBO90.webp"
+  },
+  "PHO_155TBLQL": {
+   "code": "PHO_155TBLQL",
+   "name": "48″ Economy Root Grapple",
+   "spec": "3/8″ steel frame · quick-tach",
+   "cat": "clearing",
+   "title": "Garvee Attachments 48in Economy Skid Steer Root Grapple Bucket Attachment, 3/8in Thick Steel Frame, Quick Tach Mounting System",
+   "priceCents": 182299,
+   "available": false,
+   "url": "https://www.garvee.com/products/garvee-gaomon-attachments-48in-economy-skid-pho-155tblql",
+   "image": "assets/products/PHO_155TBLQL.webp"
+  },
+  "PHO_15L8ZVW9": {
+   "code": "PHO_15L8ZVW9",
+   "name": "48″ Bucket Tooth Bar",
+   "spec": "4,560 lb · fits cutting edges ≤ 1/2″",
+   "cat": "clearing",
+   "title": "Garvee 48\" Steel Bucket Tooth Bar for Tractor Loader, 4,560 Lbs Load Capacity, Removable Teeth, Powder Coated, Fits Cutting Edges ≤1/2\",  Effortless Installation, Excavation Use",
+   "priceCents": 18999,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-48-steel-bucket-tooth-bar-pho-15l8zvw9",
+   "image": "assets/products/PHO_15L8ZVW9.webp"
+  },
+  "PHO_15L84NOT": {
+   "code": "PHO_15L84NOT",
+   "name": "60″ Bucket Tooth Bar",
+   "spec": "4,560 lb · 6 replaceable teeth",
+   "cat": "clearing",
+   "title": "Garvee 60'' Tractor Bucket Tooth Bar Heavy Duty 4560 Lbs Load Capacity Replaceable 6 Teeth Powder Coated Bolt-On Design for Loader Skidsteer Excavation",
+   "priceCents": 20199,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-60-tractor-bucket-tooth-bar-pho-15l84not",
+   "image": "assets/products/PHO_15L84NOT.webp"
+  },
+  "PHO_0XQCGLKF": {
+   "code": "PHO_0XQCGLKF",
+   "name": "Tractor Bucket Protector, 2-Pack",
+   "spec": "Edge guard for lawn, gravel & snow",
+   "cat": "clearing",
+   "title": "Garvee 2Pcs Tractor Bucket Protector, Heavy Duty Steel Bucket Edge Guard for Lawn, Gravel Driveway, Snow and Leaf Removal",
+   "priceCents": 5599,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-tractor-bucket-protector-pho-0xqcglkf",
+   "image": "assets/products/PHO_0XQCGLKF.webp"
+  },
+  "PHO_33VU45B3": {
+   "code": "PHO_33VU45B3",
+   "name": "12-Ton Manual Log Splitter",
+   "spec": "2-speed · up to 18.7″ L × 8″ dia",
+   "cat": "firewood",
+   "title": "Garvee 12 Ton Hydraulic Log Splitter, Manual Wood Splitter with 2-Speed Operation & Built-In Wheels, Hand Powered Log Cutter for Firewood with Full Steel Construction, Max 18.7\" Log",
+   "priceCents": 24999,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-12-ton-hydraulic-log-splitter-pho-33vu45b3",
+   "image": "assets/products/PHO_33VU45B3.webp"
+  },
+  "PHO_33VUEB66": {
+   "code": "PHO_33VUEB66",
+   "name": "12-Ton Log Splitter, Spring Return",
+   "spec": "Manual hydraulic · built-in wheels",
+   "cat": "firewood",
+   "title": "Garvee Hydraulic Log Splitter Wood Cutter 12 Ton Manual Powerful Steel Beam Spring-Loaded Return Knob Built-in Wheels Portable for Outdoor Use",
+   "priceCents": 25199,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-hydraulic-log-splitter-wood-cutter-pho-33vueb66",
+   "image": "assets/products/PHO_33VUEB66.webp"
+  },
+  "PTH_33PCIC5K": {
+   "code": "PTH_33PCIC5K",
+   "name": "12-Ton Log Splitter with Log Cradle",
+   "spec": "18″ logs · 37″ handles",
+   "cat": "firewood",
+   "title": "Garvee Manual Hydraulic Log Splitter 12 Ton Force for 18\" Logs 37\" Handles Log Cradle and Portable Wheels",
+   "priceCents": 24599,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-12-ton-manual-hydraulic-log-splitter-18-inch-orange-black-pth-33pcic5k",
+   "image": "assets/products/PTH_33PCIC5K.webp"
+  },
+  "PTH_33PCZPEJ": {
+   "code": "PTH_33PCZPEJ",
+   "name": "12-Ton Splitter, Cradle + Spring Return",
+   "spec": "37″ handles · portable wheels",
+   "cat": "firewood",
+   "title": "Garvee Manual Log Splitter 12 Ton Hydraulic Force 37\" Handles Log Cradle Spring Return for Firewood Gray Black",
+   "priceCents": 24599,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-12-ton-manual-hydraulic-log-splitter-18-inch-gray-black-pth-33pczpej",
+   "image": "assets/products/PTH_33PCZPEJ.webp"
+  },
+  "PHO_0ZJ3Q0XK": {
+   "code": "PHO_0ZJ3Q0XK",
+   "name": "28″ 4-Claw Log Lifting Tongs",
+   "spec": "5,500 lb static · 4,409 lb dynamic",
+   "cat": "logs",
+   "title": "Garvee 28\" 4-Claw Log Lifting Tongs, 5500 lb Static and 4409 lb Dynamic, 32\" Max Opening, Red Carbon Steel Grapple",
+   "priceCents": 11399,
+   "available": true,
+   "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3",
+   "image": "assets/products/PHO_0ZJ3Q0XK.webp"
+  },
+  "PHO_0ZJ84PP4": {
+   "code": "PHO_0ZJ84PP4",
+   "name": "60″ Steel Cant Hook",
+   "spec": "Rubber grip · adjustable hook",
+   "cat": "logs",
+   "title": "Garvee 60in Steel Cant Hook for Logs, Rubber Grip, Adjustable Hook, Log Roller Tool for Sawyers, Loggers, Wood Workers, Firewood Enthusiasts, Red",
+   "priceCents": 6899,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-wood-peavey-log-turner-tool-pho-0zj84pp4",
+   "image": "assets/products/PHO_0ZJ84PP4.webp"
+  },
+  "PHO_11YQAS1R": {
+   "code": "PHO_11YQAS1R",
+   "name": "51″ Timberjack Log Lifter",
+   "spec": "Adjustable log roller / cant hook",
+   "cat": "logs",
+   "title": "Garvee 51 Inch Timberjack Log Lifter, Adjustable Log Roller Cant Hook, Log Roller Tool Heavy Duty Steel Log Jack, Logging Tools for Rolling and Raising Up The Logs with Grip Handle",
+   "priceCents": 6299,
+   "available": false,
+   "url": "https://www.garvee.com/products/51-inch-timberjack-log-lifter-pho-11yqas1r",
+   "image": "assets/products/PHO_11YQAS1R.webp"
+  },
+  "PHO_12AI01SC": {
+   "code": "PHO_12AI01SC",
+   "name": "9 ft Rail Mill Guide System",
+   "spec": "3 crossbar kits · chainsaw mill",
+   "cat": "logs",
+   "title": "Garvee 9FT Rail Mill Guide System 3 Crossbar Kits Work with Chainsaw Mill, Aluminum Adjustable Saw Milling Rails System for Builders and Woodworkers",
+   "priceCents": 8399,
+   "available": false,
+   "url": "https://www.garvee.com/products/9ft-rail-mill-guide-system-pho-12ai01sc",
+   "image": "assets/products/PHO_12AI01SC.webp"
+  },
+  "PPG_339HGBYP": {
+   "code": "PPG_339HGBYP",
+   "name": "12 ft Rail Mill Guide System",
+   "spec": "4 felling wedges included",
+   "cat": "logs",
+   "title": "Garvee Rail Mill Guide System with 4 Tree Felling Wedges, 12 Ft Aluminum Adjustable Saw Milling Rails System Work with Chainsaw Mill for Builders and Woodworkers",
+   "priceCents": 10599,
+   "available": false,
+   "url": "https://www.garvee.com/products/garvee-rail-mill-guide-system-with-ppg-339hgbyp",
+   "image": "assets/products/PPG_339HGBYP.webp"
+  },
+  "MPG_35T9WUMX": {
+   "code": "MPG_35T9WUMX",
+   "name": "48″ Skid Steer Pallet Forks",
+   "spec": "4,000 lb · quick-attach frame",
+   "cat": "lift",
+   "title": "Garvee 4000 lb Skid Steer Pallet Forks, 46\" Quick Attach Frame with 48\" Fork Blades for Tractors and Loaders, Green",
+   "priceCents": 75699,
+   "available": false,
+   "url": "https://www.garvee.com/products/garvee-4000-lb-skid-steer-pallet-forks-48-inch-green-mpg-35t9wumx",
+   "image": "assets/products/MPG_35T9WUMX.webp"
+  },
+  "PAU_0GDZDHC0": {
+   "code": "PAU_0GDZDHC0",
+   "name": "60″ Clamp-On Pallet Forks",
+   "spec": "4,000 lb · adjustable stabilizer",
+   "cat": "lift",
+   "title": "Garvee 60\" Clamp-On Pallet Forks, 4000 lb Tractor Bucket Forks with Adjustable Stabilizer Bar for Loader, Skid Steer & Farm Use",
+   "priceCents": 19999,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-pallet-forks-60-4000-lbs-pau-0gdzdhc0",
+   "image": "assets/products/PAU_0GDZDHC0.webp"
+  },
+  "PAU_0GDQ9D9B": {
+   "code": "PAU_0GDQ9D9B",
+   "name": "43″ Clamp-On Pallet Forks",
+   "spec": "1,500 lb · adjustable stabilizer",
+   "cat": "lift",
+   "title": "Garvee 43\" 1500lbs Clamp on Pallet Forks, Heavy Duty Forks for Tractor Skid Steer Loader Bucket, Heavy Duty Quick Attach Forks with Adjustable Stabilizer Bar (17.5\"-35\")",
+   "priceCents": 11299,
+   "available": true,
+   "url": "https://www.garvee.com/products/clamp-on-pallet-forks-pau_0gdq9d9b",
+   "image": "assets/products/PAU_0GDQ9D9B.webp"
+  },
+  "PHO_0ZWZCI0M": {
+   "code": "PHO_0ZWZCI0M",
+   "name": "50″ 3-Point Pallet Forks",
+   "spec": "1,500 lb · adjustable 28–45″ width",
+   "cat": "lift",
+   "title": "Garvee 50\" 3 Point Pallet Forks,1500Lbs Capacity Adjustable Width Range(28\"-45\") Pallet Fork Attachments,3 Point Hitch Pallet Forks for Tractor Category 1",
+   "priceCents": 31099,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-50-3-point-pallet-forks-pho-0zwzci0m",
+   "image": "assets/products/PHO_0ZWZCI0M.webp"
+  },
+  "PHO_119VZ8VK": {
+   "code": "PHO_119VZ8VK",
+   "name": "52″ Rear Grading Blade",
+   "spec": "Cat 0 / Cat 1 · 3-point hitch",
+   "cat": "ground",
+   "title": "Garvee 3 Point Rear Grading Blade for CAT_0 & CAT_1 Tractor, 52\" Width Heavy Duty Steel Scraper for Grading Driveways, Arenas, Top Soil, Gravel and More",
+   "priceCents": 25499,
+   "available": true,
+   "url": "https://www.garvee.com/products/3-point-rear-grading-blade-pho-119vz8vk",
+   "image": "assets/products/PHO_119VZ8VK.webp"
+  },
+  "PHO_11A87HMT": {
+   "code": "PHO_11A87HMT",
+   "name": "60″ Pine Straw Rake",
+   "spec": "Cat 0/1 · 26 coil-spring tines",
+   "cat": "ground",
+   "title": "Garvee 60 Inch Pine Straw Rake - 26pcs 8mm Coil Spring Tines Durable Powder Coated Steel Tow Behind Landscape Rake with 3 Point Hitch Receiver Attachment Fit to Cat0 Cat 1 Tractors for Leaves Grass, Yellow",
+   "priceCents": 22499,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-gaomon-pine-straw-rake-60-pho-0ztwyy84-1",
+   "image": "assets/products/PHO_11A87HMT.webp"
+  },
+  "PHO_15EYKU5K": {
+   "code": "PHO_15EYKU5K",
+   "name": "4 ft Drag Harrow",
+   "spec": "Surface grading for gravel & soil",
+   "cat": "ground",
+   "title": "Garvee 4 FT Drag Harrow Driveway Grader, Heavy Duty Power Rake, Driveway Drag for Gravel W/ 6 FT Chain, Tow Behind Lawn Rake for ATV, UTV, Tractor, Mower, Land Leveler for Gravel, Sand, Soil, Hay",
+   "priceCents": 8999,
+   "available": true,
+   "url": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15eyku5k",
+   "image": "assets/products/PHO_15EYKU5K.webp"
+  },
+  "PPG_33MTQ7DU": {
+   "code": "PPG_33MTQ7DU",
+   "name": "48″ Pine Straw Rake",
+   "spec": "Fits 2″ receiver · steel spring tines",
+   "cat": "ground",
+   "title": "Garvee 48\" Durable Pine Straw Rake Steel Spring Landscape Rake Fits 2\" Receiver for Lawn Tractors or ATV/UTV，Black",
+   "priceCents": 17399,
+   "available": false,
+   "url": "https://www.garvee.com/products/garvee-4ft-durable-pine-straw-rake-ppg-33mtq7du",
+   "image": "assets/products/PPG_33MTQ7DU.webp"
+  }
+ }
+}

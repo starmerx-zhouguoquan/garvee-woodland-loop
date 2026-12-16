@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__PRODUCTS_TITLE__</title>
+<meta name="description" content="__PRODUCTS_DESC__">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="theme-color" content="#0e3050">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GARVEE">
+<meta property="og:title" content="__PRODUCTS_TITLE__">
+<meta property="og:description" content="__PRODUCTS_DESC__">
+<script type="application/ld+json">__PRODUCT_JSON_LD__</script>
+<style>
+@font-face{font-family:"Barlow";src:url("assets/fonts/barlow-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow";src:url("assets/fonts/barlow-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow";src:url("assets/fonts/barlow-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow";src:url("assets/fonts/barlow-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow";src:url("assets/fonts/barlow-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url("assets/fonts/barlow-condensed-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url("assets/fonts/barlow-condensed-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url("assets/fonts/barlow-condensed-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}
+:root{--navy:#0e3050;--navy-deep:#08243c;--orange:#e7651c;--orange-deep:#b8470a;--ink:#162b3c;--ink-soft:#304b5e;--muted:#586d7d;--line:#dbe4ea;--line-soft:#e9eef2;--sand:#faf8f3;--ice:#eef4f8;--green:#1e6c46;--display:"Barlow Condensed","Arial Narrow","Helvetica Neue",sans-serif;--sans:"Barlow","Helvetica Neue","Segoe UI",Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.58;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}
+:focus-visible{outline:2px solid var(--orange-deep);outline-offset:3px;border-radius:3px}
+.wrap{width:min(1240px,calc(100% - 48px));margin-inline:auto}
+.eyebrow{margin:0 0 12px;color:var(--orange-deep);font-size:11px;font-weight:750;letter-spacing:.14em;line-height:1.4;text-transform:uppercase}
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:74px}
+.brand{display:inline-flex;align-items:center;gap:13px;flex:0 0 auto}
+.brand-mark{font-family:var(--display);font-size:32px;line-height:1;font-weight:800;letter-spacing:-.025em;color:var(--navy)}
+.brand-sub{padding-left:13px;border-left:1px solid #c5d3dd;color:var(--muted);font-size:8.5px;font-weight:700;line-height:1.35;letter-spacing:.13em}
+.nav{display:flex;align-items:center;gap:27px;font-size:13.5px;font-weight:600;color:#2f495d}
+.nav a{padding:7px 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a.is-current{color:var(--orange-deep);border-bottom-color:var(--orange)}
+.header-cta{display:inline-flex;padding:10px 17px;border-radius:6px;background:var(--orange-deep);color:#fff;font-size:13px;font-weight:700;line-height:1.2}
+.catalog-hero{padding:clamp(38px,5vw,66px) 0 clamp(24px,3vw,36px);background:var(--sand);border-bottom:1px solid var(--line)}
+.catalog-hero h1{font-family:var(--display);font-size:clamp(3rem,5.2vw,4.8rem);font-weight:800;line-height:.9;letter-spacing:-.012em;color:var(--navy)}
+.catalog-hero p.lead{max-width:44em;margin-top:17px;color:var(--muted);font-size:15px;line-height:1.75}
+.catalog-hero p.lead a{padding-bottom:2px;border-bottom:1px solid var(--orange);color:var(--navy);font-weight:650}
+.catalog{padding:28px 0 64px}
+.filter-bar{display:flex;flex-wrap:wrap;align-items:flex-end;gap:11px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 14px 32px rgba(14,48,80,.05)}
+.field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.field > span,.check > span{font-size:9.5px;font-weight:750;letter-spacing:.11em;line-height:1.4;text-transform:uppercase;color:var(--muted)}
+.field-search{flex:1 1 260px}
+.field select,.field input[type=search]{height:39px;border:1px solid #c5d3dd;border-radius:6px;background:#fff;color:var(--navy);font:inherit;font-size:13px;padding:0 10px;min-width:0}
+.field input[type=search]{width:100%}
+.field select{min-width:150px}
+.field-check{display:flex;align-items:center;gap:8px;height:39px;padding:0 4px;font-size:13px;font-weight:600;color:var(--navy);white-space:nowrap}
+.field-check input{width:16px;height:16px;accent-color:var(--orange-deep)}
+.btn-clear{height:39px;padding:0 13px;border:1px solid #c5d3dd;border-radius:6px;background:#fff;color:var(--navy);font-size:12px;font-weight:700;cursor:pointer}
+.btn-clear:hover{border-color:var(--orange-deep);color:var(--orange-deep)}
+.result-line{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin:22px 0 12px;color:var(--muted);font-size:12px;line-height:1.6}
+.result-line strong{font-family:var(--display);font-size:1.6rem;font-weight:700;color:var(--navy);line-height:1}
+.result-note{margin:0;max-width:48em;color:var(--muted);font-size:11.5px;line-height:1.6}
+.card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;transition:border-color .16s,box-shadow .16s}
+.card:hover{border-color:#d2b69d;box-shadow:0 12px 28px rgba(14,48,80,.07)}
+.card-media{display:grid;place-items:center;aspect-ratio:1.05;padding:10px;background:#f5f8f9;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:contain;transition:transform .2s}
+.card:hover .card-media img{transform:scale(1.025)}
+.card-body{display:flex;flex:1;flex-direction:column;gap:6px;padding:12px 13px 11px}
+.card-family{color:var(--orange-deep);font-size:9px;font-weight:700;letter-spacing:.11em;line-height:1.4;text-transform:uppercase}
+.card-name{font-size:13.5px;font-weight:650;line-height:1.32;color:var(--navy);letter-spacing:-.005em}
+.card-name a:hover{color:var(--orange-deep)}
+.card-mid{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 8px;margin-top:2px}
+.card-price{font-family:var(--display);font-size:1.65rem;line-height:1;font-weight:700;color:var(--navy)}
+.card-rating{color:#78612f;font-size:10px;white-space:nowrap}
+.card-rating small{font-size:9px;color:#7d8d99}
+.card-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px;margin-top:auto;padding-top:5px;border-top:1px solid var(--line-soft)}
+.stock{display:inline-flex;align-items:center;gap:5px;font-size:9px;font-weight:600;line-height:1.4;color:var(--muted)}
+.stock i{display:block;width:5px;height:5px;border-radius:50%;background:currentColor}
+.stock.in{color:var(--green)}.stock.out{color:#8a7349}
+.card-view{color:var(--orange-deep);font-size:10.5px;font-weight:700;line-height:1.4;white-space:nowrap}
+.card-view.muted{color:var(--muted);font-weight:500}
+.no-results{padding:30px 18px;border:1px dashed #b9c7d2;border-radius:10px;text-align:center;color:var(--muted);font-size:14px}
+.catalog-foot{margin:26px 0 0;color:var(--muted);font-size:11px;line-height:1.75}
+.catalog-foot a{padding-bottom:1px;border-bottom:1px solid var(--orange);color:var(--navy);font-weight:650}
+.site-footer{padding:27px 0 22px;background:var(--navy-deep);color:#b9ccdb;font-size:11px;line-height:1.7}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600}
+.footer-links a:hover{color:#fff}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand .brand-mark{color:#fff;font-size:27px}
+.footer-brand .brand-sub{color:#8ba3b5;border-left-color:rgba(255,255,255,.22)}
+@media(max-width:1100px){.card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.nav{gap:18px;font-size:12.5px}}
+@media(max-width:900px){
+  .nav{display:none}
+  .card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .header-inner{height:66px}
+  .catalog-hero h1{font-size:clamp(2.8rem,7.7vw,4.2rem)}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 32px)}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .filter-bar{padding:12px;gap:9px}
+  .field{flex:1 1 145px}
+  .field-search{flex-basis:100%}
+  .field select{width:100%;min-width:0}
+  .field-check{flex:1 1 auto}
+  .card-body{padding:10px 11px 10px}
+  .card-name{font-size:13px}
+  .card-price{font-size:1.45rem}
+}
+@media(max-width:460px){
+  .card-grid{grid-template-columns:1fr 1fr}
+  .field{flex:1 1 130px}
+  .field select{min-width:0}
+  .card-media{aspect-ratio:1.12}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
+
+:root{--sand:#eef4f8;--ice:#f2f7fa}
+.site-header{background:var(--navy);border-bottom-color:transparent;box-shadow:0 2px 12px rgba(4,24,43,.16)}
+.site-header .brand-mark{color:#fff}
+.site-header .brand-sub{color:#b9d0df;border-left-color:rgba(255,255,255,.25)}
+.site-header .nav{color:#d6e7f2}
+.site-header .nav a:hover,.site-header .nav a.is-current{color:#fff;border-bottom-color:#ff9d64}
+.site-header .header-cta{background:var(--orange)}
+.site-header .header-cta:hover{background:#cc5710}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html#top" aria-label="GARVEE Woodland Solutions home">
+      <span class="brand-mark">GARVEE</span>
+      <span class="brand-sub">WOODLAND<br>SOLUTIONS</span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html#guide">The guide</a>
+      <a href="blog.html">Blog</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="is-current" href="products.html">Catalog</a>
+    </nav>
+    <a class="header-cta" href="index.html#guide">Find my stage</a>
+  </div>
+</header>
+<main>
+  <section class="catalog-hero" aria-labelledby="catalog-title">
+    <div class="wrap">
+      <p class="eyebrow">The GARVEE clearing catalog</p>
+      <h1 id="catalog-title">Find the right size for your stage.</h1>
+      <p class="lead">__N_PRODUCTS__ GARVEE products for brush and log clearing, grouped by family. Search by size, capacity or type—or filter by stage and availability. New here? <a href="index.html#guide">Start with the guide</a>.</p>
+    </div>
+  </section>
+  <section class="catalog" id="catalog" aria-label="Product catalog">
+    <div class="wrap">
+      <form class="filter-bar" id="filters" role="search" aria-label="Filter clearing products" onsubmit="return false">
+        <label class="field field-search"><span>Search size, capacity or type</span>
+          <input type="search" id="q" name="q" placeholder="Try 2,000 lb, clamp-on, 43 in…" autocomplete="off">
+        </label>
+        <label class="field"><span>Stage</span>
+          <select id="stage" name="stage">
+            <option value="">All stages</option>
+__STAGE_OPTIONS__
+          </select>
+        </label>
+        <label class="field"><span>Family</span>
+          <select id="family" name="family">
+            <option value="">All families</option>
+__FAMILY_OPTIONS__
+          </select>
+        </label>
+        <label class="field"><span>Sort</span>
+          <select id="sort" name="sort">
+            <option value="reviews">Most reviewed</option>
+            <option value="rating">Highest rated</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+          </select>
+        </label>
+        <label class="field-check"><input type="checkbox" id="instock" name="instock"> In stock only</label>
+        <button class="btn-clear" id="clear" type="button">Clear filters</button>
+      </form>
+
+      <div class="result-line">
+        <p><strong id="result-count">__N_PRODUCTS__</strong> <span>of __N_PRODUCTS__ products</span></p>
+        <p class="result-note">Stage 07 (Season-end care) is guide-only and has no product picks. Prices, stock and ratings were checked on garvee.com on __CHECKED__.</p>
+      </div>
+
+      <div class="card-grid" id="grid">
+__PRODUCT_CARDS__
+      </div>
+      <p class="no-results" id="no-results" hidden>No products match these filters. Try a different search, or <button class="btn-clear" type="button" id="clear2">clear the filters</button>.</p>
+      <p class="catalog-foot">Prices and availability are a point-in-time snapshot. Check the product page and your machine's manual before ordering. Some products may be out of stock. <a href="index.html#safety">Read the safety &amp; local rules notes</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">GARVEE</span>
+      <span class="brand-sub">WOODLAND<br>SOLUTIONS</span>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html#guide">The guide</a>
+      <a href="blog.html">GARVEE blog</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#safety">Safety &amp; local rules</a>
+      <a href="index.html#top">Back to main guide</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var grid = document.getElementById('grid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var q = document.getElementById('q');
+  var family = document.getElementById('family');
+  var stage = document.getElementById('stage');
+  var sort = document.getElementById('sort');
+  var instock = document.getElementById('instock');
+  var resultCount = document.getElementById('result-count');
+  var noResults = document.getElementById('no-results');
+
+  function num(c, key) { var v = c.getAttribute(key); return v === null || v === '' ? -1 : parseFloat(v); }
+  function normSearch(value) {
+    return String(value).toLowerCase()
+      .replace(/[\u2018\u2019\u201a\u201b\u2032]/g, "'")
+      .replace(/[\u201c\u201d\u201e\u201f\u2033]/g, '"')
+      .replace(/[\u2010-\u2015\u2212]/g, '-')
+      .replace(/[\u00a0\u200e\u200f\u200b]/g, ' ')
+      .replace(/["\u201c\u201d\u2033]/g, ' in ')
+      .replace(/(\d),(?=\d{3}\b)/g, '$1')
+      .replace(/\b(inches?|inch)\b/g, ' in ')
+      .replace(/\b(lbs?|pounds?)\b/g, ' lb ')
+      .replace(/\b(tons?)\b/g, ' ton ')
+      .replace(/\b(feet|foot)\b/g, ' ft ')
+      .replace(/\b(horsepower)\b/g, ' hp ')
+      .replace(/(\d)\s*(in|lb|ft|ton|hp|cc|mm|cm)\b/g, '$1 $2')
+      .replace(/[^a-z0-9.]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+  cards.forEach(function (c) { c.setAttribute('data-search', normSearch(c.getAttribute('data-search') || '')); });
+
+
+  function apply() {
+    var term = normSearch(q.value);
+    var fam = family.value;
+    var st = stage.value;
+    var stockOnly = instock.checked;
+    var visible = [];
+    cards.forEach(function (c) {
+      var ok = (!term || c.getAttribute('data-search').indexOf(term) > -1)
+        && (!fam || c.getAttribute('data-family') === fam)
+        && (!st || c.getAttribute('data-stage') === st)
+        && (!stockOnly || c.getAttribute('data-stock') === '1');
+      c.hidden = !ok;
+      if (ok) visible.push(c);
+    });
+    var mode = sort.value;
+    cards.sort(function (a, b) {
+      if (mode === 'price-asc' || mode === 'price-desc') {
+        var pa = num(a, 'data-price'), pb = num(b, 'data-price');
+        if (pa < 0) pa = Number.MAX_SAFE_INTEGER;
+        if (pb < 0) pb = Number.MAX_SAFE_INTEGER;
+        return mode === 'price-asc' ? pa - pb : (pb === Number.MAX_SAFE_INTEGER ? -1 : (pa === Number.MAX_SAFE_INTEGER ? 1 : pb - pa));
+      }
+      if (mode === 'rating') {
+        var ra = num(a, 'data-rating'), rb = num(b, 'data-rating');
+        if (ra !== rb) return rb - ra;
+      }
+      var ca = num(a, 'data-reviews'), cb = num(b, 'data-reviews');
+      if (ca !== cb) return cb - ca;
+      return num(b, 'data-rating') - num(a, 'data-rating');
+    });
+    cards.forEach(function (c) { grid.appendChild(c); });
+    resultCount.textContent = String(visible.length);
+    noResults.hidden = visible.length > 0;
+  }
+
+  ['input', 'change'].forEach(function (ev) {
+    [q, family, stage, sort, instock].forEach(function (el) { el.addEventListener(ev, apply); });
+  });
+  function clearAll() {
+    q.value = ''; family.value = ''; stage.value = ''; sort.value = 'reviews'; instock.checked = false;
+    apply();
+  }
+  document.getElementById('clear').addEventListener('click', clearAll);
+  document.getElementById('clear2').addEventListener('click', clearAll);
+
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('stage')) { stage.value = params.get('stage'); }
+  if (params.get('family')) { family.value = params.get('family'); }
+  if (params.get('q')) { q.value = params.get('q'); }
+  if (params.get('instock') === '1') { instock.checked = true; }
+  apply();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "c_gv_187_manual",
+      "object": "GARVEE 12-Ton Manual Log Splitter",
+      "judgment": "The GARVEE 12-Ton Manual Log Splitter lists a maximum log capacity of 18.7 in. length by 8.0 in. diameter.",
+      "quote": "Max Log Capacity: 18.7\" Length x 8.0\" Diameter (475 mm x 203 mm)",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "18.7 in",
+          "quote": "18.7\" Length"
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "8.0 in",
+          "quote": "8.0\" Diameter"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-12-ton-hydraulic-log-splitter-pho-33vu45b3",
+        "quote": "Max Log Capacity: 18.7\" Length x 8.0\" Diameter (475 mm x 203 mm)"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_gv_187_spring",
+      "object": "GARVEE 12-Ton Log Splitter, Spring Return",
+      "judgment": "The GARVEE 12-Ton Log Splitter, Spring Return lists a maximum log length of 18.7 in. and a maximum log diameter of 8 in.",
+      "quote": "Max Log Length: 18.7 Inches (475 mm) | Max Log Diameter: 8 Inches (200 mm)",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "18.7 in",
+          "quote": "Max Log Length: 18.7 Inches (475 mm)"
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "8 in",
+          "quote": "Max Log Diameter: 8 Inches (200 mm)"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-hydraulic-log-splitter-wood-cutter-pho-33vueb66",
+        "quote": "Max Log Length: 18.7 Inches (475 mm) | Max Log Diameter: 8 Inches (200 mm)"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_gv_18_cradle",
+      "object": "GARVEE 12-Ton Log Splitter with Log Cradle",
+      "judgment": "The GARVEE 12-Ton Log Splitter with Log Cradle lists a maximum log length of 18 in. and a maximum log width of 8 in.",
+      "quote": "Maximum Log Length: 18\" | Maximum Log Width: 8\"",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "18 in",
+          "quote": "Maximum Log Length: 18\""
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "8 in",
+          "quote": "Maximum Log Width: 8\""
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-12-ton-manual-hydraulic-log-splitter-18-inch-orange-black-pth-33pcic5k",
+        "quote": "Maximum Log Length: 18\" | Maximum Log Width: 8\""
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_gv_177_pth",
+      "object": "GARVEE 12-Ton Manual Hydraulic Log Splitter, 17.7 in.",
+      "judgment": "This listing gives a maximum log length of 17.7 in. and a maximum log diameter of 7.9 in.",
+      "quote": "Maximum Log Length: 17.7\" | Maximum Log Diameter: 7.9\"",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "17.7 in",
+          "quote": "Maximum Log Length: 17.7\""
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "7.9 in",
+          "quote": "Maximum Log Diameter: 7.9\""
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-12-ton-hydraulic-log-splitter-pth-33pc9kz2",
+        "quote": "Maximum Log Length: 17.7\" | Maximum Log Diameter: 7.9\""
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_umn_force",
+      "object": "splitting force",
+      "judgment": "Splitting force depends on hydraulic pressure as well as cylinder diameter.",
+      "quote": "Splitting force is a factor of both hydraulic pressure and cylinder diameter.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://rvs.umn.edu/Uploads/EducationalMaterials/89d867ad-7499-40f6-8052-85d691352628.pdf",
+        "quote": "Splitting force is a factor of both hydraulic pressure and cylinder diameter."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_umn_tractor",
+      "object": "compact-tractor log splitters",
+      "judgment": "For a compact-tractor owner, a tractor-hydraulic log splitter avoids maintaining another small engine and may give better performance.",
+      "quote": "if you own a compact tractor, a better choice might be a log splitter powered by your tractor’s hydraulic system",
+      "conditions": [
+        {
+          "key": "owns_compact_tractor",
+          "value": "true",
+          "quote": "if you own a compact tractor"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://rvs.umn.edu/Uploads/EducationalMaterials/89d867ad-7499-40f6-8052-85d691352628.pdf",
+        "quote": "if you own a compact tractor, a better choice might be a log splitter powered by your tractor’s hydraulic system"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_mu_area",
+      "object": "split firewood",
+      "judgment": "More surface area lets firewood dry faster and burn better.",
+      "quote": "The greater the surface area, the faster wood dries and the better it burns.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g5451",
+        "quote": "The greater the surface area, the faster wood dries and the better it burns."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_mu_final",
+      "object": "firewood piece size",
+      "judgment": "Decide the maximum single cross-section dimension before splitting; it should be slightly smaller than the smallest dimension of the stove door.",
+      "quote": "Before starting to split the wood, decide on a maximum single cross-section dimension",
+      "conditions": [
+        {
+          "key": "stove_door",
+          "value": "piece cross-section slightly smaller than smallest stove-door dimension",
+          "quote": "slightly smaller than the smallest dimension of your stove door"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g5451",
+        "quote": "Before starting to split the wood, decide on a maximum single cross-section dimension"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-15"
+      }
+    },
+    {
+      "id": "c_so_24_dry",
+      "object": "24-inch oak log splitter",
+      "judgment": "SO semantic claim: for dry, straight-grained 24-inch oak rounds, look for a 27- to 35-ton gas splitter.",
+      "quote": "27- to 35-ton gas log splitter",
+      "conditions": [
+        {
+          "key": "wood_condition",
+          "value": "dry/seasoned and straight-grained oak",
+          "quote": "if the oak is dry/seasoned and straight-grained"
+        }
+      ],
+      "confidence": 0.9,
+      "source": {
+        "type": "editor",
+        "path": "SO/exports/so-flow-agri-v2.xlsx",
+        "sheet": "3_语义_claim",
+        "quote": "you should look for a 27- to 35-ton gas log splitter"
+      },
+      "verification": {
+        "status": "pending",
+        "note": "SO semantic claim from an AI answer; not independently verified by a manufacturer or extension source."
+      }
+    },
+    {
+      "id": "c_so_24_fresh",
+      "object": "fresh 24-inch oak log splitter",
+      "judgment": "SO semantic claim: for large, fresh oak rounds a 30- to 35-ton vertical/horizontal splitter is reliable.",
+      "quote": "30- to 35-ton vertical/horizontal splitter",
+      "conditions": [
+        {
+          "key": "wood_condition",
+          "value": "large, fresh oak trees",
+          "quote": "if you regularly process large, fresh oak trees"
+        }
+      ],
+      "confidence": 0.8,
+      "source": {
+        "type": "editor",
+        "path": "SO/exports/so-flow-agri-v2.xlsx",
+        "sheet": "3_语义_claim",
+        "quote": "a 30- to 35-ton vertical/horizontal splitter is the reliable choice"
+      },
+      "verification": {
+        "status": "pending",
+        "note": "SO semantic claim from an AI answer; not independently verified."
+      }
+    },
+    {
+      "id": "c_so_18_dia",
+      "object": "18-inch hardwood round",
+      "judgment": "SO semantic claim: an 18-inch hardwood round typically needs 20+ tons or should be halved/quartered first.",
+      "quote": "18-in hardwood rounds typically need 20+ tons or should be halved/quartered first.",
+      "conditions": [
+        {
+          "key": "log_diameter",
+          "value": "18 in",
+          "quote": "18-in hardwood rounds"
+        }
+      ],
+      "source": {
+        "type": "editor",
+        "path": "SO/exports/so-flow-agri-v2.xlsx",
+        "sheet": "3_语义_claim",
+        "quote": "18-in hardwood rounds typically need 20+ tons or should be halved/quartered first."
+      },
+      "verification": {
+        "status": "pending",
+        "note": "SO semantic claim from an AI answer; no confidence was recorded."
+      }
+    }
+  ]
+}

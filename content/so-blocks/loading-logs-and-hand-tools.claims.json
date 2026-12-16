@@ -1,0 +1,380 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "logs_g2_timberjack",
+      "object": "GARVEE 46\" Timberjack Log Lifter (PPG_35U7SY4E)",
+      "judgment": "The 46 in. timberjack lists a 46 in. handle, logs up to 19 in. in diameter, carbon steel construction, an adjustable cant hook, a rubber grip and a 10.47 lb item weight; no lift height or load limit is listed.",
+      "quote": "Handle Length 46\" Max Log Diameter Up to 19\" Material Carbon Steel",
+      "conditions": [
+        {
+          "key": "handle_length",
+          "value": "46 in",
+          "quote": "Handle Length 46\""
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "up to 19 in",
+          "quote": "Max Log Diameter Up to 19\""
+        },
+        {
+          "key": "hook_type",
+          "value": "adjustable cant hook",
+          "quote": "Hook Type Adjustable Cant Hook"
+        },
+        {
+          "key": "grip",
+          "value": "rubber grip",
+          "quote": "Grip Rubber Grip"
+        },
+        {
+          "key": "item_weight",
+          "value": "10.47 lb",
+          "quote": "Item Weight 10.47 lb"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-46-steel-log-roller-log-ppg-35u7sy4e",
+        "quote": "Handle Length 46\" Max Log Diameter Up to 19\" Material Carbon Steel"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Live GARVEE page fetched 16 Dec 2026; In Stock."
+      }
+    },
+    {
+      "id": "logs_g2_canthook",
+      "object": "GARVEE 60″ Steel Cant Hook (PHO_0ZJ84PP4)",
+      "judgment": "The 60 in. steel cant hook lists a 60 in. handle, carbon steel, 'Weight Limit 35 Pounds' and a 14 lb item weight, with no explanation of the 35 lb limit; its description lists logs from 8 to 32 in. in diameter and a carbon steel spike and logging hook.",
+      "quote": "Handle Length 60 inches Weight Limit 35 Pounds Item Weight 14 pounds",
+      "conditions": [
+        {
+          "key": "handle_length",
+          "value": "60 in",
+          "quote": "Handle Length 60 inches"
+        },
+        {
+          "key": "weight_limit_as_printed",
+          "value": "35 lb, meaning unexplained",
+          "quote": "Weight Limit 35 Pounds"
+        },
+        {
+          "key": "item_weight",
+          "value": "14 lb",
+          "quote": "Item Weight 14 pounds"
+        },
+        {
+          "key": "log_diameter_range",
+          "value": "8 to 32 in (description)",
+          "quote": "Perfect for handling logs from 8 to 32 inches in diameter."
+        },
+        {
+          "key": "tip_wording",
+          "value": "description says carbon steel spike and logging hook",
+          "quote": "Built with heavy-duty carbon steel spike and logging hook"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-wood-peavey-log-turner-tool-pho-0zj84pp4",
+        "quote": "Handle Length 60 inches Weight Limit 35 Pounds Item Weight 14 pounds"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_tongs",
+      "object": "GARVEE 28″ 4-Claw Log Lifting Tongs (PHO_0ZJ3Q0XK)",
+      "judgment": "The 28 in. four-claw lifting tongs list a 5,500 lb static load, a 4,409 lb dynamic load and a 32 in. maximum opening.",
+      "quote": "Static Load Capacity 5500 pounds Dynamic Load Capacity 4409 pounds Maximum Opening 32 inches",
+      "conditions": [
+        {
+          "key": "static_load",
+          "value": "5,500 lb",
+          "quote": "Static Load Capacity 5500 pounds"
+        },
+        {
+          "key": "dynamic_load",
+          "value": "4,409 lb",
+          "quote": "Dynamic Load Capacity 4409 pounds"
+        },
+        {
+          "key": "max_opening",
+          "value": "32 in",
+          "quote": "Maximum Opening 32 inches"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3",
+        "quote": "Static Load Capacity 5500 pounds Dynamic Load Capacity 4409 pounds Maximum Opening 32 inches"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_48canthook",
+      "object": "GARVEE 48\" Cant Hook Logging Tool with Rubber Grip (PHO_0ZJ6F1QP)",
+      "judgment": "The 48 in. cant hook listing describes a detachable bottom bracket and a lift that raises logs up to 9 inches off the ground; the page lists a 17 lb item weight and no maximum log diameter or load limit.",
+      "quote": "The Lumberjack Log Lift effortlessly elevates logs up to 9 inches off the ground",
+      "conditions": [
+        {
+          "key": "lift",
+          "value": "up to 9 in",
+          "quote": "The Lumberjack Log Lift effortlessly elevates logs up to 9 inches off the ground"
+        },
+        {
+          "key": "bracket",
+          "value": "detachable bottom bracket converts it to a log roller",
+          "quote": "The detachable bottom bracket transforms it into a log roller"
+        },
+        {
+          "key": "item_weight",
+          "value": "17 lb",
+          "quote": "Item Weight 17 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-48-cant-hook-logging-tool-pho-0zj6f1qp",
+        "quote": "The Lumberjack Log Lift effortlessly elevates logs up to 9 inches off the ground"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_catalog_scope",
+      "object": "GARVEE logs-stage catalogue",
+      "judgment": "GARVEE's logs-stage catalogue has 51 'Log tongs & hooks' listings and four 'Mill & rail guides' listings; no listing is a winch, ramp, trailer, arch or a tool named a peavey.",
+      "quote": "\"family\": \"Log tongs & hooks\"",
+      "conditions": [
+        {
+          "key": "stage",
+          "value": "logs",
+          "quote": "\"stage\": \"logs\""
+        },
+        {
+          "key": "rail_family",
+          "value": "Mill & rail guides",
+          "quote": "\"family\": \"Mill & rail guides\""
+        }
+      ],
+      "source": {
+        "type": "editor",
+        "path": "catalog.json",
+        "quote": "\"family\": \"Log tongs & hooks\""
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Counted and sorted from catalog.json on 16 Dec 2026; no winch/ramp/trailer/peavey/arch product names appear in the logs stage."
+      }
+    },
+    {
+      "id": "logs_g2_osha_secured",
+      "object": "loaded logs on a transport vehicle",
+      "judgment": "OSHA's logging standard requires each log to be placed on a transport vehicle in an orderly manner and tightly secured.",
+      "quote": "Each log shall be placed on a transport vehicle in an orderly manner and tightly secured.",
+      "conditions": [
+        {
+          "key": "citation",
+          "value": "29 CFR 1910.266(h)(6)(iv)",
+          "quote": "1910.266(h)(6)(iv) Each log shall be placed on a transport vehicle in an orderly manner and tightly secured."
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266",
+        "quote": "Each log shall be placed on a transport vehicle in an orderly manner and tightly secured."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_osha_position",
+      "object": "positioning a log load",
+      "judgment": "OSHA's logging standard requires the load to be positioned to prevent slippage or loss during handling and transport.",
+      "quote": "The load shall be positioned to prevent slippage or loss during handling and transport.",
+      "conditions": [
+        {
+          "key": "citation",
+          "value": "29 CFR 1910.266(h)(6)(v)",
+          "quote": "1910.266(h)(6)(v) The load shall be positioned to prevent slippage or loss during handling and transport."
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266",
+        "quote": "The load shall be positioned to prevent slippage or loss during handling and transport."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_osha_clear",
+      "object": "loading-area access",
+      "judgment": "OSHA's logging standard permits only the loading or unloading machine operator and other essential personnel in the loading or unloading work area during the operation.",
+      "quote": "Only the loading or unloading machine operator and other personnel the employer demonstrates are essential shall be in the loading or unloading work area during this operation.",
+      "conditions": [
+        {
+          "key": "citation",
+          "value": "29 CFR 1910.266(h)(6)(ii)",
+          "quote": "1910.266(h)(6)(ii) Only the loading or unloading machine operator and other personnel the employer demonstrates are essential shall be in the loading or unloading work area during this operation."
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.266",
+        "quote": "Only the loading or unloading machine operator and other personnel the employer demonstrates are essential shall be in the loading or unloading work area during this operation."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_wa_over",
+      "object": "logs moved over people or vehicles",
+      "judgment": "Washington's loading rule says logs being moved or loaded must not pass over any employee or an occupied vehicle, equipment or truck cab.",
+      "quote": "Logs being moved or loaded must not pass over any employee or an occupied vehicle, equipment or truck cab.",
+      "conditions": [
+        {
+          "key": "rule",
+          "value": "WAC 296-54-583(3)",
+          "quote": "(3) Logs being moved or loaded must not pass over any employee or an occupied vehicle, equipment or truck cab."
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://apps.leg.wa.gov/wac/default.aspx?cite=296-54-583",
+        "quote": "Logs being moved or loaded must not pass over any employee or an occupied vehicle, equipment or truck cab."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_woodchuck_logjack",
+      "object": "log jack / timberjack",
+      "judgment": "A log jack lifts one end of a log off the ground so you can cut without burying the chainsaw bar in the dirt and binding it in the cut.",
+      "quote": "A log jack lifts one end of a log off the ground so you can make clean cuts without burying your chainsaw bar in the dirt and binding the bar in the cut.",
+      "conditions": [],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://woodchucktool.com/pages/faq",
+        "quote": "A log jack lifts one end of a log off the ground so you can make clean cuts without burying your chainsaw bar in the dirt and binding the bar in the cut."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_woodchuck_peavey",
+      "object": "cant hook versus peavey",
+      "judgment": "A cant hook has a flat base, while a peavey has a spike that acts as a second leverage point for rolling heavy logs or separating packed logs.",
+      "quote": "A cant hook has a flat base. A peavey has a spike: it drives into the ground as a second leverage point when you're rolling heavy logs uphill or separating logs packed tight.",
+      "conditions": [
+        {
+          "key": "tool_a",
+          "value": "cant hook",
+          "quote": "A cant hook has a flat base."
+        },
+        {
+          "key": "tool_b",
+          "value": "peavey",
+          "quote": "A peavey has a spike"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://woodchucktool.com/pages/faq",
+        "quote": "A cant hook has a flat base. A peavey has a spike: it drives into the ground as a second leverage point when you're rolling heavy logs uphill or separating logs packed tight."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_logrite",
+      "object": "cant hook versus log peavey",
+      "judgment": "Cant hooks have a toe hook for a second biting edge that helps grip and roll logs; log peaveys have a pointed spike designed to wedge between logs and help separate or reposition them.",
+      "quote": "cant hooks feature a toe hook for a second biting edge, ideal for gripping and rolling logs.",
+      "conditions": [
+        {
+          "key": "peavey_tip",
+          "value": "pointed spike for wedging between logs",
+          "quote": "Log peaveys have a pointed spike, designed to wedge between logs and help separate or reposition them especially useful in forest terrain."
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://logrite.com/cant-hook-vs-peavey",
+        "quote": "cant hooks feature a toe hook for a second biting edge, ideal for gripping and rolling logs."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "logs_g2_uk_frontlift",
+      "object": "dragging logs with the front end on the ground",
+      "judgment": "If the front end of dragged logs stays on the ground it can catch on rocks, stumps and uneven ground and make the machine unstable.",
+      "quote": "If the front end of logs remain on the ground they can easily hang on rocks, stumps, and uneven ground as they are dragged.",
+      "conditions": [
+        {
+          "key": "practice",
+          "value": "dragging logs with the front end on the ground",
+          "quote": "If the front end of logs remain on the ground"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://kywoodlandsmagazine.mgcafe.uky.edu/sites/kywoodlandsmagazine.ca.uky.edu/files/moving_logs.pdf",
+        "quote": "If the front end of logs remain on the ground they can easily hang on rocks, stumps, and uneven ground as they are dragged."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "University of Kentucky Cooperative Extension, Kentucky Woodlands Magazine Vol. 8 Issue 2, Jeff Stringer."
+      }
+    },
+    {
+      "id": "logs_g2_uk_winch",
+      "object": "skidding winch safety",
+      "judgment": "With a skidding winch the operator stands to the side while the cable pulls the log to the attachment.",
+      "quote": "the operator standing to the side, making this a very safe operation.",
+      "conditions": [
+        {
+          "key": "attachment",
+          "value": "skidding winch",
+          "quote": "To work the skidding winch the attachment is lowered to the ground with the three-point-hitch"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://kywoodlandsmagazine.mgcafe.uky.edu/sites/kywoodlandsmagazine.ca.uky.edu/files/moving_logs.pdf",
+        "quote": "the operator standing to the side, making this a very safe operation."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    }
+  ]
+}

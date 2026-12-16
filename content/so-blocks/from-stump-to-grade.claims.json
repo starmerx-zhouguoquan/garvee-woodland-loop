@@ -1,0 +1,357 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "stp_tooth48",
+      "object": "GARVEE 48 in. Bucket Tooth Bar (PHO_15L8ZVW9)",
+      "judgment": "The 48 in. bucket tooth bar lists a 4,560 lb load capacity and fits bucket cutting edges 1/2 in. or thinner.",
+      "quote": "Garvee 48\" Steel Bucket Tooth Bar for Tractor Loader, 4,560 Lbs Load Capacity, Removable Teeth, Powder Coated, Fits Cutting Edges ≤1/2\",  Effortless Installation, Excavation Use",
+      "conditions": [
+        {
+          "key": "cutting_edge_thickness",
+          "value": "≤ 1/2 in.",
+          "quote": "Fits Cutting Edges ≤1/2\""
+        },
+        {
+          "key": "load_capacity",
+          "value": "4,560 lb",
+          "quote": "4,560 Lbs Load Capacity"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-48-steel-bucket-tooth-bar-pho-15l8zvw9",
+        "quote": "Garvee 48\" Steel Bucket Tooth Bar for Tractor Loader, 4,560 Lbs Load Capacity, Removable Teeth, Powder Coated, Fits Cutting Edges ≤1/2\",  Effortless Installation, Excavation Use"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_tooth60",
+      "object": "GARVEE 60 in. Bucket Tooth Bar (PHO_15L84NOT)",
+      "judgment": "The 60 in. bucket tooth bar lists a 4,560 lb load capacity and six replaceable teeth.",
+      "quote": "Garvee 60'' Tractor Bucket Tooth Bar Heavy Duty 4560 Lbs Load Capacity Replaceable 6 Teeth Powder Coated Bolt-On Design for Loader Skidsteer Excavation",
+      "conditions": [
+        {
+          "key": "load_capacity",
+          "value": "4,560 lb",
+          "quote": "4560 Lbs Load Capacity"
+        },
+        {
+          "key": "teeth",
+          "value": "6",
+          "quote": "6 Teeth"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-60-tractor-bucket-tooth-bar-pho-15l84not",
+        "quote": "Garvee 60'' Tractor Bucket Tooth Bar Heavy Duty 4560 Lbs Load Capacity Replaceable 6 Teeth Powder Coated Bolt-On Design for Loader Skidsteer Excavation"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_tooth60_use",
+      "object": "GARVEE 60 in. Bucket Tooth Bar uses",
+      "judgment": "GARVEE lists soft ground, grass, fine sand and gravel as suitable uses for the 60 in. bucket tooth bar.",
+      "quote": "Suitable for use on soft ground, grass, fine sand, and gravel, making it ideal for various landscaping and excavation projects.",
+      "conditions": [
+        {
+          "key": "ground",
+          "value": "soft ground, grass, fine sand, gravel",
+          "quote": "soft ground, grass, fine sand, and gravel"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-60-tractor-bucket-tooth-bar-pho-15l84not",
+        "quote": "Suitable for use on soft ground, grass, fine sand, and gravel, making it ideal for various landscaping and excavation projects."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_blade",
+      "object": "GARVEE 52 in. Rear Grading Blade (PHO_119VZ8VK)",
+      "judgment": "The 52 in. rear grading blade is listed for Cat 0 and Cat 1 tractors with a three-point hitch, for grading driveways, arenas, top soil and gravel.",
+      "quote": "Garvee 3 Point Rear Grading Blade for CAT_0 & CAT_1 Tractor, 52\" Width Heavy Duty Steel Scraper for Grading Driveways, Arenas, Top Soil, Gravel and More",
+      "conditions": [
+        {
+          "key": "width",
+          "value": "52 in.",
+          "quote": "52\" Width"
+        },
+        {
+          "key": "hitch",
+          "value": "Cat 0 / Cat 1 three-point",
+          "quote": "CAT_0 & CAT_1 Tractor"
+        },
+        {
+          "key": "uses",
+          "value": "driveways, arenas, top soil, gravel",
+          "quote": "Grading Driveways, Arenas, Top Soil, Gravel"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/3-point-rear-grading-blade-pho-119vz8vk",
+        "quote": "Garvee 3 Point Rear Grading Blade for CAT_0 & CAT_1 Tractor, 52\" Width Heavy Duty Steel Scraper for Grading Driveways, Arenas, Top Soil, Gravel and More"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_harrow",
+      "object": "GARVEE 4 ft Drag Harrow (PHO_15EYKU5K)",
+      "judgment": "The 4 ft drag harrow is a tow-behind unit with a 6 ft chain, listed for ATV, UTV, tractor or mower and for surface grading of gravel and soil.",
+      "quote": "Garvee 4 FT Drag Harrow Driveway Grader, Heavy Duty Power Rake, Driveway Drag for Gravel W/ 6 FT Chain, Tow Behind Lawn Rake for ATV, UTV, Tractor, Mower, Land Leveler for Gravel, Sand, Soil, Hay",
+      "conditions": [
+        {
+          "key": "width",
+          "value": "4 ft",
+          "quote": "4 FT Drag Harrow"
+        },
+        {
+          "key": "chain",
+          "value": "6 ft",
+          "quote": "W/ 6 FT Chain"
+        },
+        {
+          "key": "use",
+          "value": "surface grading for gravel and soil",
+          "quote": "Surface grading for gravel & soil"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-drag-harrow-driveway-grader-heavy-pho-15eyku5k",
+        "quote": "Garvee 4 FT Drag Harrow Driveway Grader, Heavy Duty Power Rake, Driveway Drag for Gravel W/ 6 FT Chain, Tow Behind Lawn Rake for ATV, UTV, Tractor, Mower, Land Leveler for Gravel, Sand, Soil, Hay"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_iowa_grind",
+      "object": "tree stump removal",
+      "judgment": "Iowa State Extension says the quickest, easiest and safest way to remove a tree stump is to hire an arborist to grind it out.",
+      "quote": "The quickest, easiest, and safest way to remove a tree stump is by hiring an arborist to grind it out.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/how-remove-tree-stumps",
+        "quote": "The quickest, easiest, and safest way to remove a tree stump is by hiring an arborist to grind it out."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_iowa_debris",
+      "object": "wood debris after stump removal",
+      "judgment": "After stump removal, sawdust and debris mixed into the soil should be removed to prevent problems with soil moisture and nutrient availability for turfgrass.",
+      "quote": "After stump removal, the sawdust and debris are mixed with the surrounding soil. These materials should be removed to prevent problems with soil moisture and nutrient availability for the establishing turfgrass.",
+      "conditions": [
+        {
+          "key": "material",
+          "value": "sawdust and debris",
+          "quote": "the sawdust and debris are mixed with the surrounding soil"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/how-plant-grass-after-tree-stump-removal",
+        "quote": "After stump removal, the sawdust and debris are mixed with the surrounding soil. These materials should be removed to prevent problems with soil moisture and nutrient availability for the establishing turfgrass."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_iowa_topsoil",
+      "object": "refilling a stump hole",
+      "judgment": "Once debris is removed, add quality topsoil to replace the volume lost to grinding and lightly mound the area above grade to allow for settling.",
+      "quote": "Once debris is removed, add quality topsoil to replace the volume lost to grinding. Lightly mound the area above the surrounding grade to allow for future settling.",
+      "conditions": [
+        {
+          "key": "fill",
+          "value": "quality topsoil",
+          "quote": "add quality topsoil to replace the volume lost to grinding"
+        },
+        {
+          "key": "grade",
+          "value": "lightly above surrounding grade",
+          "quote": "Lightly mound the area above the surrounding grade to allow for future settling"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/how-plant-grass-after-tree-stump-removal",
+        "quote": "Once debris is removed, add quality topsoil to replace the volume lost to grinding. Lightly mound the area above the surrounding grade to allow for future settling."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_psu_lifts",
+      "object": "fill compaction in lifts",
+      "judgment": "Penn State's road-profile guidance places fill in 6 to 8 inch lifts, crowns each lift and compacts each lift to build a solid road base.",
+      "quote": "Place fill material in the road profile in 6” to 8” lifts. Each lift of material should be placed with the same crown established in the base. Compact each lift of material to ensure a solid road base.",
+      "conditions": [
+        {
+          "key": "lift_thickness",
+          "value": "6–8 in.",
+          "quote": "6” to 8” lifts"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://dirtandgravel.psu.edu/wp-content/uploads/2022/06/TB_Raising_Road_Profile.pdf",
+        "quote": "Place fill material in the road profile in 6” to 8” lifts. Each lift of material should be placed with the same crown established in the base. Compact each lift of material to ensure a solid road base."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_wisc_crown",
+      "object": "gravel road crown",
+      "judgment": "For gravel surfaces the crown should be 1/2 inch higher per foot of width.",
+      "quote": "For gravel surfaces the crown should be 1⁄2\" higher per foot of width.",
+      "conditions": [
+        {
+          "key": "surface",
+          "value": "gravel",
+          "quote": "For gravel surfaces"
+        },
+        {
+          "key": "crown",
+          "value": "1/2 in. per foot of width",
+          "quote": "the crown should be 1⁄2\" higher per foot of width"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://ltap.engr.wisc.edu/wp-content/uploads/2019/12/Bltn_019_GoodRoad.pdf",
+        "quote": "For gravel surfaces the crown should be 1⁄2\" higher per foot of width."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_phmsa_811",
+      "object": "calling 811 before digging",
+      "judgment": "PHMSA says every digging project requires calling the one-call center before digging, even small projects like planting trees or shrubs.",
+      "quote": "Every digging project requires that you call the one-call center before digging – even small projects like planting trees or shrubs.",
+      "conditions": [
+        {
+          "key": "project",
+          "value": "any digging",
+          "quote": "Every digging project"
+        },
+        {
+          "key": "timing",
+          "value": "before digging",
+          "quote": "before digging"
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://primis.phmsa.dot.gov/stakeholder-comms/cbyd/",
+        "quote": "Every digging project requires that you call the one-call center before digging – even small projects like planting trees or shrubs."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_clemson_shape",
+      "object": "box blade vs scrape blade",
+      "judgment": "Clemson Extension says a box blade is intended to keep things smooth and level, while a scrape blade is intended to shape the ground.",
+      "quote": "A box blade is intended to keep things smooth/level. A scrape blade is intended to shape the ground.",
+      "conditions": [
+        {
+          "key": "tool",
+          "value": "box blade",
+          "quote": "A box blade is intended to keep things smooth/level"
+        },
+        {
+          "key": "tool",
+          "value": "scrape blade",
+          "quote": "A scrape blade is intended to shape the ground"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://blogs.clemson.edu/fnr/2022/03/14/tractors-and-implements-for-forest-landowners-part-3-implements-and-attachments-for-property-maintenance/",
+        "quote": "A box blade is intended to keep things smooth/level. A scrape blade is intended to shape the ground."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_clemson_width",
+      "object": "grading blade width",
+      "judgment": "Clemson Extension says box blades and scrape blades should typically be at least as wide as your rear tires.",
+      "quote": "Typically, you will want your box blades and scrape blades to be at least as wide as your rear tires, just for the simple fact of being able to leave a nice finished look behind you instead of tire tracks.",
+      "conditions": [
+        {
+          "key": "width",
+          "value": "at least as wide as rear tires",
+          "quote": "at least as wide as your rear tires"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://blogs.clemson.edu/fnr/2022/03/14/tractors-and-implements-for-forest-landowners-part-3-implements-and-attachments-for-property-maintenance/",
+        "quote": "Typically, you will want your box blades and scrape blades to be at least as wide as your rear tires, just for the simple fact of being able to leave a nice finished look behind you instead of tire tracks."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "stp_clemson_crown",
+      "object": "scrape blade for ditching and crowning",
+      "judgment": "Clemson Extension says that for pulling a ditch or crowning a road, the scrape blade is a much better option.",
+      "quote": "if you plan to pull a ditch or crown a road, the scrape blade is a much better option.",
+      "conditions": [
+        {
+          "key": "task",
+          "value": "ditch or crown",
+          "quote": "pull a ditch or crown a road"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://blogs.clemson.edu/fnr/2022/03/14/tractors-and-implements-for-forest-landowners-part-3-implements-and-attachments-for-property-maintenance/",
+        "quote": "if you plan to pull a ditch or crown a road, the scrape blade is a much better option."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    }
+  ]
+}

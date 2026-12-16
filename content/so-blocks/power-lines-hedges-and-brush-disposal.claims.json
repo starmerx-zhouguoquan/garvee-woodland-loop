@@ -1,0 +1,445 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "clear_hedge43",
+      "object": "GARVEE Gas Hedge Trimmer, 43cc Multi-Tool",
+      "judgment": "The 43cc gas hedge trimmer is a multi-tool with a 43cc two-cycle engine, a quick-connect attachment system and a listed pole-saw attachment; the listing gives a 24.3 lb weight and no hedge-trimmer blade length or maximum branch diameter.",
+      "quote": "43CC two cycle gasoline engine",
+      "conditions": [
+        {
+          "key": "engine",
+          "value": "43cc two-cycle",
+          "quote": "43CC two cycle gasoline engine"
+        },
+        {
+          "key": "weight",
+          "value": "24.3 lb",
+          "quote": "Item Weight 24.3 pounds"
+        },
+        {
+          "key": "attachments",
+          "value": "quick-connect attachment system incl. pole-saw attachment",
+          "quote": "quick-connect attachment system"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gas-hedge-trimmer-43cc-engine-ppg-34eu7hcm",
+        "quote": "43CC two cycle gasoline engine"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "The page title lists a pole-saw attachment; the specification table and description contain no hedge-trimmer blade length or cutting-diameter field."
+      }
+    },
+    {
+      "id": "clear_hedge26",
+      "object": "GARVEE 26cc Gas Hedge Trimmer, 24″",
+      "judgment": "The 26cc gas hedge trimmer lists a 26cc gas engine, a 24 in. carbon steel blade and a 17.6 lb weight; no maximum branch diameter is listed.",
+      "quote": "24\" Carbon Steel Blade",
+      "conditions": [
+        {
+          "key": "engine",
+          "value": "26cc gas",
+          "quote": "26cc gas engine"
+        },
+        {
+          "key": "blade",
+          "value": "24 in. carbon steel",
+          "quote": "24\" Carbon Steel Blade"
+        },
+        {
+          "key": "weight",
+          "value": "17.6 lb",
+          "quote": "Item Weight 17.6 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-26cc-gas-hedge-trimmer-24-ppg-34euf7hc",
+        "quote": "24\" Carbon Steel Blade"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_forks",
+      "object": "GARVEE 42″ Clamp-On Debris Forks",
+      "judgment": "The 42 in. clamp-on debris forks are listed with a 2,500 lb weight capacity, five tines, and fit for 42–48 in. buckets.",
+      "quote": "Weight Capacity 2500 Pounds",
+      "conditions": [
+        {
+          "key": "weight_capacity",
+          "value": "2500 lb",
+          "quote": "2500 Pounds"
+        },
+        {
+          "key": "tines",
+          "value": "5",
+          "quote": "5 Fork"
+        },
+        {
+          "key": "bucket_fit",
+          "value": "42–48 in. buckets",
+          "quote": "Fits 42-48\" Buckets"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh",
+        "quote": "Weight Capacity 2500 Pounds"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_grapple",
+      "object": "GARVEE 48″ Economy Root Grapple",
+      "judgment": "The 48 in. economy root grapple lists an SSQA quick-tach mount and a 464 lb weight in the specification table (the description says 390 lb), was out of stock on 16 Dec 2026, and is described by the listing as not intended for heavier-duty commercial work and unable to dig or pull trees or rocks.",
+      "quote": "This grapple is NOT intended for heavier-duty, commercial-grade work. It cannot dig or pull trees or rocks from the ground.",
+      "conditions": [
+        {
+          "key": "mount",
+          "value": "SSQA quick-tach",
+          "quote": "SSQA, or Universal Skid steer style quick connect"
+        },
+        {
+          "key": "weight_spec_table",
+          "value": "464 lb",
+          "quote": "Item Weight 464 pounds"
+        },
+        {
+          "key": "weight_description",
+          "value": "390 lb",
+          "quote": "weighs 390-pounds"
+        },
+        {
+          "key": "stock_status",
+          "value": "out of stock",
+          "quote": "Out of Stock"
+        },
+        {
+          "key": "width",
+          "value": "48 in.",
+          "quote": "48-inches wide"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gaomon-attachments-48in-economy-skid-pho-155tblql",
+        "quote": "This grapple is NOT intended for heavier-duty, commercial-grade work. It cannot dig or pull trees or rocks from the ground."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "The description's 390-pounds sentence conflicts with the 464 pounds specification-table value; the table value is used in the comparison."
+      }
+    },
+    {
+      "id": "clear_mini",
+      "object": "GARVEE Mini Chainsaw, 6″/8″ Cordless",
+      "judgment": "The cordless mini chainsaw lists 8 in. and 6 in. chain lengths, 21V battery power, two batteries plus charger and spare chain, a 190 mm maximum cutting diameter and a 90 min charging time.",
+      "quote": "Maximum Cutting Diameter 190mm",
+      "conditions": [
+        {
+          "key": "chain_lengths",
+          "value": "8 in. + 6 in.",
+          "quote": "Chain Length 8 Inch + 6 Inch"
+        },
+        {
+          "key": "voltage",
+          "value": "21V",
+          "quote": "21V"
+        },
+        {
+          "key": "max_cutting_diameter",
+          "value": "190 mm",
+          "quote": "Maximum Cutting Diameter 190mm"
+        },
+        {
+          "key": "charging_time",
+          "value": "90 min",
+          "quote": "Charging Time 90min"
+        },
+        {
+          "key": "included",
+          "value": "2 batteries, charger, socket wrench, manual, spare chain",
+          "quote": "2 x Battery, 1 x Charger,1 x Socket Wrench,1 x Manual, 1 x Spare Chain"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-mini-chainsaw-cordless-8-inch-6-inch-electric-chain-saw-pls-3387xu9g",
+        "quote": "Maximum Cutting Diameter 190mm"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_gas",
+      "object": "GARVEE 20″ 52cc Gas Chainsaw",
+      "judgment": "The 20 in. gas chainsaw lists a 52cc 2-stroke engine, 3.0 HP, and a chain brake and safety lock.",
+      "quote": "20 Inch Gas Chainsaw 52cc 2-Stroke with 3.0HP",
+      "conditions": [
+        {
+          "key": "bar_length",
+          "value": "20 in.",
+          "quote": "20 Inch"
+        },
+        {
+          "key": "engine",
+          "value": "52cc 2-stroke",
+          "quote": "52cc 2-Stroke"
+        },
+        {
+          "key": "power",
+          "value": "3.0 HP",
+          "quote": "3.0HP"
+        },
+        {
+          "key": "safety",
+          "value": "chain brake and safety lock",
+          "quote": "Chain brake and safety lock"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gas-chainsaw-20-inch-52cc-ppg-345laosq",
+        "quote": "20 Inch Gas Chainsaw 52cc 2-Stroke with 3.0HP"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_osha_distance",
+      "object": "tree work within ten feet of a power line",
+      "judgment": "OSHA requires all tree trimming or removal work within ten feet of a power line to be done by trained and experienced line-clearance tree trimmers.",
+      "quote": "All tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers.",
+      "conditions": [
+        {
+          "key": "distance",
+          "value": "within ten feet of a power line",
+          "quote": "within ten feet of a power line"
+        },
+        {
+          "key": "workers",
+          "value": "trained and experienced line-clearance tree trimmers",
+          "quote": "trained and experienced line-clearance tree trimmers"
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/sites/default/files/tree_trimming_safety.pdf",
+        "quote": "All tree trimming or removal work within ten feet of a power line must be done by trained and experienced line-clearance tree trimmers."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_osha_energized",
+      "object": "power-line hazard control",
+      "judgment": "OSHA tells tree workers to assume all power lines are energized and to contact the utility company about de-energizing, grounding or shielding the lines.",
+      "quote": "Assume that All Power Lines Are Energized!",
+      "conditions": [
+        {
+          "key": "utility_contact",
+          "value": "contact utility to discuss de-energizing, grounding or shielding",
+          "quote": "Contact the utility company to discuss de-energizing and grounding or shielding of power lines."
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/sites/default/files/tree_trimming_safety.pdf",
+        "quote": "Assume that All Power Lines Are Energized!"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_osha3861",
+      "object": "pole saw work near energized overhead lines",
+      "judgment": "OSHA's tree-care fact sheet describes a landscaper who was electrocuted after the pole saw he was using came in contact with energized overhead power lines.",
+      "quote": "He had been using a pole saw to trim tree branches. The pole saw came in contact with the energized overhead power lines and he was electrocuted and then ignited.",
+      "conditions": [
+        {
+          "key": "tool",
+          "value": "pole saw",
+          "quote": "using a pole saw to trim tree branches"
+        },
+        {
+          "key": "outcome",
+          "value": "electrocuted",
+          "quote": "was electrocuted and then ignited"
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://www.osha.gov/sites/default/files/publications/OSHA3861.pdf",
+        "quote": "He had been using a pole saw to trim tree branches. The pole saw came in contact with the energized overhead power lines and he was electrocuted and then ignited."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_iowa_taper",
+      "object": "formal hedge shape",
+      "judgment": "Iowa State University Extension says a formal hedge should be shaped narrower at the top than at the bottom so lower branches and leaves get sunlight and the hedge stays dense top to bottom.",
+      "quote": "it is important to shape a formal hedge so that it is narrower at the top than at the bottom. A pyramidal shape allows the lower branches and leaves to receive the sunlight that is required to produce a dense, full hedge from top to bottom.",
+      "conditions": [
+        {
+          "key": "hedge_shape",
+          "value": "narrower at the top than at the bottom",
+          "quote": "narrower at the top than at the bottom"
+        },
+        {
+          "key": "reason",
+          "value": "sunlight to lower branches and dense growth",
+          "quote": "allows the lower branches and leaves to receive the sunlight"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://yardandgarden.extension.iastate.edu/how-to/how-prune-formal-hedges",
+        "quote": "it is important to shape a formal hedge so that it is narrower at the top than at the bottom. A pyramidal shape allows the lower branches and leaves to receive the sunlight that is required to produce a dense, full hedge from top to bottom."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_umd_thinning",
+      "object": "pruning overgrown shrubs",
+      "judgment": "University of Maryland Extension says thinning and heading cuts, not shearing, are the proper way to prune an overgrown shrub, and that shrubs should not be sheared more than once a year.",
+      "quote": "Thinning and heading cuts, not shearing, is the proper way to prune an overgrown shrub.",
+      "conditions": [
+        {
+          "key": "method",
+          "value": "thinning and heading cuts, not shearing",
+          "quote": "Thinning and heading cuts, not shearing"
+        },
+        {
+          "key": "frequency",
+          "value": "not more than once a year",
+          "quote": "Don't shear plants more than once a year"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umd.edu/resource/pruning-shrubs-and-hedges-home-garden",
+        "quote": "Thinning and heading cuts, not shearing, is the proper way to prune an overgrown shrub."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_wa_burn",
+      "object": "burning yard debris",
+      "judgment": "The Washington State Department of Ecology says to check before burning that the material is legal to burn, whether a burn permit is needed, whether burning is allowed in the area, and whether a burn ban is in effect.",
+      "quote": "Before you burn, check if: What you want to burn is legal (see below). You need a burn permit. Burning is allowed in your area (urban growth area). There is a burn ban.",
+      "conditions": [
+        {
+          "key": "material_legal",
+          "value": "check before burning",
+          "quote": "What you want to burn is legal"
+        },
+        {
+          "key": "burn_permit",
+          "value": "check",
+          "quote": "You need a burn permit"
+        },
+        {
+          "key": "area_allowed",
+          "value": "check",
+          "quote": "Burning is allowed in your area"
+        },
+        {
+          "key": "burn_ban",
+          "value": "check",
+          "quote": "There is a burn ban"
+        }
+      ],
+      "source": {
+        "type": "official",
+        "url": "https://ecology.wa.gov/air-climate/air-quality/smoke-fire/outdoor-residential-burning",
+        "quote": "Before you burn, check if: What you want to burn is legal (see below). You need a burn permit. Burning is allowed in your area (urban growth area). There is a burn ban."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_ucanr_rent",
+      "object": "chipper/shredder rental and capacity",
+      "judgment": "UC Cooperative Extension says grinding equipment can be rented by the day or the hour, and that heavy-duty chipper/shredders can reduce three-inch thick limbs to a fine mulch.",
+      "quote": "Grinding equipment can also be rented, by the day or the hour.",
+      "conditions": [
+        {
+          "key": "rental_period",
+          "value": "by the day or the hour",
+          "quote": "by the day or the hour"
+        },
+        {
+          "key": "limb_capacity",
+          "value": "three-inch thick limbs to a fine mulch",
+          "quote": "capable of reducing three-inch thick limbs to a fine mulch"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://ucanr.edu/sites/default/files/2011-08/118304.PDF",
+        "quote": "Grinding equipment can also be rented, by the day or the hour."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "clear_ucanr_safety",
+      "object": "operating shredding equipment",
+      "judgment": "UC Cooperative Extension says to wear safety glasses, gloves and shoes when operating shredding equipment and to follow the manufacturer's safety guidelines.",
+      "quote": "Always wear safety glasses, gloves and shoes when operating shredding equipment, and always follow the safety guidelines provided by the manufacturer.",
+      "conditions": [
+        {
+          "key": "ppe",
+          "value": "safety glasses, gloves and shoes",
+          "quote": "safety glasses, gloves and shoes"
+        },
+        {
+          "key": "manufacturer_guidelines",
+          "value": "follow them",
+          "quote": "always follow the safety guidelines provided by the manufacturer"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://ucanr.edu/sites/default/files/2011-08/118304.PDF",
+        "quote": "Always wear safety glasses, gloves and shoes when operating shredding equipment, and always follow the safety guidelines provided by the manufacturer."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    }
+  ]
+}

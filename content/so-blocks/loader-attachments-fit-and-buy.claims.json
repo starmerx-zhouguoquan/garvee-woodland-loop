@@ -1,0 +1,458 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "prep_58_fit",
+      "object": "GARVEE 58-inch Clamp-On Debris Forks (PHO_102RBO90)",
+      "judgment": "The 58-inch clamp-on debris forks are designed for 60-inch tractor buckets and list a 4,000 lb load capacity, six steel tines, 21-inch tines and a 92.4 lb item weight.",
+      "quote": "Fits Bucket Width: Designed for 60 in Tractor Buckets",
+      "conditions": [
+        {
+          "key": "bucket_width",
+          "value": "60 in",
+          "quote": "Fits Bucket Width: Designed for 60 in Tractor Buckets"
+        },
+        {
+          "key": "load_capacity",
+          "value": "4,000 lb",
+          "quote": "Load Capacity: 4,000 lb"
+        },
+        {
+          "key": "tines",
+          "value": "6 steel tines",
+          "quote": "Number of Tines: 6 Steel Tines"
+        },
+        {
+          "key": "tine_length",
+          "value": "21 in",
+          "quote": "Fork Tine Length: 21 in"
+        },
+        {
+          "key": "item_weight",
+          "value": "92.4 lb",
+          "quote": "Item Weight: 92.4 lb"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-clamp-debris-forks-pho-102rbo90",
+        "quote": "Fits Bucket Width: Designed for 60 in Tractor Buckets"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_42_fit",
+      "object": "GARVEE 42-inch Clamp-On Debris Forks (PAU_0HLGU4QH)",
+      "judgment": "The 42-inch clamp-on debris forks are listed as fitting 42-48-inch buckets in the title, while the description calls them forks for a 48-inch bucket; the listing gives a 2,500 lb weight capacity, five tines and an 81.3 lb item weight.",
+      "quote": "The overall size of the tractor forks is 42 inches * 31 inches,which is clamp on debris forks for 48\" bucket,with 5 tines and heavy duty cargo forks.The forks for tractor bucket can carry loads up to 2500 lbs,never worry about the tractor bucket forks breaking.",
+      "conditions": [
+        {
+          "key": "bucket_range_title",
+          "value": "42-48 in",
+          "quote": "Fits 42-48\" Buckets"
+        },
+        {
+          "key": "bucket_fit_description",
+          "value": "48 in bucket",
+          "quote": "clamp on debris forks for 48\" bucket"
+        },
+        {
+          "key": "weight_capacity",
+          "value": "2,500 lb",
+          "quote": "can carry loads up to 2500 lbs"
+        },
+        {
+          "key": "tines",
+          "value": "5",
+          "quote": "5 tines"
+        },
+        {
+          "key": "item_weight",
+          "value": "81.3 lb",
+          "quote": "Item Weight: 81.3 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-42inch-bucket-clamp-pau-0hlgu4qh",
+        "quote": "The overall size of the tractor forks is 42 inches * 31 inches,which is clamp on debris forks for 48\" bucket,with 5 tines and heavy duty cargo forks.The forks for tractor bucket can carry loads up to 2500 lbs,never worry about the tractor bucket forks breaking."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_60_fit",
+      "object": "GARVEE 60-inch Clamp-On Pallet Forks, 4,000 lb (PAU_0GDZDHC0)",
+      "judgment": "The 60-inch clamp-on pallet forks list a 4,000 lb load capacity, 60-inch fork length, adjustable stabilizer bar and 95 lb item weight.",
+      "quote": "Load Capacity: 4,000 lb",
+      "conditions": [
+        {
+          "key": "load_capacity",
+          "value": "4,000 lb",
+          "quote": "Load Capacity: 4,000 lb"
+        },
+        {
+          "key": "fork_length",
+          "value": "60 in",
+          "quote": "Fork Length: 60 in"
+        },
+        {
+          "key": "stabilizer",
+          "value": "adjustable stabilizer bar included",
+          "quote": "Stabilizer Bar: Adjustable Stabilizer Bar Included"
+        },
+        {
+          "key": "item_weight",
+          "value": "95 lb",
+          "quote": "Item Weight: 95 lb"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-pallet-forks-60-4000-lbs-pau-0gdzdhc0",
+        "quote": "Load Capacity: 4,000 lb"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_qa_frame",
+      "object": "GARVEE 48-inch Skid Steer Pallet Forks (MPG_35T9WUMX)",
+      "judgment": "The 48-inch skid steer pallet forks use a quick-attach frame measuring 46 inches wide by 35 inches high, with 48-inch fork blades, 17-37 inch adjustable spacing and a 4,000 lb rated capacity.",
+      "quote": "Product Type: Quick Attach Skid Steer Pallet Fork Attachment; Rated Capacity: 4000 lb; Frame Size: 46\"W × 35\"H; Fork Blade Length: 48\"; Adjustable Fork Spacing: 17\"–37\"",
+      "conditions": [
+        {
+          "key": "mount",
+          "value": "quick-attach frame",
+          "quote": "Quick Attach Skid Steer Pallet Fork Attachment"
+        },
+        {
+          "key": "rated_capacity",
+          "value": "4,000 lb",
+          "quote": "Rated Capacity: 4000 lb"
+        },
+        {
+          "key": "frame_size",
+          "value": "46 in W x 35 in H",
+          "quote": "Frame Size: 46\"W × 35\"H"
+        },
+        {
+          "key": "blade_length",
+          "value": "48 in",
+          "quote": "Fork Blade Length: 48\""
+        },
+        {
+          "key": "adjustable_spacing",
+          "value": "17-37 in",
+          "quote": "Adjustable Fork Spacing: 17\"–37\""
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-4000-lb-skid-steer-pallet-forks-48-inch-green-mpg-35t9wumx",
+        "quote": "Product Type: Quick Attach Skid Steer Pallet Fork Attachment; Rated Capacity: 4000 lb; Frame Size: 46\"W × 35\"H; Fork Blade Length: 48\"; Adjustable Fork Spacing: 17\"–37\""
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_grapple_base",
+      "object": "GARVEE 48-inch Economy Root Grapple (PHO_155TBLQL)",
+      "judgment": "The 48-inch Economy Root Grapple uses an SSQA quick-tach mount, has a single 3,000 PSI cylinder, and the listing says it is not intended for heavier-duty commercial-grade work and cannot dig or pull trees or rocks from the ground.",
+      "quote": "This kind of connection is known as SSQA, or Universal Skid steer style quick connect.",
+      "conditions": [
+        {
+          "key": "mount",
+          "value": "SSQA / Universal Skid steer style quick connect",
+          "quote": "This kind of connection is known as SSQA, or Universal Skid steer style quick connect."
+        },
+        {
+          "key": "cylinder",
+          "value": "single 3,000 PSI cylinder",
+          "quote": "Single 3,000 PSI Cylinder"
+        },
+        {
+          "key": "duty_limit",
+          "value": "not for heavier-duty commercial-grade work",
+          "quote": "This grapple is NOT intended for heavier-duty, commercial-grade work. It cannot dig or pull trees or rocks from the ground."
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gaomon-attachments-48in-economy-skid-pho-155tblql",
+        "quote": "This kind of connection is known as SSQA, or Universal Skid steer style quick connect."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_grapple_weight",
+      "object": "GARVEE 48-inch Economy Root Grapple listing weight (PHO_155TBLQL)",
+      "judgment": "The root grapple listing is inconsistent on weight: its description says the grapple weighs 390 pounds, while its specification table lists item weight as 464 pounds.",
+      "quote": "This Economy Root Grapple Bucket weighs 390-pounds",
+      "conditions": [
+        {
+          "key": "description_weight",
+          "value": "390 lb",
+          "quote": "weighs 390-pounds"
+        },
+        {
+          "key": "spec_weight",
+          "value": "464 lb",
+          "quote": "Item Weight: 464 pounds"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-gaomon-attachments-48in-economy-skid-pho-155tblql",
+        "quote": "This Economy Root Grapple Bucket weighs 390-pounds"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_tooth_fit",
+      "object": "GARVEE 48-inch Bucket Tooth Bar (PHO_15L8ZVW9)",
+      "judgment": "The 48-inch bucket tooth bar lists a 4,560 lb load capacity, six replaceable teeth, a 56.66 lb item weight and compatibility with bucket cutting edges 1/2 inch or thinner.",
+      "quote": "Compatibility Assurance: Designed to fit bucket cutting edges sized 1/2\" or less",
+      "conditions": [
+        {
+          "key": "size",
+          "value": "48 in",
+          "quote": "Size: 48\""
+        },
+        {
+          "key": "load_capacity",
+          "value": "4,560 lb",
+          "quote": "4,560 Lbs Load Capacity"
+        },
+        {
+          "key": "teeth",
+          "value": "6 replaceable teeth",
+          "quote": "6 replaceable and interchangeable teeth"
+        },
+        {
+          "key": "item_weight",
+          "value": "56.66 lb",
+          "quote": "Item Weight: 56.66 pounds"
+        },
+        {
+          "key": "edge_fit",
+          "value": "1/2 in or thinner",
+          "quote": "cutting edges sized 1/2\" or less"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-48-steel-bucket-tooth-bar-pho-15l8zvw9",
+        "quote": "Compatibility Assurance: Designed to fit bucket cutting edges sized 1/2\" or less"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_guard_fit",
+      "object": "GARVEE Tractor Bucket Protector, 2-Pack (PHO_0XQCGLKF)",
+      "judgment": "The two-pack bucket protector uses 3/8-inch steel plates about 11.8 inches long by 4.5 inches wide, bolts on without drilling, and fits bucket edges up to 3 inches thick.",
+      "quote": "2PCS UNIVERSAL FIT: Includes 2 yellow bucket protectors with approx. 11.8\" × 4.5\" plates, fitting bucket edges up to 3\" thick for tractors and loader attachments.",
+      "conditions": [
+        {
+          "key": "steel_thickness",
+          "value": "3/8 in",
+          "quote": "Steel Thickness: 3/8\""
+        },
+        {
+          "key": "plate_size",
+          "value": "approx. 11.8 x 4.5 in",
+          "quote": "Plate Size: Approx. 11.8\" L × 4.5\" W"
+        },
+        {
+          "key": "edge_fit",
+          "value": "up to 3 in thick",
+          "quote": "Bucket Edge Fit: Fits Bucket Edges up to 3\" Thick"
+        },
+        {
+          "key": "installation",
+          "value": "no-drill bolt-on",
+          "quote": "Attachment Type: No-Drill Bolt-On Installation"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-tractor-bucket-protector-pho-0xqcglkf",
+        "quote": "2PCS UNIVERSAL FIT: Includes 2 yellow bucket protectors with approx. 11.8\" × 4.5\" plates, fitting bucket edges up to 3\" thick for tractors and loader attachments."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_clemson_mounts",
+      "object": "loader attachment mounting systems",
+      "judgment": "Loader brands differ: some use the skid-steer-style attachment method and others use proprietary systems, which typically need a conversion kit or adaptor for skid-steer-style attachments.",
+      "quote": "Some brands utilize the skid steer style attachment method, while others use their own proprietary system.",
+      "conditions": [
+        {
+          "key": "brand_system",
+          "value": "skid steer style or proprietary",
+          "quote": "Some brands utilize the skid steer style attachment method, while others use their own proprietary system."
+        },
+        {
+          "key": "proprietary_conversion",
+          "value": "conversion kit or adaptor",
+          "quote": "Those with proprietary systems typically have a conversion kit or adaptor if the owner would rather have the skid steer style instead."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://blogs.clemson.edu/fnr/2022/03/14/tractors-and-implements-for-forest-landowners-part-3-implements-and-attachments-for-property-maintenance/",
+        "quote": "Some brands utilize the skid steer style attachment method, while others use their own proprietary system."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_umn_clampon",
+      "object": "clamp-on pallet forks on a front-end loader",
+      "judgment": "Forks that clamp to the front of a loader bucket sit ahead of the bucket, moving the load even further forward and reducing the loader's load capacity.",
+      "quote": "because it fits out in front of the bucket, it moves the load even further forward and reduces load capacity",
+      "conditions": [
+        {
+          "key": "fork_position",
+          "value": "in front of the bucket",
+          "quote": "because it fits out in front of the bucket"
+        },
+        {
+          "key": "capacity_effect",
+          "value": "reduces load capacity",
+          "quote": "reduces load capacity"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://rvs.umn.edu/Uploads/EducationalMaterials/89d867ad-7499-40f6-8052-85d691352628.pdf",
+        "quote": "because it fits out in front of the bucket, it moves the load even further forward and reduces load capacity"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_umaine_limits",
+      "object": "front-end loader load limits",
+      "judgment": "Operators should not exceed the load limits in the operator's manual, and extra weight on the rear of the tractor should counterbalance the front-end loader load.",
+      "quote": "Do not exceed the load limits listed in the operator’s manual.",
+      "conditions": [
+        {
+          "key": "rear_ballast",
+          "value": "extra weight on the rear",
+          "quote": "Add extra weight on the rear of the tractor to counter-balance the weight of the load of the front end loader."
+        },
+        {
+          "key": "even_loading",
+          "value": "load evenly and avoid overloading",
+          "quote": "Load the bucket evenly, and avoid overloading to prevent upsets."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.umaine.edu/publications/2294e/",
+        "quote": "Do not exceed the load limits listed in the operator’s manual."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_clemson_capacity",
+      "object": "loader capacity with a grapple",
+      "judgment": "Loader capacity must cover both the weight of the grapple attachment and the weight of the material being lifted.",
+      "quote": "Make sure that your loader capacity meets not only the weight of the grapple but also the weight of the material you’ll be lifting.",
+      "conditions": [
+        {
+          "key": "attachment_weight",
+          "value": "grapple weight",
+          "quote": "not only the weight of the grapple"
+        },
+        {
+          "key": "material_weight",
+          "value": "material weight",
+          "quote": "but also the weight of the material you’ll be lifting"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://blogs.clemson.edu/fnr/2022/03/14/tractors-and-implements-for-forest-landowners-part-3-implements-and-attachments-for-property-maintenance/",
+        "quote": "Make sure that your loader capacity meets not only the weight of the grapple but also the weight of the material you’ll be lifting."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_psu_custom_hire",
+      "object": "custom hire versus equipment ownership",
+      "judgment": "Custom hiring removes responsibility for operating and maintaining the equipment, repair costs and damages during the custom operation, while ownership's fixed costs remain whether the equipment is used or sits idle.",
+      "quote": "With custom hiring, farmers have no responsibility for operating and maintaining the equipment, repair costs, or any damages that would be incurred during the custom operation.",
+      "conditions": [
+        {
+          "key": "fixed_costs",
+          "value": "remain whether used or idle",
+          "quote": "they are fixed with the ownership, whether the equipment is used in the field throughout the year or just idling in the storage shed"
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.psu.edu/ownership-or-custom-hire-costs-to-consider",
+        "quote": "With custom hiring, farmers have no responsibility for operating and maintaining the equipment, repair costs, or any damages that would be incurred during the custom operation."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    },
+    {
+      "id": "prep_unh_arborist",
+      "object": "storm-damaged tree cleanup",
+      "judgment": "Most tree work, especially climbing or work on a tree leaning against another tree or structure, needs to be done by professional arborists; check certification and ask for insurance certificates.",
+      "quote": "Most tree work needs to be done by professional arborists, especially when the work requires climbing or the tree is leaning against another tree or structure.",
+      "conditions": [
+        {
+          "key": "credentials",
+          "value": "certified and insured",
+          "quote": "Check to see if they are certified and ask for certificates of insurance, including proof of liability for personal and property damage and worker’s compensation."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.unh.edu/resource/storm-damage-and-natural-disturbance",
+        "quote": "Most tree work needs to be done by professional arborists, especially when the work requires climbing or the tree is leaning against another tree or structure."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16"
+      }
+    }
+  ]
+}

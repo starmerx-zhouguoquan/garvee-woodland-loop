@@ -1,0 +1,375 @@
+{
+  "schema_version": "semantic-claims-1",
+  "claims": [
+    {
+      "id": "big_ic5k",
+      "object": "GARVEE 12-Ton Log Splitter with Log Cradle (PTH_33PCIC5K)",
+      "judgment": "The PTH_33PCIC5K lists a 12-ton manual hydraulic log splitter with an 18 in. maximum log length, 8 in. maximum log width, 37 in. handles, a two-speed pump, a built-in log cradle and a spring-loaded return, priced at $245.99 in the 15 Dec 2026 catalog.",
+      "quote": "Garvee 12 ton manual hydraulic log splitter handles firewood up to 18\" long and 8\" wide. A carbon steel frame, two-speed pump, 37\" handles, built-in log cradle, spring-loaded ram return, and portable wheels support firewood prep for homes, cabins, fireplaces, and fire pits.",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "18 in",
+          "quote": "firewood up to 18\" long"
+        },
+        {
+          "key": "max_log_width",
+          "value": "8 in",
+          "quote": "8\" wide"
+        },
+        {
+          "key": "handle_length",
+          "value": "37 in",
+          "quote": "37\" handles"
+        },
+        {
+          "key": "pump",
+          "value": "two-speed",
+          "quote": "two-speed pump"
+        },
+        {
+          "key": "log_support",
+          "value": "built-in log cradle",
+          "quote": "built-in log cradle"
+        },
+        {
+          "key": "ram_return",
+          "value": "spring-loaded",
+          "quote": "spring-loaded ram return"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-12-ton-manual-hydraulic-log-splitter-18-inch-orange-black-pth-33pcic5k",
+        "quote": "Garvee 12 ton manual hydraulic log splitter handles firewood up to 18\" long and 8\" wide. A carbon steel frame, two-speed pump, 37\" handles, built-in log cradle, spring-loaded ram return, and portable wheels support firewood prep for homes, cabins, fireplaces, and fire pits."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE listing recorded in catalog.json (catalog checked 2026-12-15); priceCents 24599."
+      }
+    },
+    {
+      "id": "big_zpej",
+      "object": "GARVEE 12-Ton Splitter, Cradle + Spring Return (PTH_33PCZPEJ)",
+      "judgment": "The PTH_33PCZPEJ lists the same 18 in. maximum log length, 8 in. maximum log width, 37 in. handles, two-speed pump, log cradle and spring-loaded return as the orange/black PTH_33PCIC5K, in gray and black, at the same $245.99 catalog price.",
+      "quote": "Garvee 12 ton manual hydraulic log splitter handles firewood up to 18\" long and 8\" wide. Its carbon steel frame, two-speed pump, 37\" handles, log cradle, spring-loaded ram return, and portable wheels support fireplace, wood stove, fire pit, and cabin firewood preparation.",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "18 in",
+          "quote": "firewood up to 18\" long"
+        },
+        {
+          "key": "max_log_width",
+          "value": "8 in",
+          "quote": "8\" wide"
+        },
+        {
+          "key": "handle_length",
+          "value": "37 in",
+          "quote": "37\" handles"
+        },
+        {
+          "key": "log_support",
+          "value": "log cradle",
+          "quote": "log cradle"
+        },
+        {
+          "key": "color",
+          "value": "gray cylinder and black body",
+          "quote": "Gray Cylinder and Black Body"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-12-ton-manual-hydraulic-log-splitter-18-inch-gray-black-pth-33pczpej",
+        "quote": "Garvee 12 ton manual hydraulic log splitter handles firewood up to 18\" long and 8\" wide. Its carbon steel frame, two-speed pump, 37\" handles, log cradle, spring-loaded ram return, and portable wheels support fireplace, wood stove, fire pit, and cabin firewood preparation."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE listing recorded in catalog.json; priceCents 24599, same as PTH_33PCIC5K."
+      }
+    },
+    {
+      "id": "big_pho",
+      "object": "GARVEE 12-Ton Manual Log Splitter (PHO_33VU45B3)",
+      "judgment": "The PHO_33VU45B3 lists a 12-ton manual hydraulic splitter with an 18.7 in. maximum log length, 8.0 in. maximum diameter, a 36.25 in. handle, a 4 in. wedge with an integrated log cradle, a 7.5 in. listed cradle height, a two-speed pump and a spring-assisted return, at $249.99 in the catalog.",
+      "quote": "Max Log Capacity: 18.7\" Length x 8.0\" Diameter (475 mm x 203 mm)",
+      "conditions": [
+        {
+          "key": "max_log_length",
+          "value": "18.7 in",
+          "quote": "18.7\" Length"
+        },
+        {
+          "key": "max_log_diameter",
+          "value": "8.0 in",
+          "quote": "8.0\" Diameter"
+        },
+        {
+          "key": "handle_length",
+          "value": "36.25 in",
+          "quote": "Handle Bar Length: 36.25 inches / 920.7 mm"
+        },
+        {
+          "key": "wedge_height",
+          "value": "4.0 in",
+          "quote": "4.0\" Wedge Height"
+        },
+        {
+          "key": "cradle_height",
+          "value": "7.5 in",
+          "quote": "7.5\" Cradle Height"
+        },
+        {
+          "key": "pump",
+          "value": "two-speed",
+          "quote": "2-SPEED DUAL-LEVER OPERATION"
+        },
+        {
+          "key": "ram_return",
+          "value": "spring-assisted",
+          "quote": "SPRING-LOADED AUTO RETURN AND BUILT-IN WHEELS"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.garvee.com/products/garvee-12-ton-hydraulic-log-splitter-pho-33vu45b3",
+        "quote": "Max Log Capacity: 18.7\" Length x 8.0\" Diameter (475 mm x 203 mm)"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "GARVEE listing recorded in catalog.json; priceCents 24999."
+      }
+    },
+    {
+      "id": "big_no_lift",
+      "object": "GARVEE 12-ton manual log splitter range (10 listings)",
+      "judgment": "No GARVEE 12-ton log splitter listing in catalog.json names a log lift or a vertical operating position, and every one of the ten is listed as manual hydraulic; the built-in log cradle is described as helping keep split wood positioned on the frame, not as a lift.",
+      "quote": "The built-in cradle helps keep split wood positioned on the frame",
+      "conditions": [
+        {
+          "key": "power_source",
+          "value": "manual hydraulic",
+          "quote": "Product Type: Manual Hydraulic Log Splitter"
+        }
+      ],
+      "source": {
+        "type": "editor",
+        "path": "townline-shop/catalog.json",
+        "quote": "The built-in cradle helps keep split wood positioned on the frame"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Editor audit of catalog.json (checked 2026-12-15): searched fullTitle, description and specs of all 10 familyKey=log-splitters records for 'lift' and 'vertical' — zero matches; every record lists manual hydraulic operation. 'Not listed' is not proof a machine lacks a feature; it means these listings do not name one."
+      }
+    },
+    {
+      "id": "big_no_jam",
+      "object": "GARVEE catalog listings for PTH_33PCIC5K, PTH_33PCZPEJ and PHO_33VU45B3",
+      "judgment": "The GARVEE catalog descriptions and specs for the three guide models do not include a jam-clearing, stuck-log or troubleshooting procedure; the listings describe the pump, cradle, return and wedge only.",
+      "quote": "Product Type: Manual Hydraulic Log Splitter; Splitting Force: 12 ton; Power Source: Manual Hydraulic;",
+      "conditions": [],
+      "source": {
+        "type": "editor",
+        "path": "townline-shop/catalog.json",
+        "quote": "Product Type: Manual Hydraulic Log Splitter; Splitting Force: 12 ton; Power Source: Manual Hydraulic;"
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Editor audit of catalog.json: searched the three records' fullTitle, description and specs for 'jam', 'stuck' and 'troubleshoot' — zero matches. A supplied product manual may contain instructions; it was not available in the catalog."
+      }
+    },
+    {
+      "id": "big_wallenstein_knots",
+      "object": "knotty hardwood splitting tonnage",
+      "judgment": "Wallenstein's tonnage guidance says challenging hardwoods with lots of knots may need 20–31 tons or even more, which is above the 12-ton rating of every GARVEE splitter in this guide.",
+      "quote": "For challenging hardwoods with lots of knots, you might need 20-31 tons or even more.",
+      "conditions": [
+        {
+          "key": "wood_condition",
+          "value": "challenging hardwoods with lots of knots",
+          "quote": "challenging hardwoods with lots of knots"
+        },
+        {
+          "key": "suggested_splitter_force",
+          "value": "20-31 tons or more",
+          "quote": "20-31 tons or even more"
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://www.wallensteinequipment.com/us/en/support/article/wallenstein-log-splitters-what-tonnage-straight-vs-bushyknotty-trees",
+        "quote": "For challenging hardwoods with lots of knots, you might need 20-31 tons or even more."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Wallenstein manufacturer guidance for its own splitters, updated 13 June 2025; not an independent test of GARVEE models."
+      }
+    },
+    {
+      "id": "big_ns_vertical",
+      "object": "log splitter vertical vs horizontal operating position",
+      "judgment": "NorthStar's 37-ton log splitter manual says the horizontal position is used for lighter logs that can be easily loaded onto the beam, while the vertical position is used for heavier logs that are difficult to load onto the beam.",
+      "quote": "The horizontal splitting position is used for lighter logs that can be easily loaded onto the beam. The vertical splitting position is used for heavier logs that are difficult to load onto the beam.",
+      "conditions": [
+        {
+          "key": "horizontal_position",
+          "value": "lighter logs that can be easily loaded onto the beam",
+          "quote": "The horizontal splitting position is used for lighter logs that can be easily loaded onto the beam."
+        },
+        {
+          "key": "vertical_position",
+          "value": "heavier logs that are difficult to load onto the beam",
+          "quote": "The vertical splitting position is used for heavier logs that are difficult to load onto the beam."
+        }
+      ],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://assets.northerntool.com/products/111/documents/manuals/11182.pdf",
+        "quote": "The horizontal splitting position is used for lighter logs that can be easily loaded onto the beam. The vertical splitting position is used for heavier logs that are difficult to load onto the beam."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "NorthStar manual for a different, larger 37-ton machine; quoted for its description of the purpose of each operating position."
+      }
+    },
+    {
+      "id": "big_ns_pry",
+      "object": "jammed log removal (NorthStar 10-ton manual)",
+      "judgment": "NorthStar's 10-ton log splitter manual says that if a log becomes jammed in the wedge, the operator should back off the pressure and remove the log with a pry bar.",
+      "quote": "If a log becomes jammed in the Wedge, back off the pressure and remove the log with a pry bar.",
+      "conditions": [],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://assets.northerntool.com/products/118/documents/manuals/1188.pdf",
+        "quote": "If a log becomes jammed in the Wedge, back off the pressure and remove the log with a pry bar."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "NorthStar manual for its own machine; GARVEE's listings publish no jam procedure. The GARVEE model manual is the authority for its use."
+      }
+    },
+    {
+      "id": "big_ns_noforce",
+      "object": "removing a stuck log (NorthStar 10-ton manual)",
+      "judgment": "NorthStar's manual says never to remove a stuck log by using the hydraulic force of the splitter, modifying the splitter or adding attachments to it.",
+      "quote": "Never attempt to remove a stuck log by doing the following: • Using the hydraulic force of the Log Splitter. • Modifying the Log Splitter. • Adding attachments to the Log Splitter.",
+      "conditions": [],
+      "source": {
+        "type": "manufacturer",
+        "url": "https://assets.northerntool.com/products/118/documents/manuals/1188.pdf",
+        "quote": "Never attempt to remove a stuck log by doing the following: • Using the hydraulic force of the Log Splitter. • Modifying the Log Splitter. • Adding attachments to the Log Splitter."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "NorthStar manual for its own machine; not a GARVEE statement."
+      }
+    },
+    {
+      "id": "big_hse_pinch",
+      "object": "firewood processing machine splitting zone",
+      "judgment": "The UK Health and Safety Executive's safety alert says firewood processing machines present significant trapping and crushing hazards from the splitting process, between the ram and log, ram and splitting plate, or log and splitting plate.",
+      "quote": "In addition to the obvious hazards from the circular or chainsaw (and any feed or discharge conveyor), these machines present significant trapping and crushing hazards from the splitting process, either between the ram and log, ram and splitting plate, or log and splitting plate.",
+      "conditions": [],
+      "source": {
+        "type": "official",
+        "url": "https://www.hse.gov.uk/safetybulletins/firewoodprocessors.htm",
+        "quote": "In addition to the obvious hazards from the circular or chainsaw (and any feed or discharge conveyor), these machines present significant trapping and crushing hazards from the splitting process, either between the ram and log, ram and splitting plate, or log and splitting plate."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "HSE safety alert OPSTD 2-2011 (25 May 2011) about firewood processing machines in workplaces; cited for the location of the pinch points, not as a standard for the GARVEE machines."
+      }
+    },
+    {
+      "id": "big_purdue_pinch",
+      "object": "firewood splitting safety",
+      "judgment": "Purdue University's firewood safety guidance says to wear safety goggles when splitting and to stay clear of moving parts and pinch-points.",
+      "quote": "When splitting, wear safety goggles and stay clear of moving parts and pinch-points.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://engineering.purdue.edu/~agsafety/IRSHC/Resources/SafetySnippets/Preventing_Injuries_Getting_Firewood.html",
+        "quote": "When splitting, wear safety goggles and stay clear of moving parts and pinch-points."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Purdue University, Indiana Rural Safety and Health Council, 'Preventing Injuries Getting Firewood'."
+      }
+    },
+    {
+      "id": "big_purdue_lift",
+      "object": "lifting firewood",
+      "judgment": "Purdue University's firewood safety guidance says not to carry, lift or toss more than you can comfortably handle when carrying and stacking wood.",
+      "quote": "When carrying and stacking wood, watch your step and don't carry, lift, or toss more than you can comfortably handle.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://engineering.purdue.edu/~agsafety/IRSHC/Resources/SafetySnippets/Preventing_Injuries_Getting_Firewood.html",
+        "quote": "When carrying and stacking wood, watch your step and don't carry, lift, or toss more than you can comfortably handle."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "Purdue University, Indiana Rural Safety and Health Council, 'Preventing Injuries Getting Firewood'."
+      }
+    },
+    {
+      "id": "big_mu_knot",
+      "object": "splitting a log with a large knot",
+      "judgment": "University of Missouri Extension's stove-wood guide says that for a piece with a large knot, the blows should go perpendicular to the knot, and if a parallel hit is necessary, the blow should be offset from the knot as much as possible.",
+      "quote": "If the piece has a large knot, place the blows perpendicular to the knot. If a parallel hit is necessary, offset the blow from the knot as much as possible.",
+      "conditions": [
+        {
+          "key": "large_knot",
+          "value": "place blows perpendicular to the knot",
+          "quote": "If the piece has a large knot, place the blows perpendicular to the knot."
+        },
+        {
+          "key": "parallel_hit",
+          "value": "offset the blow from the knot",
+          "quote": "If a parallel hit is necessary, offset the blow from the knot as much as possible."
+        }
+      ],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g5451",
+        "quote": "If the piece has a large knot, place the blows perpendicular to the knot. If a parallel hit is necessary, offset the blow from the knot as much as possible."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "MU Extension G5451 describes hand splitting with a maul; quoted as hand-splitting guidance, not as a hydraulic-splitter procedure."
+      }
+    },
+    {
+      "id": "big_mu_crotch",
+      "object": "crotch wood",
+      "judgment": "University of Missouri Extension's stove-wood guide advises cutting out crotch wood even though it works well in conventional fireplaces.",
+      "quote": "Although it works well in conventional fireplaces, cut out crotch wood.",
+      "conditions": [],
+      "source": {
+        "type": "extension",
+        "url": "https://extension.missouri.edu/publications/g5451",
+        "quote": "Although it works well in conventional fireplaces, cut out crotch wood."
+      },
+      "verification": {
+        "status": "confirmed",
+        "checked_at": "2026-12-16",
+        "note": "MU Extension G5451, 'Preparing Wood for Your Wood Stove'."
+      }
+    }
+  ]
+}
