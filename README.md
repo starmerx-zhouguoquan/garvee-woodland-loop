@@ -1,5 +1,8 @@
 # GARVEE Woodland Solutions — stage guide + merged field guides (3.2)
 
+**Live preview:** [Closed-loop guide](https://starmerx-zhouguoquan.github.io/garvee-woodland-loop/guide-loop.html) · [Original guide](https://starmerx-zhouguoquan.github.io/garvee-woodland-loop/)
+
+
 Open [index.html](index.html), [blog.html](blog.html) and [products.html](products.html) from this folder.
 
 ## What changed in 3.2 — original guide restored, loop kept separate
