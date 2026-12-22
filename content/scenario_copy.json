@@ -81,7 +81,7 @@
     ],
     "details": [
       "A clamp-on fork set adds to the bucket's outside envelope. The bucket may clear a gate while the loader or a slightly raised fork does not. Test the route at walking speed with a spotter.",
-      "For loose brush, GARVEE's 42-inch clamp-on debris forks are listed for 42–48-inch buckets. The 58-inch model is for 60-inch buckets. Let the bucket decide the model, not the gate."
+      "The title for the 42-inch forks states 42–48-inch buckets, while the description mentions a 48-inch bucket. Verify the bucket dimensions for the exact SKU. A second 58-inch fork listing does not establish the fit of every 58-inch model."
     ]
   },
   {
@@ -90,7 +90,7 @@
     "slug": "grapple-or-clamp-on-forks-yearly-cleanup",
     "short": "Grapple or clamp-on forks?",
     "title": "Do I need a grapple, or will clamp-on forks handle a yearly cleanup?",
-    "answer": "Use clamp-on debris forks for loose branches you can scoop. Use a root grapple for compacted piles and root balls. If the pile is mixed or your tractor's hydraulics are marginal, sort the pile first so each tool can do its job.",
+    "answer": "Compare clamp-on debris forks for loose branches with a compatible root grapple for compact piles and loose root balls. Check what the exact grapple is rated to handle. The 48-inch economy model in the comparison is not listed for digging out trees or rocks.",
     "checks": [
       "Is the pile loose or packed?",
       "Can your loader deliver the needed hydraulics and mount?",
@@ -98,7 +98,7 @@
     ],
     "details": [
       "Loose brush and light limbs suit clamp-on debris forks. Dense piles, roots and bulky material suit a root grapple. A dedicated grapple needs a compatible quick-tach mount and hydraulic supply.",
-      "GARVEE's 42-inch clamp-on forks are listed for 42–48-inch buckets; the 58-inch model is for 60-inch buckets. The 48-inch Economy Root Grapple uses a quick-tach mount. Confirm mount and hydraulic needs before ordering."
+      "Confirm the exact fork SKU with GARVEE when the product title and description list different bucket sizes. The 48-inch Economy Root Grapple lists an SSQA quick-tach mount. Confirm mount and hydraulic requirements for your loader."
     ]
   },
   {
@@ -175,7 +175,7 @@
     "slug": "stump-bucket-root-grapple-clearing-stumps",
     "short": "Stump bucket or root grapple?",
     "title": "Stump bucket or root grapple for clearing stumps?",
-    "answer": "A tooth bar or stump bucket can loosen and pry stumps; a root grapple pulls and lifts roots as it shakes out soil. A stump grinder grinds below ground. For several big stumps, a grinder or contractor may be faster and leave a cleaner surface.",
+    "answer": "Compare a stump-removal attachment or a grinder for the stump itself. The tooth bars below are bucket attachments for earth cutting. Check the product listing before treating a grapple as a stump-removal tool.",
     "checks": [
       "How many stumps, and how big are the root balls?",
       "Do you want the stump removed or ground down?",
@@ -209,15 +209,15 @@
     "slug": "tractor-stuck-moving-logs-wet-ground",
     "short": "Could my tractor get stuck on wet ground?",
     "title": "Will my tractor get stuck moving logs on wet ground?",
-    "answer": "It can. Wet ground lowers tire capacity, and a log adds a moving load. Walk the route, test the soil, and wait for drier conditions if rutting is likely. Choose a firm, level route—not the shortest one.",
+    "answer": "The page cannot establish whether a specific tractor can use a wet route. Check the ground and the tractor manual. If you cannot confirm a usable route, postpone the move or have the site assessed.",
     "checks": [
       "How soft is the soil, and how deep are the ruts?",
       "Is the route level, and who or what is below it?",
       "Can the job wait until conditions improve?"
     ],
     "details": [
-      "If you must work, keep the load low and slow, stay within the loader's rating, and stop if the tractor is sinking. A winch or a tracked machine may be safer on soft ground. Do not use a tree under tension as an anchor.",
-      "Consider path protection and a sparseness of traffic. Often the cheapest solution is to wait a day or two after rain."
+      "The tractor manual and site conditions determine whether the route is appropriate.",
+      "Penn State Extension discusses soft and muddy soil in its Tractors in the Woods guide, linked in the sources above."
     ]
   },
   {
@@ -226,15 +226,15 @@
     "slug": "clamp-on-debris-forks-slope-tipping",
     "short": "Clamp-on forks on a slope?",
     "title": "Can I use clamp-on debris forks on a slope without tipping?",
-    "answer": "Clamp-on forks can be used on a slope only within the loader's stability limits. Lower the load, keep the bucket close to the ground, travel slowly and avoid turns. If the machine is unstable or the load shifts, stop.",
+    "answer": "A fork rating alone does not establish stability on a slope. Check the tractor and attachment manuals for the exact setup and have the route assessed if you cannot confirm their limits.",
     "checks": [
       "What does your manual say about slopes?",
       "Is the bucket loaded, and how high?",
       "Is the ground firm, and is the path cross-slope?"
     ],
     "details": [
-      "Load height and center dominate stability. Never let anyone stand downslope or under a load. On a severe slope, hire a professional with the right equipment.",
-      "If a load shifts, lower the bucket at once and stop. Don't try to catch it with the controls."
+      "A change in terrain or the attachment changes the question. Use the tractor and loader manuals to check what the manufacturer allows.",
+      "For a site you cannot assess from those instructions, use a qualified operator."
     ]
   },
   {
@@ -260,15 +260,15 @@
     "slug": "load-logs-trailer-without-winch",
     "short": "Loading logs without a winch",
     "title": "How do I load logs onto a trailer without a winch?",
-    "answer": "If the trailer, ramps and log weight add up within their ratings, you can roll or raise logs with tongs, a cant hook or a timberjack—then support them. Don't stand under a suspended log. If the ramp angle or log weight exceeds your control, use a winch or ask for help.",
+    "answer": "This guide does not establish a winch-free loading method for your trailer. Check the trailer and loading equipment instructions for the log you need to move. The hand tools below are for gripping, turning or raising one end.",
     "checks": [
       "Are the ramps and trailer rated for the log?",
       "Could the log roll unexpectedly?",
       "Is there a safe way to stop it at the top?"
     ],
     "details": [
-      "A timberjack lifts one end; a cant hook rolls it. Tongs grip a log at a choke point. None of these replaces a winch or a supported ramp.",
-      "Keep people clear, never stand behind a rolling log, and stop if the log is unstable on the ramp. At a steep angle, a winch or crane may be the only safe option."
+      "A timberjack lifts one end, a cant hook turns a log and tongs grip a log. Those descriptions do not establish that the trailer and equipment can handle the loading job.",
+      "Confirm the loading and restraint requirements with the equipment supplier or a qualified operator before the move."
     ]
   },
   {
@@ -277,7 +277,7 @@
     "slug": "cant-hook-peavey-or-timberjack",
     "short": "Cant hook, peavey or timberjack?",
     "title": "Cant hook, peavey, or timberjack — which one do I need?",
-    "answer": "A cant hook rolls a log. A peavey does the same but has a pointed spike in place of the flat hook. A timberjack lifts one end and holds it. Match the tool to the diameter, the surface, and whether you are rolling or cutting.",
+    "answer": "Cant hooks and peaveys are log-turning tools with different tip designs. A timberjack adds a foot to raise one end. Check the exact model's head and listed log diameter.",
     "checks": [
       "Is the next step rolling, lifting or sawing?",
       "What diameter is the log?",
@@ -328,15 +328,15 @@
     "slug": "chainsaw-mill-guide-rail-length-16-foot-logs",
     "short": "Guide rail length for 16-foot logs",
     "title": "What length chainsaw mill guide rail do I need for 16-foot logs?",
-    "answer": "Plan for at least the full log length plus the extra travel the mill requires at both ends. Measure the usable rail stroke before you buy. A guide that only matches the log length will usually be short.",
+    "answer": "Choose a setup with sufficient usable travel for the cut and the allowance in the mill manufacturer's instructions. For a 16-foot log, the 15-foot rail in the comparison does not have a listed fit.",
     "checks": [
       "Measure the log end to end.",
       "Check usable stroke, not total rail length.",
       "Allow room for the chainsaw carriage and supports."
     ],
     "details": [
-      "There is no single number without the mill maker's setup; treat the rail spec as part of the system. For 16-foot logs, compare the model's maximum cutting length and support positions before buying.",
-      "Do not assume a rail that is one foot longer is enough. Set up a test cut and check how far the saw can travel before it reaches the end."
+      "Check the model's maximum cutting length, usable rail travel and support requirements before buying.",
+      "The overall rail length alone does not establish the travel available once the mill is assembled."
     ]
   },
   {
@@ -345,15 +345,15 @@
     "slug": "buck-logs-on-ground-without-pinching",
     "short": "Buck logs without pinching",
     "title": "What bar length do I need to buck 20-inch logs on the ground without pinching?",
-    "answer": "Support the log off the ground before cutting. Block it so it cannot roll or rock. Use a bar and chain that reach the full diameter with a margin, not just the cut depth. Check the saw maker's guide and the tree's tension before starting.",
+    "answer": "Check the saw's manual for the approved guide-bar and chain combinations. A log's diameter alone does not establish a safe cutting setup, especially if the log can move or the wood is under tension.",
     "checks": [
       "Is the log blocked and stable?",
       "Can the bar reach through without striking the ground?",
       "Could it pinch during the cut?"
     ],
     "details": [
-      "Cut with the log held up on a timberjack or a proper sawhorse rather than letting the bar dig into soil. If the log is under tension or on a slope, stop.",
-      "A 20-inch log doesn't need a huge bar, but the bar must reach across with room for the saw's body. Match the guide bar to the saw and the job."
+      "Use the saw maker's instructions to confirm compatible bar and chain combinations.",
+      "If you cannot assess the log's support or tension, ask an experienced sawyer to assess it before cutting."
     ]
   },
   {
@@ -396,15 +396,15 @@
     "slug": "electric-gas-or-pto-log-splitter",
     "short": "Electric, gas or PTO?",
     "title": "Electric or gas log splitter for two cords a year?",
-    "answer": "At two cords a year, the choice is about where you work, not just speed. An electric splitter needs an outlet; gas needs fuel and maintenance. If you only split a couple of cords at home each year, a manually operated hydraulic splitter can also be enough.",
+    "answer": "Compare the power available at the work site, the rounds you need to split and the time you can spend handling and stacking the wood. The manual models in this comparison have no verified annual output.",
     "checks": [
       "Is there power where you split?",
       "How big are the rounds, and who will lift them?",
       "How much maintenance are you ready for?"
     ],
     "details": [
-      "Our current catalog's 12-ton models are manual hydraulic, not electric, gas or PTO. Check the power source and splitter types in the product listings. Tonnage alone does not tell you the right model.",
-      "Manual hydraulic means you work the pump by hand. That may be fine for a small annual pile near the house, but it is not a gas or electric machine."
+      "The GARVEE models compared in this guide are manual hydraulic splitters. The table lists the dimensions that the listings actually provide.",
+      "If you are comparing electric or gas models, check those models' own power and size specifications."
     ]
   },
   {
@@ -413,15 +413,15 @@
     "slug": "12-ton-manual-log-splitter-18-inch-logs",
     "short": "Will 12 tons split 18-inch logs?",
     "title": "Can a 12 ton manual log splitter handle 18-inch firewood?",
-    "answer": "It depends on the model, and on which dimension is 18 inches. The GARVEE 12-ton two-speed and spring-return models list a maximum log length of 18.7 inches and a maximum diameter of 8 inches. The two log-cradle models list 18 × 8 inches. An 18-inch long round of 8 inches or less fits the larger models; an 18-inch diameter log does not fit any of them.",
+    "answer": "Check length and diameter separately. Two models compared here list a maximum of 18.7 inches long by 8 inches in diameter. The two cradle models shown on the stage guide list 18 by 8 inches. An 18-inch diameter is outside those limits.",
     "checks": [
       "Measure the length, not just the diameter.",
       "Check the width at the biggest end.",
       "Remember that knotty wood can be harder."
     ],
     "details": [
-      "The maximum log length is not shared by every 12-ton splitter: the two-speed and spring-return models list 18.7 × 8 inches, while the log-cradle models list 18 × 8 inches. Check the model page for the one you pick. If your rounds are larger, you need a different splitter.",
-      "A splitter's cylinder force and its log opening are different limits. The wood has to fit both."
+      "Check the maximum length and diameter for the exact model. A model with an omitted size limit remains unconfirmed.",
+      "Dimensions describe fit on the beam. They do not establish how the machine will handle a particular piece of wood."
     ]
   },
   {
@@ -430,15 +430,15 @@
     "slug": "log-splitter-size-for-24-inch-oak-rounds",
     "short": "Splitter size for 24-inch oak",
     "title": "What size log splitter do I need for 24-inch oak rounds?",
-    "answer": "24-inch oak is beyond the 18.7 × 8 inch maximum of the GARVEE 12-ton range. For larger diameters or frequent large hardwood, you usually need a larger splitter and a plan for lifting the rounds. Cylinder force is not the only consideration; working height and help matter too.",
+    "answer": "A round that is 24 inches long or in diameter exceeds the documented size limits in this comparison. Check both dimensions and the loading method for any other model you consider.",
     "checks": [
       "Measure the diameter and length of your biggest rounds.",
       "Check the splitter's maximum log size before tonnage.",
       "Plan how the rounds get onto the beam."
     ],
     "details": [
-      "Tonnage tells you about force, but a log that does not fit on the beam or that you cannot lift is not a good match. This page lists only 12-ton models, not 22- or 30-ton machines.",
-      "If your rounds are this large, compare larger models or hire a local service. A splitter that stalls on every round is not a saving."
+      "The largest documented dimensions among these GARVEE models are 18.7 inches long by 8 inches in diameter. The two listings without dimensions do not establish a fit.",
+      "Use a model's own documentation to compare maximum log dimensions and the method for getting the round onto the beam."
     ]
   },
   {
@@ -447,15 +447,15 @@
     "slug": "log-lift-or-vertical-splitter-big-rounds",
     "short": "Log lift or vertical splitter?",
     "title": "Big rounds: log lift or vertical splitter?",
-    "answer": "Before choosing a feature, measure the round and think about lifting. A log lift or vertical operating mode can reduce how far you lift. Check whether the specific splitter is designed for vertical use. A higher beam still doesn't make a 50 lb round easy.",
+    "answer": "Check how a round gets onto the beam and which operating positions the manufacturer allows. The cradle supports the wood on the beam; the lift and operating position are separate features.",
     "checks": [
       "How much does each round weigh?",
       "Does this exact model work vertically?",
       "Would a lift or extra help be safer?"
     ],
     "details": [
-      "The GARVEE 12-ton cradle models hold the log on the beam; they do not add a powered log lift. Check the exact listing for dimensions and features. Never lift with your back or stand in a raised beam's path.",
-      "If the rounds are too heavy for the beam, the right choice may be a larger machine with a lift, or a helper. Do not improvise a ramp."
+      "Check the manual for the exact splitter. The article's compared GARVEE cradle models list no powered log lift.",
+      "If you cannot put the round on the beam with the listed setup, compare another machine with a documented loading option."
     ]
   },
   {
@@ -481,15 +481,15 @@
     "slug": "splitter-stalls-knotty-crotch-wood-jam",
     "short": "Splitter stalls on knotty wood",
     "title": "Splitter stalls on knotty crotch wood—what should I check?",
-    "answer": "Stop and turn off the machine. Place the piece on the beam as the manual says, not with your hand in the wedge zone. If the wood has a knot, split it along an easier line first. Repeated stalls call for checking the machine's instructions or service.",
+    "answer": "Stop and follow the shutdown and troubleshooting instructions for the exact model. Its manual is the source for jam clearing or service.",
     "checks": [
-      "Is the machine stopped before you reach in?",
-      "Is the wood centered and within the listed size?",
-      "Is the problem the wood, or the hydraulic system?"
+      "What shutdown instructions does this model specify?",
+      "What size limits does the model list?",
+      "Does the manual cover this problem, or is service required?"
     ],
     "details": [
-      "If the cylinder stalls repeatedly, stop and follow the manufacturer's troubleshooting steps. Do not add wedges or your hand. If you need to remove a stuck piece, follow the exact model's manual.",
-      "A twisted round or knot can bind the wedge. Turn the piece and try again only after it is seated correctly and the machine is clear."
+      "Use the manufacturer's instructions if a piece is stuck or if the ram repeatedly stalls.",
+      "If the manual does not cover the problem, contact the manufacturer's service team."
     ]
   },
   {
@@ -498,15 +498,15 @@
     "slug": "moving-firewood-pallets-muddy-yard-february",
     "short": "Moving firewood in mud",
     "title": "How do I move pallets of firewood around a muddy yard in February?",
-    "answer": "Use the lightest machine with pallet forks—or move smaller loads on a sled. Choose clamp-on or three-point pallet forks by mount, lift and the path. And keep tires out of mud you'll make worse.",
+    "answer": "Check the route and the equipment needed for the loaded pallet. If you cannot confirm the route is suitable, wait or arrange another way to move the firewood.",
     "checks": [
       "Is the firewood on a pallet, or loose?",
       "Is there a stable landing place at the other end?",
       "Will the route hold the machine?"
     ],
     "details": [
-      "Clamp-on pallet forks add a fork platform to a loader bucket; three-point pallet forks need a hitch. Neither improves wet ground. Plywood can protect a path or hard surface, but don't drive onto ground you can't get out of.",
-      "If the path is marginal, wait for a frost or a drier day. Adding another machine to a wet yard only makes more ruts."
+      "Clamp-on forks and three-point forks have different mounting requirements. Compare the attachment only after confirming that the machine and route are suitable.",
+      "Check the equipment manual and the unloading area before moving a loaded pallet."
     ]
   },
   {
@@ -566,15 +566,15 @@
     "slug": "prune-high-oak-limb-without-bucket-truck",
     "short": "A high oak limb over the roof",
     "title": "How do I prune a 30-foot oak limb hanging over my roof without a bucket truck?",
-    "answer": "Often, you don't. Pruning a high limb over a roof needs a lift, climbing gear and fall protection, or an arborist. Work from the ground with pole tools only if the branch is small and fully within reach. Never lean a ladder into a tree for a high cut.",
+    "answer": "Have an arborist assess an oak limb hanging over a roof. The pole-saw specifications on this page do not establish access or a controlled landing area for that limb.",
     "checks": [
       "Is the limb over a structure or people?",
       "Can it be reached safely from the ground?",
       "Is there a qualified arborist for the job?"
     ],
     "details": [
-      "If a limb hangs over a roof, the fall zone includes the roof and everything below. A lift keeps you out of the tree but still needs training and inspection. Get advice before cutting; a poor high cut can tear out.",
-      "Call an arborist before you stretch a ladder into the canopy."
+      "Describe the branch location and what is below it when you ask for an assessment.",
+      "Use the UMass Extension and OSHA references above for pruning and tree-work guidance."
     ]
   },
   {
@@ -600,15 +600,15 @@
     "slug": "prune-overgrown-hedge-along-fence-compact-tractor",
     "short": "Hedge along a fence line",
     "title": "How do I prune an overgrown hedge along a fence line with a compact tractor?",
-    "answer": "Use the tractor on the road-facing side only; the fence side needs hand tools. A machine hedge cutter cannot reach through the fence, and hitting wire can damage the cutter or fence. Trim both sides to the same shape, then clear the clippings.",
+    "answer": "Check access, the fence material and clearance on each side before choosing a tool. The machine and hedge-trimmer listings cannot establish whether they fit this fence line.",
     "checks": [
       "Is the fence wire or wood?",
       "Can the tractor reach without damaging the fence?",
       "Where will the clippings go?"
     ],
     "details": [
-      "Keep the machine's back end away from the boundary and watch overhead lines. Work with the cutter on the outside; a hedge trimmer is for the inside.",
-      "Provide a little space when planting a hedge so you can trim all sides later."
+      "Check the cutting head and clearances required by the manufacturer's instructions before choosing a tool.",
+      "Use the local extension hedge guidance and the separate utility guidance above for site-specific constraints."
     ]
   },
   {
@@ -617,7 +617,7 @@
     "slug": "prune-fruit-tree-for-next-year-fruit",
     "short": "Fruit tree pruning by season",
     "title": "How do I prune a fruit tree so it still bears fruit next year?",
-    "answer": "Start by removing dead, diseased and crossing branches. Prune at the right time for the species—stone fruit are often pruned after fruiting, not in winter. Avoid cutting off all the fruiting wood.",
+    "answer": "Pruning timing and fruiting wood vary by species. Identify the tree and consult the species-specific extension guide before deciding when to prune.",
     "checks": [
       "What species is the tree, and when does it fruit?",
       "Is the branch dead or diseased?",

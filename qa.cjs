@@ -505,9 +505,9 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   report.soPilot.claimMarkers = (fs.readFileSync(path.join(ROOT, 'blog', 'choosing-a-log-splitter.html'), 'utf8').match(/<!--\s*claim:/g) || []).length;
   report.soPilot.ledgerClaims = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'so-blocks', 'choosing-a-log-splitter.claims.json'), 'utf8')).claims.length;
   assert(report.soPilot.blocks === 1 && report.soPilot.rules === 5 && report.soPilot.rows === 10 && report.soPilot.codeRows === 10, 'log splitter guide has 5 decision rules and a 10-model comparison');
-  assert(report.soPilot.sources === 4 && report.soPilot.sourceLinks >= 2 && report.soPilot.soRefLinks >= 4, 'pilot carries four source entries with real outbound links');
-  assert(/University of Minnesota Extension/.test(report.soPilot.body) && /University of Missouri Extension/.test(report.soPilot.body) && /27.?35 ton/i.test(report.soPilot.body) && /18\.7/.test(report.soPilot.body) && /cycle time/i.test(report.soPilot.body), 'pilot cites extension sources and talks about size, no-fit, power and unknown cycle time');
-  assert(report.soPilot.claimMarkers === 11 && report.soPilot.ledgerClaims === 11, 'pilot has 11 claim markers bound to its 11-claim ledger');
+  assert(report.soPilot.sources === 3 && report.soPilot.sourceLinks >= 2 && report.soPilot.soRefLinks >= 4, 'pilot carries three source entries with real outbound links');
+  assert(/University of Minnesota Extension/.test(report.soPilot.body) && /University of Missouri Extension/.test(report.soPilot.body) && !/27[–-]35 ton|30[–-]35 ton|20\+ ton/i.test(report.soPilot.body) && /18\.7/.test(report.soPilot.body) && /cycle time/i.test(report.soPilot.body), 'pilot cites extension sources and talks about size, no-fit, power and unknown cycle time');
+  assert(report.soPilot.claimMarkers === 8 && report.soPilot.ledgerClaims === 8, 'pilot has eight verified claim markers bound to its ledger');
   assert(report.soPilot.picks === 4 && report.soPilot.pickImages.length === 4 && report.soPilot.pickImages.every(w => w >= 400), 'shortlist has four image-led pick cards with loaded photos');
   assert(report.soPilot.pickHeadingCase === 'none' && /12-ton manual log splitters/i.test(report.soPilot.headline) && /log size and fit/i.test(report.soPilot.headline), 'editorial headings are sentence case and the page title matches the 12-ton evidence scope');
   const row45 = await page.locator('.so-table tr[data-code="PHO_33VU45B3"]').innerText();

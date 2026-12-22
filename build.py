@@ -94,8 +94,8 @@ STAGES = [
         ],
         "picksLabel": "Match the tool to the pile",
         "picks": [
-            ("PAU_0HLGU4QH", "42″ Clamp-On Debris Forks", "Loose brush · 42–48″ buckets", "2,500 lb · 5 tines"),
-            ("PPG_33GFPE2J", "58″ Clamp-On Debris Forks", "Wider buckets, heavier loads", "4,000 lb · 6 tines · anti-slip pads"),
+            ("PAU_0HLGU4QH", "42″ Clamp-On Debris Forks", "Loose brush · confirm bucket fit", "2,500 lb · 5 tines"),
+            ("PPG_33GFPE2J", "58″ Clamp-On Debris Forks", "58″ attachment · confirm bucket fit", "4,000 lb · 6 tines · anti-slip pads"),
             ("PHO_155TBLQL", "48″ Economy Root Grapple", "Dense piles and root balls", "3/8″ steel frame · quick tach"),
         ],
         "alerts": [
@@ -113,7 +113,7 @@ STAGES = [
         "picksLabel": "After the stump, grade it back",
         "picks": [
             ("PHO_15L8ZVW9", "48″ Bucket Tooth Bar", "Digging · 48″ buckets", "4,560 lb · fits cutting edges ≤ 1/2″"),
-            ("PHO_15L82IMF", "72″ Heavy-Duty Bucket Tooth Bar", "Full-width option", "4,560 lb · fits 1/2″ edges"),
+            ("PHO_15L82IMF", "72″ Heavy-Duty Bucket Tooth Bar", "Check bucket fit with GARVEE", "72″ model · confirm fit with GARVEE"),
             ("PHO_119VZ8VK", "52″ Rear Grading Blade", "Level and crown a drive", "Cat 0 / Cat 1 · 3-point hitch"),
             ("PHO_15EYKU5K", "4 ft Drag Harrow", "Finish gravel or soil", "4 ft wide · surface grading"),
         ],
@@ -134,7 +134,7 @@ STAGES = [
         "picks": [
             ("PHO_0ZJ3Q0XK", "28″ 4-Claw Log Lifting Tongs", "Lift and drag logs", "5,500 lb static / 4,409 lb dynamic · 32″ opening"),
             ("PHO_0ZJ3HK1R", "36″ 4-Claw Log Lifting Tongs", "Larger opening", "5,500 lb static / 4,409 lb dynamic · 36″ opening"),
-            ("PHO_0ZJ84PP4", "60″ Steel Cant Hook", "Roll logs into position", "Adjustable hook · rubber grip"),
+            ("PHO_0ZJ84PP4", "60″ Steel Cant Hook", "Roll logs into position", "60″ handle · confirm head design"),
             ("PPG_35U7SY4E", "46″ Timberjack Log Lifter", "Hold a log for cutting: up to 19″ dia", "46″ handle · logs up to 19″ dia"),
             ("PHO_12AI01SC", "9 ft Rail Mill Guide System", "Mill lumber from logs", "9 ft rail · 3 crossbar kits"),
         ],
@@ -220,15 +220,15 @@ STAGE_FIT = {
     ],
     "clear": [
         {"id": "loose", "label": "Loose brush piles", "codes": ["PAU_0HLGU4QH", "PPG_33GFPE2J"],
-         "note": "42″ forks fit 42–48″ buckets, 2,500 lb. The 58″ set adds width and 4,000 lb capacity; measure the bucket before choosing."},
+         "note": "Check bucket fit with GARVEE. The 42″ product title states 42–48″ and the description refers to a 48″ bucket. Confirm the exact 58″ model separately."},
         {"id": "dense", "label": "Dense piles & root balls", "codes": ["PHO_155TBLQL"],
          "note": "48″ Economy Root Grapple is out of stock in the checked data. There is no in-stock root grapple; browse in-stock Clear & haul tools."},
     ],
     "stumps": [
         {"id": "tooth48", "label": "Cut roots in a 48″ bucket", "codes": ["PHO_15L8ZVW9"],
          "note": "48″ bucket tooth bar for cutting edges up to 1/2″; 4,560 lb load."},
-        {"id": "tooth72", "label": "Cut roots in a 72″ bucket", "codes": ["PHO_15L82IMF"],
-         "note": "72″ full-width tooth bar for cutting edges up to 1/2″; 4,560 lb load."},
+        {"id": "tooth72", "label": "Check fit for the 72″ tooth bar", "codes": ["PHO_15L82IMF"],
+         "note": "The product title and bucket-width description differ. Confirm inside bucket width and cutting-edge thickness for this model."},
         {"id": "grade", "label": "Grade a gravel drive", "codes": ["PHO_119VZ8VK"],
          "note": "52″ rear grading blade; Category 0 / 1, 3-point hitch."},
         {"id": "finish", "label": "Finish gravel or soil", "codes": ["PHO_15EYKU5K"],
@@ -411,11 +411,11 @@ FAQ = [
     ],
     [
         "Will a 12-ton log splitter handle an 18-inch log?",
-        "Check length and diameter separately. Check the model. The GARVEE 12-ton two-speed and spring-return models list logs up to 18.7 inches long × 8 inches in diameter; the two log-cradle models list 18 × 8 inches. An 18-inch-diameter round is far beyond every 12-ton model's 8-inch diameter limit."
+        "Check length and diameter separately. Check the model. The GARVEE 12-ton two-speed and spring-return models list logs up to 18.7 inches long × 8 inches in diameter; the two log-cradle models list 18 × 8 inches. An 18-inch-diameter round exceeds the limits of the models with published dimensions in this comparison. A model with no published limit remains unconfirmed."
     ],
     [
         "How do I know if a clamp-on attachment fits my bucket?",
-        "Compare the attachment's stated range to the inside bucket width, then check cutting-edge thickness and clamp clearance. GARVEE's 42-inch clamp-on debris forks are listed for 42–48-inch buckets; the 58-inch model is listed for 60-inch buckets."
+        "Compare the attachment's stated range to the inside bucket width, then check cutting-edge thickness and clamp clearance. The 42-inch model PAU_0HLGU4QH lists 42–48-inch buckets in the title and a 48-inch bucket in the description. Confirm your bucket width with GARVEE. Check the exact SKU for any other model. The attachment width alone does not establish which buckets it fits."
     ],
     [
         "What is the difference between static and dynamic capacity on log tongs?",
@@ -524,11 +524,11 @@ BUYING_OPTIONS = {
     "PPG_34FXAW35": ("prune-hand-shears", "Make small, close hand cuts", "8″ bypass pruners · two-pack", "The 8″ figure describes the tool. Check the listed cutting capacity for your stems."),
     "PPG_345LAOSQ": ("prune-ground-saw", "Compare a larger gas saw for ground work", "20″ bar · 52cc gas", "Compare bar length, saw weight and the cut you need to make."),
     "PLS_3387XU9G": ("prune-cordless-saw", "Cut smaller branches with a cordless saw", "6″ and 8″ bars · two listed batteries", "Check the bar and battery setup in the listing for the model you select."),
-    "PAU_0HLGU4QH": ("clear-forks-42", "Loose brush on a smaller bucket", "Clamp-on for 42–48″ buckets", "Check the cutting edge and the mounted width through your gate."),
-    "PPG_33GFPE2J": ("clear-forks-58", "Loose brush on a wider bucket", "Clamp-on · confirm bucket fit for this model", "The 58″ figure is attachment width. Confirm the bucket dimensions with the listing."),
+    "PAU_0HLGU4QH": ("clear-forks-42", "Loose brush", "Clamp-on · confirm bucket fit", "The title states 42–48″ buckets. The description mentions a 48″ bucket. Ask GARVEE to confirm fit."),
+    "PPG_33GFPE2J": ("clear-forks-58", "58″ attachment for loose brush", "Clamp-on · confirm bucket fit for this model", "The 58″ figure is attachment width. Confirm the bucket dimensions with the listing."),
     "PHO_155TBLQL": ("clear-grapple-48", "Tangled brush and loose root balls", "Skid-steer quick attach (SSQA) and auxiliary hydraulics", "The listing gives two attachment weights. Confirm the weight before matching it to your loader."),
     "PHO_15L8ZVW9": ("stumps-tooth-bar-48", "Add teeth to a narrower bucket", "48″ bar · cutting edges up to ½″", "Check inside bucket width and cutting-edge thickness."),
-    "PHO_15L82IMF": ("stumps-tooth-bar-72", "Add teeth across a wider bucket", "72″ bar · listed ½″ cutting edge", "Check inside bucket width and cutting-edge thickness."),
+    "PHO_15L82IMF": ("stumps-tooth-bar-72", "Confirm fit before buying", "Bucket fit unconfirmed", "The 72″ title and bucket-width description differ. Ask GARVEE to confirm both bucket width and cutting-edge thickness."),
     "PHO_119VZ8VK": ("stumps-rear-blade", "Level or crown a gravel driveway", "52″ rear blade · Cat 0 / Cat 1 three-point hitch", "Check hitch class and the grading width you need."),
     "PHO_15EYKU5K": ("stumps-harrow", "Finish loose gravel or soil", "4 ft working width · towed harrow", "Confirm the tow connection and available turning space."),
     "PHO_0ZJ3Q0XK": ("logs-tongs-28", "Compare tongs for a smaller log diameter", "For logs up to 28″ in diameter · 32″ listed opening", "Compare the listed static and dynamic ratings separately."),
@@ -1471,7 +1471,7 @@ SPLITTER_TABLE = {
 
 
 SPLITTER_PICKS = [
-    ("PHO_33VU45B3", "12-Ton Manual Log Splitter", "Best overall for long rounds", [
+    ("PHO_33VU45B3", "12-Ton Manual Log Splitter", "18.7 in. listed length limit", [
         "18.7 in. max log length × 8 in. max diameter",
         "36.25 in. handle · built-in log cradle · two-speed pump",
         "Spring-assisted return",
@@ -1481,7 +1481,7 @@ SPLITTER_PICKS = [
         "37 in. handle — 0.75 in. longer than the $249.99 model",
         "Listing does not mention a log cradle",
     ], "Both descriptions mention spring-assisted return; the $2 step is about handle reach."),
-    ("PTH_33PCIC5K", "12-Ton Log Splitter with Log Cradle", "Best value if 18 in. is enough", [
+    ("PTH_33PCIC5K", "12-Ton Log Splitter with Log Cradle", "18 in. listed length limit with cradle", [
         "18 in. max log length × 8 in. max diameter",
         "Built-in log cradle · 37 in. handle",
         "Two-speed pump · spring-loaded return",
@@ -1547,6 +1547,15 @@ def so_block_html(g):
         html = html.replace("{{SPLITTER_TABLE}}", splitter_table_html())
     if "{{SPLITTER_PICKS}}" in html:
         html = html.replace("{{SPLITTER_PICKS}}", splitter_picks_html())
+    markers = set(re.findall(r"<!--\s*claim:([A-Za-z0-9_]+)\s*-->", html))
+    if markers:
+        ledger = json.loads(p.with_suffix(".claims.json").read_text(encoding="utf-8"))
+        confirmed = {
+            claim["id"] for claim in ledger["claims"]
+            if claim.get("verification", {}).get("status") == "confirmed"
+        }
+        if markers - confirmed:
+            raise ValueError(f"{g['slug']}: unpublished or unverified claims: {sorted(markers - confirmed)}")
     # Keep per-article comparison IDs available to existing deep links.
     return html.replace('<div class="so-compare-head">', '<div class="so-compare-head" id="article-compare">', 1)
 

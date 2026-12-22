@@ -4,11 +4,11 @@
     {
       "id": "clr_fit_42",
       "object": "GARVEE 42 in. Clamp-On Debris Forks (PAU_0HLGU4QH)",
-      "judgment": "The 42 in. clamp-on debris fork set is listed to fit 42–48 in. buckets, with a 2,500 lb weight capacity and five tines.",
+      "judgment": "The listing title states 42–48 in. bucket fit, a 2,500 lb attachment rating and five tines. Its description refers to a 48 in. bucket. Confirm fit with GARVEE.",
       "quote": "GARVEE 42\" Clamp-On Debris Forks, 2500 lb 5-Tine Q235 Steel Attachment with Pull-Out Screws, Fits 42-48\" Buckets",
       "conditions": [
         {
-          "key": "bucket_width",
+          "key": "bucket_width_in_title",
           "value": "42–48 in",
           "quote": "Fits 42-48\" Buckets"
         },

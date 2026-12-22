@@ -56,7 +56,7 @@ The former "Shop by stage" block was one isolated step. The guide page now follo
   (max log length, max diameter, handle, price; missing values marked "Not listed" rather than treated as unlimited); a per-SKU "why this model / when not to pay more" block.
 - Added two professional sources with exact quotes: University of Minnesota Extension, *Implements for Compact Tractors* (force = pressure × cylinder; horizontal vs vertical; tractor-hydraulic option)
   and University of Missouri Extension G5451, *Preparing Wood for Your Wood Stove* (surface area → drying; decide finished cross-section first).
-- Added SO semantic-claim citations (27–35 ton dry 24″ oak; 30–35 ton fresh oak; 18″ hardwood needs 20+ ton or pre-splitting) marked pending instead of pretending they are manufacturer standards.
+- Three AI-derived tonnage suggestions in the earlier splitter draft were unverified. The current published guide and claim ledger omit them.
 - Added a claim ledger: content/so-blocks/choosing-a-log-splitter.claims.json (11 claims, 13 conditions, 8 confirmed + 3 pending; SO semantic_claims.validate: 0 errors)
   plus 11 <!-- claim:... --> markers in the article HTML. qa/so-pilot-validation.json records the validation.
 - Updated so_audit.py to count the real pilot markers: claim binding 11/248 (4.4%), evidence 8/248 (3.2%), still needs_review. Only 1 of 12 guides has the SO block so far; the other 11 are unchanged and not claimed as done.

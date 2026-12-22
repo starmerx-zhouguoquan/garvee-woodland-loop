@@ -48,7 +48,7 @@ def structure(g, html):
     checks = {
         "h1": html.count("<h1 ") == 1,
         "article_main": 'class="article-main"' in html,
-        "short_answer": html.count('class="answer-box"') == len(g["scenarios"]) + 1,
+        "short_answer": len(re.findall(r'class="answer-box(?: [^"]*)?"', html)) == len(g["scenarios"]) + 1,
         "toc": 'class="article-toc"' in html,
         "topic_blocks": html.count('class="topic-block"') == len(g["scenarios"]),
         "tools": 'id="tools"' in html,
@@ -103,7 +103,7 @@ judg = sum(x["judgments"] for x in groups_out)
 cond = sum(x["condition_clue"] for x in groups_out) / len(groups_out)
 ns = sum(x["numeric_support"][0] for x in groups_out); nt = sum(x["numeric_support"][1] for x in groups_out)
 report = {
-    "method": "SO v3 (docs/algorithm/SO-ALGORITHM-v3.md 6.5) + SO engine.studio.check judgment extractor; static-site adaptation. All 12 guides have a content/so-blocks ledger (163 claims: 160 confirmed, 3 pending); 163 markers match those ids.",
+    "method": "SO v3 decision extractor with per-guide claim ledgers. Tagged ledger counts and untagged Q&A judgments are measured separately.",
     "scope": "12 merged field guides / 38 scenarios",
     "gates": {
         "structure_coverage": struct_avg,
@@ -126,9 +126,8 @@ report = {
     },
     "per_guide": groups_out,
     "what_is_missing": [
-        "All 12 guides have claim markers (163 claims: 160 confirmed, 3 pending), but the audit still extracts only 252 judgments from the original Q&A body text, so coverage is 163/252 (64.7%), not 100% (the static-site adaptation keeps markers and judgment extraction as separate counts).",
-        "The 163 claim markers are not yet one-to-one content_claim rows in SO; 89 of the 252 judgment units still have no marker, so sentence-level 100% binding is not met.",
-        "Evidence coverage is 160/252 (63.5%), below the >=95% target; 3 SO semantic tonnage claims are pending external verification.",
+        "The audit counts records in the claim ledgers separately from extracted Q&A judgments; it does not match them sentence by sentence.",
+        "A confirmed ledger entry records the scope of its cited source. It does not verify adjacent unmarked statements.",
     ],
 }
 (HERE / "qa").mkdir(exist_ok=True)
@@ -145,8 +144,7 @@ lines = [
     "- Condition clue rate: **%.1f%%** across the 38 scenario answers (target 80%%)." % (cond * 100),
     "- Numeric tokens traceable to source/catalog text: **%d / %d**." % (ns, nt), "",
     "## Why it fails",
-    "- All 12 guides have claim markers (163 claims: 160 confirmed, 3 pending), but the extracted judgment denominator is still 252 (original Q&A body text), so binding is 64.7% not 100%.",
-    "- Each ledger validates with SO workflow.semantic_claims.validate (0 errors), but 89 judgment units still have no marker and evidence coverage is 63.5% (<95%). 3 SO semantic tonnage claims remain pending.",
+    "- Claim markers and extracted judgments are counted separately. Full sentence-level binding still needs a review.",
     "", "## What the next revision must add",
     "1. A claim ledger with source quote, URL, condition and qualifier for each substantive sentence.",
     "2. Sentence-level claim binding (100% required) and verified evidence coverage (>=95%).",

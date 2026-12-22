@@ -62,7 +62,7 @@ ContentUnit = Episode × Stage × AnswerForm × EvidenceSet。
 现有 catalog 事实：
 - splitter Stage 10 个 SKU 全部是 12-ton manual hydraulic；gas / electric / PTO = 0。
 - 8 / 10 有明确最大原木尺寸：长度 17.7–18.7 in，直径 7.9–8.0 in。
-- 所以 s24（electric vs gas）和 s26（24-inch oak，22–30 ton）目前缺产品与研究证据。SO claim 本身写的是：干直纹 24-in oak → 27–35 ton gas；18-in 直径硬木 → 20+ ton 或先劈半。按 G3，这两题不能强行写“选哪台 GARVEE”。
+- 所以 s24（electric vs gas）和 s26（24-inch oak，22–30 ton）目前缺产品与研究证据。相关 AI 回答给出的吨位建议缺少独立验证，已从公开文章删除。按 G3，这两题不能强行写“选哪台 GARVEE”。
 
 Pilot 的交付：
 1. 新增 comparison 资产：10 个 12-ton 型号的「最大长×直径 / 回程 / 托木架 / 价格」对比表。
