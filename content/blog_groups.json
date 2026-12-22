@@ -6,13 +6,33 @@
       "prep"
     ],
     "title": "Fit it, lift it, protect it: choosing loader attachments for a compact tractor",
+    "searchTitle": "How to Choose Loader Attachments for a Compact Tractor",
     "dek": "Four owner questions about mounts, bucket fit, lift capacity and when a grapple is worth the money.",
-    "description": "A practical field guide to compact-tractor loader attachments: SSQA vs 3-point, bucket width, rated lift, tooth bars, bucket protectors, and whether to buy or rent a grapple.",
+    "description": "Compare quick-attach and three-point mounts, bucket fit and lift limits. See when forks, a tooth bar, bucket protectors or a grapple make sense.",
+    "decisionLimit": {
+      "text": "A listed fork capacity does not tell you what your tractor can carry. Use the actual loader and attachment specifications for your setup before buying.",
+      "source": "src-umaine",
+      "label": "University of Maine Extension"
+    },
     "intro": [
       "An attachment only helps when it fits the bucket, suits the loader and matches the load. The expensive mistakes usually happen before the first scoop: the wrong mount, a bucket that is too wide, or a lift number taken as a promise.",
       "This guide collects four questions owners ask before they buy: SSQA or 3-point pallet forks; how much a 1,600 lb loader can really lift; a tooth bar or a bucket protector; and whether a yearly cleanup justifies buying a grapple."
     ],
     "takeaway": "Start with the mount, the measured bucket width and the loader's actual lift capacity. Check cutting-edge thickness before adding a tooth bar, protect the bucket edge from scraping wear, and rent or hire a grapple when the work is occasional.",
+    "situations": [
+      [
+        "Your bucket is pin-on and you need forks for loose brush",
+        "Compare a clamp-on set with the bucket you already have. Match the listing to the bucket width and cutting edge. If you need an SSQA fork frame, confirm the loader interface before pricing a conversion.",
+        "s01",
+        "Compare loader interfaces"
+      ],
+      [
+        "The fork rating exceeds the loader rating",
+        "Read the loader's capacity at the position you intend to carry the load, then account for the attachment. The number on the forks describes the forks. Check the machine manual for the capacity of the setup.",
+        "s02",
+        "Read the load-capacity example"
+      ]
+    ],
     "scenarios": [
       "s01",
       "s02",
@@ -27,13 +47,33 @@
       "prune"
     ],
     "title": "Prune for the tree: branch collars, high limbs and fruit-tree cuts",
+    "searchTitle": "How to Prune at the Branch Collar, High Limbs and Fruit Trees",
     "dek": "Where to put the saw, how much to take, and how to handle the limb above the roof.",
-    "description": "How to make a proper pruning cut at the branch collar, prune a high oak limb without a bucket truck, and prune a fruit tree for next year's crop.",
+    "description": "Find the branch collar, compare pruning tools by reach and cut, and learn when roof clearance or access calls for an arborist.",
+    "decisionLimit": {
+      "text": "If you are comparing a pole saw for a limb over a roof, ask who can control where the cut section lands before you compare reach. A tool listing covers the tool's specifications, while safe access depends on the site.",
+      "source": "src-umass",
+      "label": "UMass Extension"
+    },
     "intro": [
       "Good pruning starts with the tree's anatomy, not the saw. A clean cut at the branch collar leaves the tree able to close the wound; a flush cut or a long stub leaves an opening for decay.",
       "The same thinking sorts three common jobs: removing a high limb over a roof, taking one branch without wrecking the shape, and shaping a fruit tree so it still carries fruit next season."
     ],
     "takeaway": "Find the branch collar and leave its swollen ring intact. Reduce a heavy limb in pieces before the final cut. For a high limb, use reach tools and a safe working position rather than a ladder on uneven ground; for fruit trees, focus on light, airflow and this year's new growth.",
+    "situations": [
+      [
+        "The branch overhangs a roof",
+        "Treat clearance and where the limb would land as part of the decision. A reach specification alone cannot establish that a limb is within a tool's usable cutting position. Use an arborist for an overhead cut you cannot control.",
+        "s34",
+        "Read the roof-clearance question"
+      ],
+      [
+        "The job is light pruning around a fruit-tree canopy",
+        "Identify the growth you want to remove before comparing the hand tools below. The pruning guide separates small growth, larger branches and jobs where reach is the main constraint.",
+        "s37",
+        "Read the fruit-tree question"
+      ]
+    ],
     "scenarios": [
       "s33",
       "s34",
@@ -47,13 +87,33 @@
       "prune"
     ],
     "title": "Hard pruning: power lines, fence-line hedges and what to do with the brush",
+    "searchTitle": "Pruning Near Power Lines, Trimming Hedges and Clearing Brush",
     "dek": "Three jobs where the surroundings set the rule: overhead lines, a fence to keep clear and branches that need somewhere to go.",
-    "description": "Stay away from power lines, cut a hedge back from a fence without damaging the tractor, and decide whether to chip or burn pruned branches.",
+    "description": "Know when to call the utility, what to check before trimming a fence-line hedge, and how to compare ways to handle the cut brush.",
+    "decisionLimit": {
+      "text": "If the branch is close to an overhead line, contact the utility before comparing pruning tools. Use the hedge and brush sections once you are making a separate decision away from that hazard.",
+      "source": "src-osha",
+      "label": "OSHA tree trimming guidance"
+    },
     "intro": [
       "Some pruning jobs are less about the cut and more about what surrounds it. A branch near a line needs the utility company, a hedge on a fence needs a plan, and a pile of pruned limbs needs a disposal answer.",
       "This guide sets the limits first: what not to cut yourself, how to work both sides of a fence, and how to compare chipping, burning and hauling."
     ],
     "takeaway": "Do not prune anything touching or close to an overhead line—call the utility. Work the fence line from both sides with the right tools for each side. Before burning, check the permit and fire-risk rules; chipping or hauling may be the more practical disposal route. No chipper is included in these GARVEE picks; the linked forks and grapple handle the cut material.",
+    "situations": [
+      [
+        "The hedge is ordinary yard work with no overhead utility conflict",
+        "Compare the cutter for the growth still on the hedge, then compare the forks or other equipment for the cut pile. These are separate jobs, so use the sizing information for the tool that matches each one.",
+        "s36",
+        "Read the fence-line question"
+      ],
+      [
+        "The pile is ready to leave the yard",
+        "Choose a disposal route separately from the cutting tool. The catalog picks cover handling the cut material. Ask the local waste service what it accepts before planning a drop-off or collection.",
+        "s38",
+        "Compare chipping and burning"
+      ]
+    ],
     "scenarios": [
       "s35",
       "s36",
@@ -67,13 +127,33 @@
       "clear"
     ],
     "title": "Clear the brush without a dump trailer: gate fit, fork choice and clean-up",
+    "searchTitle": "How to Clear Brush Without a Dump Trailer",
     "dek": "Whether the bucket makes it through the gate, what to carry, and how to leave less behind.",
-    "description": "Gate-width checks, clamp-on debris forks or a root grapple, pine-straw raking with a compact tractor, and moving brush without a dump trailer.",
+    "description": "Measure gate clearance, compare debris forks with a grapple, and decide when loose brush, compact piles or hauling distance change the plan.",
+    "decisionLimit": {
+      "text": "A bucket-width match only confirms one part of the purchase. Check the widest point of the tractor with the attachment installed against the narrowest opening on the route.",
+      "source": "src-garvee",
+      "label": "GARVEE attachment listings"
+    },
     "intro": [
       "A clearing job is a chain of small measurements: the narrowest gate opening, the width of the whole bucket, the loader's lift, and how much brush you can carry in one go.",
       "Four questions sort the plan: will it fit, what carries the pile, what cleans the ground, and whether a trailer is worth the extra trip."
     ],
     "takeaway": "Measure the narrowest opening and the whole machine before choosing forks. Loose brush suits clamp-on debris forks or a pine-straw rake; compact piles may want a grapple. If the pile is loose and close, forks plus a trailer can work; for bulky or distant piles, fewer trips means chipping or a haul-away.",
+    "situations": [
+      [
+        "Your route includes a narrow gate",
+        "Measure the opening at its narrowest point and compare it with the tractor and attachment together. Use the bucket width to check fork fit, then consider the full machine width and turning space separately.",
+        "s05",
+        "Read the 6-foot gate example"
+      ],
+      [
+        "You already made a pile and need it gone",
+        "Compare loose branches with a compact, tangled pile before choosing forks or a grapple. If the main issue is transport volume, compare the hauling or collection options before buying another loader attachment.",
+        "s08",
+        "Compare hauling options"
+      ]
+    ],
     "scenarios": [
       "s05",
       "s06",
@@ -88,13 +168,33 @@
       "clear"
     ],
     "title": "After the storm: sort the wood—and stop when the tree tells you to",
+    "searchTitle": "Storm Cleanup for Fallen Trees, Limbs and Brush",
     "dek": "A safe cleanup starts with a pile plan and a hard line on when to call a professional.",
-    "description": "How to sort storm debris into limbs, logs and firewood, and when to stop cutting a storm-damaged tree near power lines or under tension.",
+    "description": "Sort loose limbs, logs and firewood after a storm, compare tools for cleared piles, and check when a damaged tree needs professional help.",
+    "decisionLimit": {
+      "text": "If the job begins with a hung, damaged or tensioned tree, get the tree assessed before shopping for pile-handling attachments. Use the tool comparison for material already cleared for handling.",
+      "source": "src-aces",
+      "label": "Alabama Cooperative Extension"
+    },
     "intro": [
       "Storm cleanup is not the moment to improvise. Sort first—limbs, log lengths, firewood—then look hard at anything leaning, hung up, split, or close to an overhead line.",
       "The pile can wait. A tree under tension, a line you cannot see clearly, or a root plate lifting out of the ground are all reasons to stop and call an experienced sawyer."
     ],
     "takeaway": "Sort from the perimeter so each pile gets the right tool. Keep limbs, logs and firewood separate. Stop if the tree is under tension, hung in another tree, touching a power line, leaning toward a building or on an unstable slope—call a professional at that point.",
+    "situations": [
+      [
+        "A storm left whole logs and loose branches across the same area",
+        "Plan a destination for the logs, a pile for loose brush and a stack for wood you intend to keep. Then use the tool comparison for the material already cleared for handling.",
+        "s09",
+        "See how to sort the debris"
+      ],
+      [
+        "You need an equipment decision before the tree has been assessed",
+        "Separate the decision to handle a loose pile from the decision to deal with a damaged or hung tree. The attachment shortlist below covers the pile-handling stage.",
+        "s10",
+        "Read when to call a professional"
+      ]
+    ],
     "scenarios": [
       "s09",
       "s10"
@@ -107,13 +207,33 @@
       "stumps"
     ],
     "title": "From stump to grade: clearing the stump and finishing the driveway",
+    "searchTitle": "How to Remove a Tree Stump and Grade the Driveway",
     "dek": "Pick the right tool for the root mass, then close the hole and bring the surface back to grade.",
-    "description": "Stump bucket vs root grapple for clearing stumps, then grading a gravel driveway after the stump is gone.",
+    "description": "Compare a stump bucket and root grapple, check when grinding makes sense, and plan backfill, compaction and finish grading after removal.",
+    "decisionLimit": {
+      "text": "The right comparison changes after the stump is out. Compare removal methods first. If your remaining job is finish grading, look at blades and rakes separately from backfill and compaction.",
+      "source": "src-isu-stump",
+      "label": "Iowa State Extension"
+    },
     "intro": [
       "Stump removal is half the job; the finish is the other half. The tool depends on the root mass, the ground and how much soil you can disturb.",
       "Once the stump is out, the hole needs filling, compacting and grading. This guide works through both decisions before you put a bucket in the ground."
     ],
     "takeaway": "Use a root grapple to grip and shake out root balls, or a stump bucket to dig, pry and slice roots. Call 811 before digging. After the stump is gone, fill in lifts, compact the soil and grade the driveway.",
+    "situations": [
+      [
+        "Several stumps still need to be dealt with",
+        "Compare digging, grinding and hiring for the number of stumps and the finish you need. Use the stump-bucket and grapple comparison only if removal is the option you are evaluating.",
+        "s11",
+        "Compare a stump bucket and grapple"
+      ],
+      [
+        "The stump is out and the surface still needs work",
+        "Plan backfill and compaction before choosing a finish tool. The rear blade and drag rake in the comparison are for surface grading, so price them separately from equipment for removal or compaction.",
+        "s12",
+        "Read the driveway grading question"
+      ]
+    ],
     "scenarios": [
       "s11",
       "s12"
@@ -126,13 +246,33 @@
       "logs"
     ],
     "title": "Moving logs without getting stuck, tipped or over the limit",
+    "searchTitle": "Moving Logs With a Tractor on Wet Ground or Slopes",
     "dek": "Traction, slope and the numbers behind your log tongs.",
-    "description": "Will your tractor get stuck moving logs on wet ground, can you use clamp-on debris forks on a slope, and what static vs dynamic capacity means on log tongs.",
+    "description": "Check the route before moving logs, then compare tong opening and static versus dynamic ratings against the equipment you have.",
+    "decisionLimit": {
+      "text": "If soft ground is what stops the move, choose the route before choosing tongs. Use the comparison table after you know which equipment can use the route.",
+      "source": "src-psu-tractors",
+      "label": "Penn State Extension"
+    },
     "intro": [
       "A log is heavier than it looks and the ground is rarely level. Before the first pull, settle three things: whether your tractor can get traction, whether the slope is safe for the load, and whether the tong is rated for a moving log—not just a hanging one.",
       "This guide looks at the ground, the machine and the tool in that order."
     ],
     "takeaway": "Keep the load low on solid ground and avoid side slopes and travel with a suspended load. On log tongs, use the dynamic rating for dragging or moving; the static rating is for a stationary hold only. If the slope or ground is in doubt, choose another route.",
+    "situations": [
+      [
+        "The log is ready, but the route is soft or rutted",
+        "Compare waiting, choosing another route and hiring a different setup before comparing tong sizes. The purchase decision and the decision about whether the route is usable are separate.",
+        "s13",
+        "Read the wet-ground question"
+      ],
+      [
+        "The listings give you two ratings",
+        "Put the static and dynamic figures in separate columns when you compare tongs. The comparison marks listings with missing figures, so check those omissions and the limits of the machine and connection before making a selection.",
+        "s15",
+        "Compare static and dynamic ratings"
+      ]
+    ],
     "scenarios": [
       "s13",
       "s14",
@@ -146,13 +286,33 @@
       "logs"
     ],
     "title": "Load the trailer, turn the log: winch-free loading and the right hand tool",
+    "searchTitle": "Loading Logs Without a Winch and Choosing a Log Hand Tool",
     "dek": "A plan for loading without a winch, plus when to reach for a cant hook, peavey or timberjack.",
-    "description": "How to load logs onto a trailer without a winch, and how a cant hook, peavey or timberjack differ.",
+    "description": "Plan the trailer-loading job separately, then compare cant hooks, peaveys, timberjacks and tongs by motion, log size and listed limits.",
+    "decisionLimit": {
+      "text": "A timberjack that raises one end of a log answers a different question from how to get the log onto a trailer. Check the loading and restraint requirements separately before you shop for hand tools.",
+      "source": "src-osha",
+      "label": "OSHA logging standard"
+    },
     "intro": [
       "You can move a lot of timber without a winch—with a ramp, a solid anchor point and a planned path. Turning a heavy log is still lever work, and the right hand tool saves your back.",
       "These two questions cover the loading plan and the hook-shaped helpers that go with it."
     ],
-    "takeaway": "Use the tow vehicle's power, ramps or a simple pull system safely—never stand downhill or in the line of a moving log. A cant hook or peavey rolls and turns logs; a timberjack lifts one end for a supported cut. Choose by task, handle reach and log size.",
+    "takeaway": "Make the trailer-loading plan first. A cant hook turns a log, a timberjack raises one end, and lifting tongs grip a log for separate equipment to move. Compare hand tools by the motion you need, the log diameter and the limits the listing actually states.",
+    "situations": [
+      [
+        "The log needs to go onto a trailer and you have no winch",
+        "Check the trailer, loading setup and restraint requirements before shopping for a hand tool. The GARVEE tools compared below grip, turn or lift one end of a log. Use the loading question for the separate trailer decision.",
+        "s16",
+        "Read the trailer-loading question"
+      ],
+      [
+        "The log is already on the ground and needs repositioning",
+        "Compare a cant hook for turning with a timberjack for raising one end. Check the listed diameter for the specific model. The 46-inch timberjack lists a 19-inch maximum diameter and leaves the load limit unspecified.",
+        "s17",
+        "Compare the hand tools"
+      ]
+    ],
     "scenarios": [
       "s16",
       "s17"
@@ -165,13 +325,33 @@
       "logs"
     ],
     "title": "From log to lumber: what to mill, bucking, guide rails and drying",
+    "searchTitle": "Chainsaw Milling Guide Rails, Log Selection and Drying",
     "dek": "A chainsaw mill can pay for itself—if the logs and the rail fit the plan and you let the lumber dry.",
-    "description": "Which logs to mill, whether a chainsaw mill is worth it for 20 logs a year, choosing guide-rail length for 16-foot logs, bucking without pinching, and how long milled lumber needs to dry.",
+    "description": "Decide which logs to mill, compare rail length with the cut you need, and plan bucking and drying before you start turning logs into boards.",
+    "decisionLimit": {
+      "text": "For a 16-foot log, check usable cutting travel and the setup allowance before ordering rails. The 15-foot GARVEE listing in the comparison does not cover a full 16-foot cut.",
+      "source": "src-garvee",
+      "label": "GARVEE rail listings"
+    },
     "intro": [
       "Milling at home starts with one question: is this log worth a board, or is it better as firewood? After that, the details take over—the bucking sequence, the guide rail length, the mill, and months of drying before the wood is ready to build with.",
       "Five questions walk through the process from log pile to lumber stack."
     ],
     "takeaway": "Mill straight, sound logs to usable dimensions. Plan a guide rail longer than the log, buck from the outside in with the log supported so the cut does not pinch, and account for the bar length. Then air-dry the boards slowly, stacked and stickered, for as long as the species and thickness require.",
+    "situations": [
+      [
+        "You have a few logs and are deciding whether to mill them",
+        "Decide which logs are worth turning into boards and what dimensions you need. Compare an occasional mobile sawyer job with buying a mill setup, including the time to mill and dry the boards.",
+        "s19",
+        "Compare buying and hiring"
+      ],
+      [
+        "Your log is 16 feet long",
+        "Compare the usable guide-rail travel with the log length and the end clearance you need. The longest GARVEE rail in the comparison is listed at 15 feet. Treat a 16-foot log as a different setup.",
+        "s20",
+        "Read the 16-foot rail example"
+      ]
+    ],
     "scenarios": [
       "s18",
       "s19",
@@ -187,13 +367,33 @@
       "split"
     ],
     "title": "12-ton log splitters: what fits, and which of the 10 to buy",
+    "searchTitle": "12-Ton Manual Log Splitters Compared by Log Size and Fit",
     "dek": "We checked all ten GARVEE 12-ton manual splitters by log opening, handle, cradle and price — and named what they cannot do.",
-    "description": "A 12-ton manual log splitter comparison: maximum log length and diameter, price, handle length, log cradle, and why 24-inch oak, electric, gas and PTO are outside this range.",
+    "description": "Compare ten GARVEE 12-ton manual splitters by listed log length, diameter, cradle and handle. See which models cover an 18-inch-long round.",
+    "decisionLimit": {
+      "text": "If your round measures 18 inches, check whether that is its length or its diameter. The largest documented opening among these GARVEE models is 18.7 inches long by 8 inches in diameter.",
+      "source": "src-garvee",
+      "label": "GARVEE splitter listings"
+    },
     "intro": [
       "A log splitter is easier to choose once you stop comparing tonnage alone. The round has to fit the opening, and the listing has to tell you what that opening is. For this guide we checked all ten GARVEE 12-ton manual splitters and read the university guidance behind the numbers.",
       "That narrows the answer quickly: these are hand-pumped machines for rounds up to 18.7 inches long and 8 inches across. Full 24-inch oak, electric/gas/PTO models and cycle-time comparisons sit outside this range — we say so instead of filling the gap."
     ],
-    "takeaway": "Measure the round first: in this GARVEE 12-ton manual range the listed maximum is 18.7 in. long by 8 in. in diameter, and two listings give no maximum at all. For a full 24 in. oak round, the SO semantic claim points to 27–35 ton gas or larger — not this class.",
+    "takeaway": "Measure the round in both directions. In the GARVEE 12-ton manual models compared here, the largest documented opening is 18.7 inches long by 8 inches in diameter. Two listings give no maximum. A 24-inch-diameter round calls for a different setup.",
+    "situations": [
+      [
+        "You measure a round and get 18 inches",
+        "Write down both the length and the diameter. In the illustrated range, the 18.7 by 8 inch entries may cover a piece that is 18 inches long and within the listed diameter. An 18-inch diameter is outside those entries' listed limit.",
+        "s25",
+        "Read the 18-inch example"
+      ],
+      [
+        "You want to plan a weekend's worth of splitting",
+        "Estimate handling, splitting and stacking separately. The manual GARVEE listings compared here give no verified output rate, so a model number or an advertised force rating cannot supply a weekend production estimate.",
+        "s28",
+        "Read the cycle-time question"
+      ]
+    ],
     "scenarios": [
       "s24",
       "s25",
@@ -208,13 +408,33 @@
       "split"
     ],
     "title": "Big rounds and knotty forks: log lift, vertical splitting and jammed wedges",
+    "searchTitle": "Splitting Big or Knotty Rounds With a Log Lift or Vertical Splitter",
     "dek": "How to get a heavy round onto the beam—and what to do when a splitter stalls.",
-    "description": "Big rounds: log lift or vertical splitter, plus what to check when a splitter stalls on knotty crotch wood.",
+    "description": "Compare log lifts, cradles and vertical splitting for rounds you cannot readily load onto a beam. Find what to check when a splitter stalls.",
+    "decisionLimit": {
+      "text": "If loading the round is the bottleneck, check the equipment's loading method before comparing force. Confirm a lift or a vertical working position in the manual for the model you are considering.",
+      "source": "src-northstar",
+      "label": "NorthStar splitter manuals"
+    },
     "intro": [
       "The round that stops a splitting day is rarely a neat, straight one. Heavy rounds need a lifting plan, and knotty crotches test the wedge.",
       "Both are easier when you know what to look for before the ram moves."
     ],
     "takeaway": "For heavy rounds, a log lift or a vertical splitter can save your back—choose the one that keeps you out of the pinch zone. If the ram stalls, stop the machine, remove the load safely and check the manufacturer's instructions for clearing. Do not reach into the wedge.",
+    "situations": [
+      [
+        "The round is too heavy to get onto the beam",
+        "Compare how each machine accepts the round before comparing force ratings. A cradle supports the round on the beam. A lift or vertical operating position is a different feature and needs its own listing or manual confirmation.",
+        "s27",
+        "Compare a log lift and vertical setup"
+      ],
+      [
+        "Straight pieces are manageable and knots are the recurring problem",
+        "Keep a separate note of where the process stalls. Compare the wood and setup with the manual for that model before assuming a pump, a cradle or a higher advertised rating will address the issue.",
+        "s29",
+        "Read the stalled-ram question"
+      ]
+    ],
     "scenarios": [
       "s27",
       "s29"
@@ -228,13 +448,33 @@
       "care"
     ],
     "title": "After the last split: seasoning, moving, stacking and putting the forks away",
+    "searchTitle": "How to Stack, Season and Move Firewood After Splitting",
     "dek": "Firewood comes before winter; the work does not stop when the wood is split.",
-    "description": "When to start preparing firewood for winter, stacking to season, moving pallets in a muddy yard, and storing clamp-on forks to prevent rust.",
+    "description": "Plan firewood stacking and drying, check readiness before burning, and compare pallet handling and fork storage after the last split.",
+    "decisionLimit": {
+      "text": "If the firewood is already stacked, check the wood itself before deciding it is ready to burn. Use the seasoning section to see how to measure moisture, then handle moving and storing the forks as a separate job.",
+      "source": "src-umd",
+      "label": "University of Maryland Extension"
+    },
     "intro": [
       "Firewood is a long-running project. Split early, stack smart and keep the stack accessible. Then look after the tools so next season starts clean rather than with rusted pins and stiff clamps.",
       "This guide covers the last steps of the firewood year and the short job of putting the gear away."
     ],
     "takeaway": "Split early enough for the wood to season—oak generally needs a year or more. Keep the stack off the ground, top covered and sides open to air. Move pallets on a firm path with pallet forks, then clean the forks, dry the metal and oil bare spots before winter storage.",
+    "situations": [
+      [
+        "Your wood is split and the next step is storage",
+        "Work backward from when you intend to use the wood. Organize the stack so you can check a representative piece before burning. Treat storage and drying as their own job, separate from the splitter decision.",
+        "s31",
+        "Read the stacking question"
+      ],
+      [
+        "The stack has to move across the yard before winter",
+        "Compare the route with the loaded pallet and the equipment you already have. Leave time for the maintenance step after the last move. The guide treats fork storage and hydraulic splitter storage separately.",
+        "s30",
+        "Read the muddy-yard example"
+      ]
+    ],
     "scenarios": [
       "s23",
       "s30",

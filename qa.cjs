@@ -48,14 +48,14 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
     stageTabs: await page.locator('.stage-tab .stage-tab-name').allInnerTexts(),
     stageScenarioBlocks: await page.locator('.stage-scenarios').count(),
     guideLinks: await page.locator('.guide-links a').count(),
-    guideTitleLinks: await page.locator('.stage-scenarios-title').count(),
+    guideTitles: await page.locator('.stage-reading-title').count(),
     stageScenarioAll: await page.locator('.stage-scenarios-all').count(),
     oldInlineBlog: await page.locator('.blog-entry').count() + await page.locator('.blog-section').count(),
     totalPicks: await page.locator('.pick-card').count(),
-    faq: await page.locator('.faq-item').count(),
+    faq: await page.locator('#faq .faq-item').count(),
     safetyRules: await page.locator('.safety-rule').count(),
     safetySources: await page.locator('.safety-sources a').count(),
-    stageAlerts: await page.locator('.stage-panel .alert').count(),
+    stageAlerts: await page.locator('#safety .stage-safety-block .alert').count(),
     blogNavLinks: await page.locator('a[href="blog.html"]').count(),
     allImagesLoaded: await page.locator('img').evaluateAll(imgs => imgs.every(i => i.complete && i.naturalWidth > 0)),
     imgs: await page.locator('img').count(),
@@ -71,7 +71,7 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
     bodyText: await page.locator('body').innerText(),
   };
   report.main.countLedCopy = /38 (scene|original|guide)|seven stages|7-stage|7 stage/i.test(report.main.bodyText);
-  report.main.faqSafety = /power line/i.test(await page.locator('.faq-list').textContent()) && /811/.test(await page.locator('.faq-list').textContent()) && /tension/i.test(await page.locator('.faq-list').textContent());
+  report.main.faqSafety = /power line/i.test(await page.locator('#faq .faq-list').textContent()) && /811/.test(await page.locator('#faq .faq-list').textContent()) && /tension/i.test(await page.locator('#faq .faq-list').textContent());
   report.main.missingHashTargets = await page.evaluate(() => Array.from(document.querySelectorAll('a[href^="#"]')).map(a => a.getAttribute('href').slice(1)).filter(h => h && !document.getElementById(decodeURIComponent(h))));
   report.main.duplicateIds = await page.evaluate(() => { const s = {}; document.querySelectorAll('[id]').forEach(e => { s[e.id] = (s[e.id]||0)+1; }); return Object.entries(s).filter(([,n]) => n>1).map(([i]) => i); });
   report.main.ld = await page.evaluate(() => JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent));
@@ -84,10 +84,10 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   assert(report.main.h1 === 1 && report.main.stageCount === 7 && report.main.panelCount === 7, '7 stage tabs/panels + one h1');
   assert(JSON.stringify(report.main.stageTabs) === JSON.stringify(['Prepare & fit','Prune & shape','Clear & haul','Stumps & grading','Logs & milling','Split & store','Season-end care']), 'stage names');
   assert(report.main.initialStage === 'prep', 'prep default');
-  assert(report.main.totalPicks === 25 && report.main.stageScenarioBlocks === 7 && report.main.stageScenarioAll === 7, '20 picks / 7 scenario blocks');
+  assert(report.main.totalPicks === 25 && report.main.stageScenarioBlocks === 7 && report.main.stageScenarioAll === 0, '25 picks and 7 reading blocks without duplicate index links');
   assert(report.main.oldInlineBlog === 0, 'no old inline blog section');
   assert(report.main.faq === 11 && report.main.faqSafety && report.main.safetyRules === 4 && report.main.safetySources >= 5 && report.main.stageAlerts >= 5, 'faq/safety in FAQ');
-  assert(report.main.guideLinks === totalGuideLinks && report.main.guideTitleLinks === 7, 'merged field-guide links and 7 linked section headers');
+  assert(report.main.guideLinks === totalGuideLinks + 1 && report.main.guideTitles === 7, 'all field guides plus the prep question from another guide');
   assert(report.main.blogNavLinks >= 3, 'blog links on main');
   assert(report.main.allImagesLoaded, 'main images loaded');
   assert(!report.main.skuText && !report.main.oldAll23, 'no SKU wording / old 23 wording');
@@ -141,29 +141,18 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   await page.goto(URL, { waitUntil: 'load' });
   await page.waitForTimeout(250);
 
-  // ---- review round 2: selection logic, accurate specs, mobile density ----
-  report.main.fitChoosers = await page.locator('.fit-chooser').count();
-  report.main.fitOptions = await page.locator('.fit-option').count();
-  report.main.fitAll = await page.locator('.fit-chooser [data-fit-option="all"][aria-pressed="true"]').count();
-  report.main.altPickLinks = await page.locator('.pick-alt').count();
-  assert(report.main.fitChoosers === 6 && report.main.fitOptions === 27 && report.main.fitAll === 6, 'every product stage has a default-all job chooser');
-  assert(report.main.altPickLinks === 2, 'the two remaining unavailable picks carry in-stock alternatives');
-
-  await page.locator('#spanel-prep .fit-option[data-fit-option="lift"]').click();
-  await page.waitForTimeout(80);
-  const liftNote = await page.locator('#spanel-prep .fit-note').innerText();
-  report.main.fitLift = { visible: await page.locator('#spanel-prep .pick-card:visible').count(), note: liftNote };
-  assert(report.main.fitLift.visible === 2 && /18–24/.test(liftNote) && /24\.5–40\.5/.test(liftNote) && /\$23/.test(liftNote), 'job choice reveals the two forks with the real fork-spread difference and price gap');
-  const fitAvailableVisible = await page.locator('#spanel-prep .pick-card:visible .pick-link').count();
-  assert(fitAvailableVisible === 2, 'filtered cards still expose their shop links');
-  await page.locator('#spanel-prep .fit-option[data-fit-option="all"]').click();
-  await page.waitForTimeout(80);
-  assert((await page.locator('#spanel-prep .pick-card:visible').count()) === 4, 'job chooser All resets every pick');
+  assert(await page.locator('.fit-chooser').count() === 0, 'guide omits the job chooser');
+  assert(await page.locator('.pick-alt').count() === 2, 'unavailable picks link to in-stock alternatives');
+  assert(await page.locator('#spanel-prep .pick-card:visible').count() === 4, 'all prep picks are visible');
+  const stageSafety = page.locator('#safety .stage-safety-block details').first();
+  assert(!(await stageSafety.evaluate(details => details.open)), 'stage safety notes start collapsed');
+  await stageSafety.locator('summary').click();
+  assert(await stageSafety.locator('.alert').first().isVisible(), 'the original safety notes can be expanded');
   report.main.forkNames = await page.locator('#spanel-prep .pick-name').allInnerTexts();
   assert(report.main.forkNames.some(t => t.includes('43″ Clamp-On Pallet Forks, 2,000 lb')) && report.main.forkNames.some(t => t.includes('60″ Clamp-On Pallet Forks, 2,000 lb')), 'fork names carry length and capacity');
   report.main.splitSpecs = await page.locator('#spanel-split .pick-spec').allTextContents();
   assert(report.main.splitSpecs.filter(s => /18\.7/.test(s)).length === 2 && report.main.splitSpecs.filter(s => s.includes('18″ L')).length === 2, 'splitter cards separate 18.7-inch and 18-inch max lengths');
-  const faqText = await page.locator('.faq-list').textContent();
+  const faqText = await page.locator('#faq .faq-list').textContent();
   assert(/18\.7 inches/.test(faqText) && /18 × 8/.test(faqText) && /cradle/i.test(faqText), 'FAQ distinguishes splitter models by max length');
   const bodyAllText = await page.locator('body').textContent();
   report.main.oneHand = /one.hand/i.test(bodyAllText);
@@ -172,8 +161,14 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   // every stage field-guide link exists and lands on a merged guide
   const allGuideLinks = await page.locator('.stage-panel .guide-links a').evaluateAll(as => as.map(a => a.getAttribute('href')));
   report.main.stageGuideLinkCount = allGuideLinks.length;
-  assert(allGuideLinks.length === totalGuideLinks, 'merged guide links across stages = ' + totalGuideLinks);
-  for (const h of allGuideLinks) assert(fs.existsSync(path.join(ROOT, h)), 'guide link file exists: ' + h);
+  assert(allGuideLinks.length === totalGuideLinks + 1, 'every field guide and the additional prep question are linked');
+  for (const href of allGuideLinks) {
+    const [file, fragment] = href.split('#');
+    const target = path.join(ROOT, file);
+    assert(fs.existsSync(target), 'guide link file exists: ' + file);
+    if (fragment) assert(fs.readFileSync(target, 'utf8').includes('id="' + fragment + '"'), 'guide question exists: ' + href);
+  }
+  assert(await page.locator('.stage-quick').count() === 0, 'quick questions are consolidated into the reading blocks');
   assert((await page.locator('.scenario-links a').count()) === 0, 'old one-scenario links removed');
 
   report.main.stageChecks = [];
@@ -182,17 +177,25 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
     await page.waitForTimeout(90);
     const stage = await page.locator('.stage-panel:visible').getAttribute('data-stage');
     const picks = await page.locator('#spanel-' + slug + ' .pick-card').count();
-    const links = await page.locator('#spanel-' + slug + ' .guide-links a').count();
-    const guideTitleHref = await page.locator('#spanel-' + slug + ' .stage-scenarios-title').getAttribute('href');
-    const allHref = await page.locator('#spanel-' + slug + ' .stage-scenarios-all').getAttribute('href');
+    const links = await page.locator('#spanel-' + slug + ' .guide-links a').evaluateAll(anchors => anchors.map(anchor => anchor.pathname));
     const alerts = await page.locator('#spanel-' + slug + ' .stage-alerts .alert').count();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
-    report.main.stageChecks.push({ slug, picks, links, alerts, allHref, guideTitleHref, overflow });
+    report.main.stageChecks.push({ slug, picks, links, alerts, overflow });
     assert(stage === slug && picks === EXPECT_COUNTS[slug], 'stage/pick count ' + slug);
-    assert(links === GROUP_COUNTS[slug], 'merged field-guide count for ' + slug);
-    assert(guideTitleHref === 'blog.html?stage=' + slug, 'Field guides heading links to blog for ' + slug);
-    assert(allHref === 'blog.html?stage=' + slug, 'stage all scenarios href ' + slug);
-    assert(alerts >= 1 && overflow <= 1, 'alerts/overflow for ' + slug);
+    const panel = page.locator('#spanel-' + slug);
+    if (picks) {
+      assert(await panel.locator('.pick-fit').count() === picks, 'every recommendation states its fit for ' + slug);
+      assert(await panel.locator('.stage-buying-paths a').count() >= 2, 'customer scenarios for ' + slug);
+      const compare = panel.locator('.stage-buying-compare');
+      await compare.locator('summary').click();
+      assert(await compare.locator('tbody tr:visible').count() === picks, 'comparison rows for ' + slug);
+      await compare.locator('summary').click();
+    } else {
+      assert(await panel.locator('.stage-maintenance .checklist li:visible').count() === 3, 'maintenance is visible without product recommendations');
+    }
+    assert(links.length === GROUP_COUNTS[slug] + Number(slug === 'prep'), 'field-guide count for ' + slug);
+    assert(new Set(links).size === links.length, 'no duplicate article in ' + slug);
+    assert(alerts === 0 && overflow <= 1, 'no inline safety notes or overflow for ' + slug);
   }
 
   // keyboard + next/prev after-band / deep link
@@ -214,19 +217,14 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   assert(report.main.deepLink === 'logs' && report.main.deepLinkGuideTop < 200, 'deep link stage + guide in view');
   await page.goto(URL, { waitUntil: 'load' });
   await page.waitForTimeout(250);
-  await page.locator('.faq-item summary').first().click();
-  report.main.faqOpened = await page.locator('.faq-item').first().evaluate(d => d.open);
+  await page.locator('#faq .faq-item summary').first().click();
+  report.main.faqOpened = await page.locator('#faq .faq-item').first().evaluate(d => d.open);
   assert(report.main.faqOpened, 'FAQ opens');
 
   // Field guides heading link -> filtered blog
   await page.goto(URL, { waitUntil: 'load' });
   await page.waitForTimeout(250);
   await page.locator('.stage-tab[data-stage="clear"]').click();
-  await page.locator('#spanel-clear .stage-scenarios-title').click();
-  await page.waitForTimeout(350);
-  report.fieldGuideLink = { url: page.url(), active: await page.locator('.filter-btn.is-active').getAttribute('data-stage'), visible: await page.locator('.story-card:visible').count() };
-  assert(page.url().includes('/blog.html?stage=clear') && report.fieldGuideLink.active === 'clear' && report.fieldGuideLink.visible === GROUP_COUNTS.clear, 'Field guides heading opens the filtered blog');
-
   // stage field guide -> merged article -> back-to-stage
   const clearGuide = GROUPS.find(g => g.stages.includes('clear'));
   await page.goto(URL, { waitUntil: 'load' });
@@ -235,7 +233,7 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   await page.locator('#spanel-clear .guide-links a').first().click();
   await page.waitForTimeout(400);
   report.articleNav = { url: page.url(), h1: await page.locator('h1').innerText(), recCards: await page.locator('.rec-card').count(), topics: await page.locator('.topic-block').count() };
-  assert(page.url().includes('/blog/') && report.articleNav.h1 === clearGuide.title, 'stage field guide opens merged article');
+  assert(page.url().includes('/blog/') && page.url().endsWith('#topic-s06') && report.articleNav.h1 === clearGuide.searchTitle, 'stage field guide opens merged article');
   assert(report.articleNav.recCards === groupSkus(clearGuide).length && report.articleNav.topics === clearGuide.scenarios.length, 'merged article shows all questions and tools');
   await page.locator('.back-strip a').click();
   await page.waitForTimeout(500);
@@ -291,13 +289,19 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   await page.goto(URL, { waitUntil: 'load' });
   await page.waitForTimeout(300);
   report.main.mobileReview = await page.evaluate(() => {
-    const box = s => { const e = document.querySelector(s); const r = e.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom) }; };
     const rail = document.querySelector('.stage-rail').getBoundingClientRect();
     const visibleTabs = [...document.querySelectorAll('.stage-tab')].filter(e => { const r = e.getBoundingClientRect(); return r.left >= rail.left - 1 && r.right <= rail.right + 1; }).length;
-    return { firstCard: box('#spanel-prep .pick-card'), firstCta: box('#spanel-prep .pick-link'), heroTitle: document.querySelector('#hero-title').innerText.replace(/\s+/g, ' ').trim(), visibleTabs, checksOpen: document.querySelector('#spanel-prep .stage-checks-fold').open };
+    const panel = document.querySelector('#spanel-prep');
+    return {
+      visibleTabs,
+      heroTitle: document.querySelector('#hero-title').innerText.replace(/\s+/g, ' ').trim(),
+      stageHeadingVisible: panel.querySelector('.stage-headline').getBoundingClientRect().height > 0,
+      purchaseLinkHeight: panel.querySelector('.pick-link').getBoundingClientRect().height,
+      allPicksVisible: Array.from(panel.querySelectorAll('.pick-card')).every(card => card.getBoundingClientRect().height > 0),
+    };
   });
-  assert(report.main.mobileReview.firstCard.top < 650 && report.main.mobileReview.firstCta.bottom <= 844, 'first product and purchase CTA fit the 390x844 first screen');
-  assert(report.main.mobileReview.visibleTabs >= 3 && /Clear the brush\. Make more/.test(report.main.mobileReview.heroTitle) && !report.main.mobileReview.checksOpen, 'mobile shows 3 stage tabs, proper headline spacing and folded checks');
+  assert(report.main.mobileReview.stageHeadingVisible && report.main.mobileReview.allPicksVisible && report.main.mobileReview.purchaseLinkHeight >= 44, 'mobile keeps the stage heading and all picks reachable with a full-size purchase link');
+  assert(report.main.mobileReview.visibleTabs >= 3 && /Clear the brush\. Make more/.test(report.main.mobileReview.heroTitle), 'mobile shows 3 stage tabs and proper headline spacing');
   await page.locator('.stage-all summary').click();
   report.main.stageMenu = { links: await page.locator('.stage-all-list a:visible').count() };
   assert(report.main.stageMenu.links === 7, 'All 7 stages menu exposes every stage');
@@ -395,11 +399,18 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
     assert(rules === 4, g.slug + ' has the 4 shared safety rules');
     assert(html.includes('__') === false, g.slug + ' unresolved token');
     assert(html.includes('class="article-toc"'), g.slug + ' has TOC');
+    const articleJumps = html.match(/<div class="article-jumps">([\s\S]*?)<\/div>/)[1];
+    for (const [, id] of articleJumps.matchAll(/href="#([^"]+)"/g)) {
+      assert(html.includes('id="' + id + '"'), g.slug + ' jump target ' + id);
+    }
+    assert(g.situations.length === 2 && g.situations.every(([, , topic, link]) => html.includes('href="#topic-' + topic + '">' + escHtml(link))), g.slug + ' includes both decision scenarios');
     if (skus.length === 0) assert(html.includes('class="no-rec"'), g.slug + ' no-rec note');
     const ldm = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
     assert(!!ldm, g.slug + ' article jsonld');
     const ld = JSON.parse(ldm[1]);
-    assert(ld['@type'] === 'BlogPosting' && ld.headline === g.title && ld.dateModified, g.slug + ' BlogPosting');
+    assert(ld['@type'] === 'BlogPosting' && ld.headline === g.searchTitle && ld.dateModified, g.slug + ' BlogPosting');
+    assert(html.includes('id="article-title">' + escHtml(g.searchTitle)) && html.includes('<meta name="description" content="' + escHtml(g.description) + '">'), g.slug + ' search heading and description');
+    assert(html.includes('href="#' + g.decisionLimit.source + '">' + escHtml(g.decisionLimit.label)) && html.includes('id="' + g.decisionLimit.source + '"'), g.slug + ' decision limit links to its source');
     report.articles.checks.push({ slug: g.slug, topics: g.scenarios.length, rec: skus.length, rules, words: ld.wordCount });
   }
   assert(report.articles.checks.every(x => x.words > 400), 'every merged guide has substantial text (>400 weighted words)');
@@ -439,10 +450,10 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
     jsonld: await page.evaluate(() => JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent)),
   };
   report.article.ldType = report.article.jsonld['@type'];
-  assert(report.article.h1 === g4.title && report.article.recCards === groupSkus(g4).length && report.article.topics === g4.scenarios.length, 'merged article page sample structure');
+  assert(report.article.h1 === g4.searchTitle && report.article.recCards === groupSkus(g4).length && report.article.topics === g4.scenarios.length, 'merged article page sample structure');
   assert(report.article.tocLinks === g4.scenarios.length && report.article.imagesLoaded && report.article.checks === g4.scenarios.length * 3 && report.article.alerts >= 1 && report.article.overflow <= 1, 'article page content/links/images');
   assert(report.article.safetyRules === 4 && report.article.safetySources >= 5, 'article carries the full Safety & local rules content');
-  assert(report.article.coverImages >= 1 && report.article.topicPicks === g4.scenarios.reduce((n, id) => n + (SRCMAP[id].skus || []).length, 0), 'article has a cover image and per-question tool thumbnails');
+  assert(report.article.coverImages >= 1 && report.article.topicPicks === g4.scenarios.reduce((n, id) => n + (SRCMAP[id].skus || []).length, 0), 'article has a cover image and per-question tool links');
   assert(report.article.ldType === 'BlogPosting', 'article JSON-LD BlogPosting');
 
   report.article.recCta = await page.locator('a.rec-mini').count();
@@ -498,7 +509,7 @@ function escHtml(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replac
   assert(/University of Minnesota Extension/.test(report.soPilot.body) && /University of Missouri Extension/.test(report.soPilot.body) && /27.?35 ton/i.test(report.soPilot.body) && /18\.7/.test(report.soPilot.body) && /cycle time/i.test(report.soPilot.body), 'pilot cites extension sources and talks about size, no-fit, power and unknown cycle time');
   assert(report.soPilot.claimMarkers === 11 && report.soPilot.ledgerClaims === 11, 'pilot has 11 claim markers bound to its 11-claim ledger');
   assert(report.soPilot.picks === 4 && report.soPilot.pickImages.length === 4 && report.soPilot.pickImages.every(w => w >= 400), 'shortlist has four image-led pick cards with loaded photos');
-  assert(report.soPilot.pickHeadingCase === 'none' && /12-ton log splitters/i.test(report.soPilot.headline) && /what fits/i.test(report.soPilot.headline), 'editorial headings are sentence case and the page title matches the 12-ton evidence scope');
+  assert(report.soPilot.pickHeadingCase === 'none' && /12-ton manual log splitters/i.test(report.soPilot.headline) && /log size and fit/i.test(report.soPilot.headline), 'editorial headings are sentence case and the page title matches the 12-ton evidence scope');
   const row45 = await page.locator('.so-table tr[data-code="PHO_33VU45B3"]').innerText();
   const row93 = await page.locator('.so-table tr[data-code="MPG_35B7TNR6"]').innerText();
   assert(/\$249\.99/.test(row45) && /18\.7 in/.test(row45) && /Not listed/.test(row93), 'comparison table contains the 18.7-inch and not-listed rows');

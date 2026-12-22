@@ -372,6 +372,38 @@ def render_stage_scenarios(slug):
     )
 
 
+def render_stage_reading(slug):
+    sid = STAGE_QUICK_SCENARIO[slug]
+    featured_slug = SCENARIO_GUIDE_SLUG[sid]
+    question = esc(SCENARIO_BY_ID[sid]["title"])
+    links = []
+    guides = GUIDES_BY_STAGE[slug]
+    for guide in guides:
+        href = guide_url(guide)
+        label = esc(guide["linkTitle"])
+        if guide["slug"] == featured_slug:
+            href += "#topic-" + sid
+            label += '<small class="guide-question">' + question + '</small>'
+        links.append(
+            '<li><a href="' + href + '"><span class="guide-link-copy">' + label
+            + '</span><span class="guide-link-arrow" aria-hidden="true">↗</span></a></li>'
+        )
+
+    if all(guide["slug"] != featured_slug for guide in guides):
+        href = guide_url(GUIDE_BY_SLUG[featured_slug]) + "#topic-" + sid
+        links.append(
+            '<li><a href="' + href + '"><span class="guide-link-copy">' + question
+            + '</span><span class="guide-link-arrow" aria-hidden="true">↗</span></a></li>'
+        )
+
+    return (
+        '<div class="stage-scenarios">'
+        '<h4 class="mini-label stage-reading-title">Field guides</h4>'
+        '<ul class="guide-links">\n' + "\n".join(links) + '\n</ul>'
+        '</div>'
+    )
+
+
 FAQ = [
     [
         "What is the difference between clamp-on debris forks and a root grapple?",
@@ -426,29 +458,165 @@ HERO_LOGS = data_uri(HERE / "assets" / "hero-logs.webp")
 HERO_FIREWOOD = data_uri(HERE / "assets" / "hero-firewood.webp")
 
 
-def render_pick(code, name, reason, spec):
+BUYING_GUIDES = {
+    "prep": {
+        "question": "How does the tool attach to your loader?",
+        "paths": [
+            ("prep-forks-43", "Keep the bucket on", "Compare clamp-on pallet forks"),
+            ("prep-quick-tach", "Use the loader’s quick attach", "Check the pallet fork frame"),
+            ("prep-bucket-protector", "Protect the bucket edge", "Check the edge thickness"),
+        ],
+        "check": "Identify the mount first. Measure the bucket edge for clamp-on tools and compare fork spread with the load you need to pick up.",
+    },
+    "prune": {
+        "question": "What kind of cut are you making?",
+        "paths": [
+            ("prune-pole-saw", "Reach a higher limb", "Check the pole saw’s reach"),
+            ("prune-hedge-tool", "Trim a hedge line", "View the hedge and pole-saw multi-tool"),
+            ("prune-hand-shears", "Cut within easy reach", "Compare hand tools and ground-cut saws"),
+        ],
+        "check": "Match the tool to the branch size, working position and reach you actually need. The stage’s field guides cover access and overhead hazards.",
+    },
+    "clear": {
+        "question": "What are you moving?",
+        "paths": [
+            ("clear-forks-42", "Loose branches and light brush", "Compare clamp-on debris forks"),
+            ("clear-grapple-48", "Tangled piles and loose root balls", "Check grapple fit and availability"),
+        ],
+        "check": "Measure the bucket and the narrowest gate. Check the attachment interface and the full width of the mounted setup.",
+    },
+    "stumps": {
+        "question": "Are you breaking ground or finishing the surface?",
+        "paths": [
+            ("stumps-tooth-bar-48", "Break up soil around the work", "Compare tooth bars by bucket width"),
+            ("stumps-rear-blade", "Grade or crown a driveway", "Check the rear blade’s hitch"),
+            ("stumps-harrow", "Finish loose gravel or soil", "Check the drag harrow"),
+        ],
+        "check": "Measure the bucket and cutting edge for tooth bars. Compare the rear hitch or tow connection separately for finish tools.",
+    },
+    "logs": {
+        "question": "Do you need to move, turn or mill the log?",
+        "paths": [
+            ("logs-tongs-28", "Grip a log for moving", "Compare tong opening and ratings"),
+            ("logs-cant-hook", "Roll a log or raise one end", "Compare a cant hook and timberjack"),
+            ("logs-mill-rail", "Guide a milling cut", "Check rail length and availability"),
+        ],
+        "check": "Measure log diameter before comparing tongs and hand tools. For rails, check the usable travel needed for your cut.",
+    },
+    "split": {
+        "question": "What size rounds are you splitting?",
+        "paths": [
+            ("split-manual-187", "Need more room for log length", "Compare the two 18.7″ models"),
+            ("split-cradle-18", "Want a cradle on the beam", "Compare the two 18″ cradle models"),
+        ],
+        "check": "Measure the longest round and the widest diameter separately. Compare both figures with the exact model’s listed limits.",
+    },
+}
+
+# Each entry uses the catalog SKU, so fit notes stay tied to the exact model.
+BUYING_OPTIONS = {
+    "PPG_33GFGFNF": ("prep-forks-43", "Pick up pallets with a narrower fork spread", "Clamp-on · listed spread 18–24″", "Measure the pallet openings and check the bucket edge."),
+    "PPG_33GF4Q7T": ("prep-forks-60", "Pick up pallets with a wider fork spread", "Clamp-on · listed spread 24.5–40.5″", "Check the spread and the space you have for 60″ forks."),
+    "PHO_132NA5B5": ("prep-quick-tach", "Use a loader-mounted fork frame", "Quick-tach mount · 48″ forks", "Match the loader’s mount to this frame before comparing ratings."),
+    "PHO_0XQCGLKF": ("prep-bucket-protector", "Protect the bucket cutting edge", "Fits cutting edges up to 3″ thick", "Measure the cutting-edge thickness where each protector will attach."),
+    "PPG_348QGGLV": ("prune-pole-saw", "Reach higher branches from a suitable position", "12″ bar · listed reach up to 16 ft", "Check the actual working position and the clearance around the limb."),
+    "PPG_34EU7HCM": ("prune-hedge-tool", "Trim hedges and switch to a pole-saw head", "43cc multi-tool · hedge and pole-saw heads", "Check that the included heads match both jobs you plan to do."),
+    "PPG_34FXAW35": ("prune-hand-shears", "Make small, close hand cuts", "8″ bypass pruners · two-pack", "The 8″ figure describes the tool. Check the listed cutting capacity for your stems."),
+    "PPG_345LAOSQ": ("prune-ground-saw", "Compare a larger gas saw for ground work", "20″ bar · 52cc gas", "Compare bar length, saw weight and the cut you need to make."),
+    "PLS_3387XU9G": ("prune-cordless-saw", "Cut smaller branches with a cordless saw", "6″ and 8″ bars · two listed batteries", "Check the bar and battery setup in the listing for the model you select."),
+    "PAU_0HLGU4QH": ("clear-forks-42", "Loose brush on a smaller bucket", "Clamp-on for 42–48″ buckets", "Check the cutting edge and the mounted width through your gate."),
+    "PPG_33GFPE2J": ("clear-forks-58", "Loose brush on a wider bucket", "Clamp-on · confirm bucket fit for this model", "The 58″ figure is attachment width. Confirm the bucket dimensions with the listing."),
+    "PHO_155TBLQL": ("clear-grapple-48", "Tangled brush and loose root balls", "Skid-steer quick attach (SSQA) and auxiliary hydraulics", "The listing gives two attachment weights. Confirm the weight before matching it to your loader."),
+    "PHO_15L8ZVW9": ("stumps-tooth-bar-48", "Add teeth to a narrower bucket", "48″ bar · cutting edges up to ½″", "Check inside bucket width and cutting-edge thickness."),
+    "PHO_15L82IMF": ("stumps-tooth-bar-72", "Add teeth across a wider bucket", "72″ bar · listed ½″ cutting edge", "Check inside bucket width and cutting-edge thickness."),
+    "PHO_119VZ8VK": ("stumps-rear-blade", "Level or crown a gravel driveway", "52″ rear blade · Cat 0 / Cat 1 three-point hitch", "Check hitch class and the grading width you need."),
+    "PHO_15EYKU5K": ("stumps-harrow", "Finish loose gravel or soil", "4 ft working width · towed harrow", "Confirm the tow connection and available turning space."),
+    "PHO_0ZJ3Q0XK": ("logs-tongs-28", "Compare tongs for a smaller log diameter", "For logs up to 28″ in diameter · 32″ listed opening", "Compare the listed static and dynamic ratings separately."),
+    "PHO_0ZJ3HK1R": ("logs-tongs-36", "Compare tongs with a wider opening", "36″ listed opening", "Check the log diameter and the moving-load rating for the full setup."),
+    "PHO_0ZJ84PP4": ("logs-cant-hook", "Turn a log by hand", "60″ handle · adjustable hook", "Use the listing to confirm the tip design and suitable log diameter."),
+    "PPG_35U7SY4E": ("logs-timberjack", "Raise one end of a log", "46″ handle · logs up to 19″ in diameter", "The listing gives a diameter limit. Confirm any separate load or lift-height limit you need."),
+    "PHO_12AI01SC": ("logs-mill-rail", "Guide a chainsaw milling cut", "9 ft rail · three listed crossbar kits", "Check usable cutting travel and mill compatibility before ordering."),
+    "PHO_33VU45B3": ("split-manual-187", "Compare a basic two-speed manual splitter", "Listed maximum 18.7″ long × 8″ diameter", "Compare both log dimensions and the listed features."),
+    "PHO_33VUEB66": ("split-spring-return", "Compare the spring-return model with more handle reach", "Listed maximum 18.7″ long × 8″ diameter", "Both 18.7″ listings mention spring-assisted return. Compare the handle and cradle details on the listings."),
+    "PTH_33PCIC5K": ("split-cradle-18", "Support shorter rounds with a built-in cradle", "Listed maximum 18″ long × 8″ diameter", "Check the longest rounds you plan to load onto the beam."),
+    "PTH_33PCZPEJ": ("split-cradle-return", "Compare cradle and return features on an 18″ model", "Listed maximum 18″ long × 8″ diameter", "Compare the features of the two cradle models before picking one."),
+}
+
+
+def render_buying_intro(guide):
+    paths = "\n".join(
+        '<a href="#' + anchor + '"><strong>' + esc(label) + '</strong><span>'
+        + esc(action) + ' <span aria-hidden="true">→</span></span></a>'
+        for anchor, label, action in guide["paths"]
+    )
+    return (
+        '<div class="stage-buying-intro">\n'
+        '  <h4>' + esc(guide["question"]) + '</h4>\n'
+        '  <div class="stage-buying-paths">\n' + paths + '\n  </div>\n'
+        '  <p class="stage-buying-check"><strong>Before you buy</strong> ' + esc(guide["check"]) + '</p>\n'
+        '</div>\n'
+    )
+
+
+def stock_label(product):
+    return {True: "In stock online", False: "Check availability"}.get(
+        product.get("available"), "Currently unavailable",
+    )
+
+
+def render_buying_comparison(stage):
+    rows = []
+    for code, name, _, _ in stage["picks"]:
+        anchor, _, fit, _ = BUYING_OPTIONS[code]
+        product = CATALOG[code]
+        rows.append(
+            '<tr><th scope="row"><a href="#' + anchor + '">' + esc(name) + '</a></th>'
+            '<td>' + esc(fit) + '</td>'
+            '<td>' + usd(product["priceCents"]) + '</td><td>' + stock_label(product) + '</td></tr>'
+        )
+    return (
+        '<details class="stage-buying-compare" id="' + stage["slug"] + '-compare">\n'
+        '<summary>Compare fit, price and availability</summary>\n'
+        '<div class="stage-buying-compare-scroll" role="region" aria-label="' + esc(stage["name"])
+        + ' product comparison" tabindex="0">'
+        '<table><thead><tr><th scope="col">Tool</th><th scope="col">Fit</th><th scope="col">Price</th>'
+        '<th scope="col">Availability</th></tr></thead><tbody>\n'
+        + "\n".join(rows) + '\n</tbody></table></div>\n'
+        '<p>Prices and availability reflect the catalog snapshot. Confirm current details on the product page.</p>\n'
+        '</details>'
+    )
+
+def render_pick(code, name, reason, spec, *, buying_option=None):
     p = CATALOG[code]
     url = esc(p["url"])
     avail = p.get("available")
-    if avail is True:
-        stock_cls, stock = "in", "In stock online"
-    elif avail is False:
-        stock_cls, stock = "out", "Check availability"
-    else:
-        stock_cls, stock = "out", "Currently unavailable"
+    stock_cls = "in" if avail is True else "out"
+    stock = stock_label(p)
     alt = ''
     if avail is False:
         alt = '<a class="pick-alt" href="products.html?stage=' + p["stage"] + '&instock=1#catalog">See in-stock ' + esc(STAGE_NAME[p["stage"]]) + ' tools <span aria-hidden="true">→</span></a>'
+    anchor = ''
+    fit = ''
+    action = "Shop this tool"
+    if buying_option:
+        target_id, reason, compatibility, check = buying_option
+        anchor = ' id="' + target_id + '" tabindex="-1"'
+        fit = (
+            '    <p class="pick-fit"><strong>Fit</strong> ' + esc(compatibility) + '</p>\n'
+            '    <p class="pick-fit-check">' + esc(check) + '</p>\n'
+        )
+        action = "View product" if avail is True else "Check availability"
     return (
-        '<article class="pick-card" data-code="' + esc(code) + '" data-fit="' + ' '.join(FIT_BY_CODE.get(code, [])) + '">\n'
+        '<article class="pick-card"' + anchor + ' data-code="' + esc(code) + '" data-fit="' + ' '.join(FIT_BY_CODE.get(code, [])) + '">\n'
         '  <a class="pick-media" href="' + url + '" target="_blank" rel="noopener noreferrer" aria-label="View ' + esc(name) + ' on GARVEE">\n'
         '    <img src="' + IMG[code] + '" width="520" height="520" alt="' + esc(name) + '">\n'
         '  </a>\n'
         '  <div class="pick-body">\n'
         '    <div class="pick-top"><span class="pick-reason">' + esc(reason) + '</span><span class="stock ' + stock_cls + '"><i></i>' + stock + '</span></div>\n'
         '    <h4 class="pick-name"><a href="' + url + '" target="_blank" rel="noopener noreferrer">' + esc(name) + '</a></h4>\n'
+        + fit +
         '    <p class="pick-spec">' + ''.join('<span>' + esc(_part.strip()) + '</span>' for _part in spec.split('·') if _part.strip()) + '</p>\n'
-        '    <div class="pick-bottom"><span class="pick-price">' + usd(p["priceCents"]) + '</span><a class="pick-link" href="' + url + '" target="_blank" rel="noopener noreferrer">Shop this tool <span aria-hidden="true">→</span></a></div>\n' + ('    ' + alt + '\n' if alt else '')
+        '    <div class="pick-bottom"><span class="pick-price">' + usd(p["priceCents"]) + '</span><a class="pick-link" href="' + url + '" target="_blank" rel="noopener noreferrer">' + action + ' <span aria-hidden="true">→</span></a></div>\n' + ('    ' + alt + '\n' if alt else '')
         +         '  </div>\n'
         '</article>'
     )
@@ -510,17 +678,25 @@ def render_quick_question(slug):
     )
 
 
-def render_stage_panel(stage, index):
+def render_stage_panel(stage, index, *, show_extras):
     slug = stage["slug"]
     active = index == 0
+    buying_guide = BUYING_GUIDES.get(slug) if not show_extras else None
+    maintenance = not show_extras and not stage["picks"]
     if stage["picks"]:
-        picks_html = "\n".join(render_pick(c, n, r, sp) for c, n, r, sp in stage["picks"])
+        picks_html = "\n".join(
+            render_pick(c, n, r, sp, buying_option=BUYING_OPTIONS[c] if buying_guide else None)
+            for c, n, r, sp in stage["picks"]
+        )
         picks_block = (
             '<div class="picks-head"><p class="mini-label">' + esc(stage["picksLabel"]) + '</p>'
             '<span class="picks-count">' + str(len(stage["picks"])) + ' picks</span></div>\n'
+            + (render_buying_comparison(stage) + '\n' if buying_guide else '') +
             '<div class="pick-list">\n' + picks_html + '\n</div>\n'
             '<div class="picks-more"><a href="products.html?stage=' + slug + '#catalog">See all ' + str(STAGE_TOTALS[slug]) + ' products for this stage <span aria-hidden="true">→</span></a></div>'
         )
+    elif maintenance:
+        picks_block = ""
     else:
         np = stage["noPicks"]
         picks_block = (
@@ -531,27 +707,49 @@ def render_stage_panel(stage, index):
             '</div>'
         )
 
+    chooser = render_fit_chooser(stage) + '\n' if show_extras else ''
+    quick_question = render_quick_question(slug) + '\n' if show_extras else ''
+    reading = render_stage_scenarios(slug) if show_extras else render_stage_reading(slug)
+    safety = ''
+    if show_extras:
+        safety = (
+            '  <div class="stage-safety-block">\n'
+            '    <p class="mini-label">Safety notes</p>\n'
+            + render_alerts(stage["alerts"]) + '\n'
+            '  </div>\n'
+        )
+
+    checklist = "\n".join('        <li>' + esc(check) + '</li>' for check in stage["checks"])
+    if buying_guide:
+        checks = render_buying_intro(buying_guide)
+    elif maintenance:
+        checks = (
+            '<div class="stage-buying-intro stage-maintenance">\n'
+            '  <h4>Get your tools ready for storage</h4>\n'
+            '  <ul class="checklist">\n' + checklist + '\n  </ul>\n'
+            '</div>\n'
+        )
+    else:
+        checks = (
+            '  <details class="stage-checks-fold" open>\n'
+            '    <summary class="stage-checks-summary"><span class="mini-label">What to check</span><span class="stage-checks-count">' + str(len(stage["checks"])) + ' checks <span aria-hidden="true">+</span></span></summary>\n'
+            '    <div class="stage-checks-block">\n'
+            '      <ul class="checklist">\n' + checklist + '\n      </ul>\n'
+            '    </div>\n'
+            '  </details>\n'
+        )
+
+    picks_html = '  <div class="panel-picks">\n' + picks_block + '\n  </div>\n' if picks_block else ''
     body = (
-        '<section class="stage-panel' + (' is-active' if active else '') + '" id="spanel-' + slug + '" role="tabpanel" aria-labelledby="stab-' + slug + '" data-stage="' + slug + '"' + ('' if active else ' hidden') + ' tabindex="0">\n'
+        '<section class="stage-panel' + (' has-buying-guide' if buying_guide or maintenance else '') + (' is-active' if active else '') + '" id="spanel-' + slug + '" role="tabpanel" aria-labelledby="stab-' + slug + '" data-stage="' + slug + '"' + ('' if active else ' hidden') + ' tabindex="0">\n'
         '  <div class="panel-top">\n'
         '    <p class="stage-kicker">Stage ' + stage["num"] + '</p>\n'
         '    <h3 class="stage-headline">' + esc(stage["name"]) + '</h3>\n'
         '    <p class="stage-lede">' + esc(stage["lede"]) + '</p>\n'
         '  </div>\n'
-        + render_fit_chooser(stage) + '\n'
-        '  <details class="stage-checks-fold" open>\n'
-        '    <summary class="stage-checks-summary"><span class="mini-label">What to check</span><span class="stage-checks-count">' + str(len(stage["checks"])) + ' checks <span aria-hidden="true">+</span></span></summary>\n'
-        '    <div class="stage-checks-block">\n'
-        '      <ul class="checklist">\n' + "\n".join('        <li>' + esc(c) + '</li>' for c in stage["checks"]) + '\n      </ul>\n'
-        '    </div>\n'
-        '  </details>\n'
-        + render_quick_question(slug) + '\n'
-        '  <div class="panel-picks">\n' + picks_block + '\n  </div>\n'
-        '  ' + render_stage_scenarios(slug) + '\n'
-        '  <div class="stage-safety-block">\n'
-        '    <p class="mini-label">Safety notes</p>\n'
-        + render_alerts(stage["alerts"]) + '\n'
-        '  </div>\n'
+        + chooser + checks + quick_question + picks_html +
+        '  ' + reading + '\n'
+        + safety +
         '  <div class="panel-nav">\n'
     )
     if index > 0:
@@ -582,7 +780,8 @@ def render_stage_menu():
 
 stage_menu = render_stage_menu()
 stage_tabs = "\n".join(render_stage_tab(s, i) for i, s in enumerate(STAGES))
-stage_panels = "\n".join(render_stage_panel(s, i) for i, s in enumerate(STAGES))
+stage_panels = "\n".join(render_stage_panel(s, i, show_extras=False) for i, s in enumerate(STAGES))
+loop_stage_panels = "\n".join(render_stage_panel(s, i, show_extras=True) for i, s in enumerate(STAGES))
 
 faq_items = []
 for i, (q, a) in enumerate(FAQ):
@@ -595,6 +794,22 @@ for i, (q, a) in enumerate(FAQ):
 FAQ_ITEMS = "\n".join(faq_items)
 
 safety_html = (CONTENT / "safety.html").read_text(encoding="utf-8")
+
+stage_safety_items = "\n".join(
+    '<details class="faq-item"><summary><h3 class="faq-q">' + esc(stage["name"])
+    + '</h3><span class="faq-plus" aria-hidden="true">+</span></summary>'
+    + '<div class="faq-a">' + render_alerts(stage["alerts"]) + '</div></details>'
+    for stage in STAGES if stage["alerts"]
+)
+guide_safety_html = safety_html.replace(
+    '    <div class="safety-foot">',
+    '    <div class="stage-safety-block">\n'
+    '      <h3 class="mini-label">Safety notes by stage</h3>\n'
+    '      <div class="faq-list">\n' + stage_safety_items + '\n      </div>\n'
+    '    </div>\n'
+    '    <div class="safety-foot">',
+    1,
+)
 
 # ------------------------------ JSON-LD ------------------------------
 picked_codes = [c for s in STAGES for c, *_ in s["picks"]]
@@ -874,7 +1089,12 @@ for token, filename in font_files.items():
 
 for template_path, out_path in [(TEMPLATE, OUT), (TEMPLATE_PRODUCTS, PRODUCTS_OUT), (TEMPLATE_LOOP, LOOP_OUT)]:
     text = template_path.read_text(encoding="utf-8")
-    for key, value in tokens.items():
+    page_tokens = tokens
+    if template_path == TEMPLATE:
+        page_tokens = {**tokens, "__SAFETY_SECTION__": guide_safety_html}
+    elif template_path == TEMPLATE_LOOP:
+        page_tokens = {**tokens, "__STAGE_PANELS__": loop_stage_panels}
+    for key, value in page_tokens.items():
         text = text.replace(key, value)
     leftover = sorted(set(re.findall(r"__[A-Z0-9_]+__", text)))
     if leftover:
@@ -1041,34 +1261,31 @@ def article_products(g):
     )
 
 
-def article_topic_html(g, sc, pos):
+def article_topic_html(sc):
     checks_html = "\n".join('        <li>' + esc(x) + '</li>' for x in sc["checks"])
     details_html = "\n".join('      <p>' + esc(x) + '</p>' for x in sc["details"])
     pick_html = ''
     if sc["skus"]:
         picks = "\n".join(
             '    <a class="topic-pick" href="#tool-' + c + '">'
-            '<span class="topic-pick-img"><img src="../' + CATALOG[c]["image"] + '" width="160" height="160" loading="lazy" alt="' + esc(CATALOG[c]["name"]) + '"></span>'
             '<span class="topic-pick-name">' + esc(CATALOG[c]["name"]) + '</span></a>'
             for c in sc["skus"]
         )
         pick_html = '\n    <div class="topic-picks"><p class="topic-picks-label">Tools for this question</p>\n' + picks + '\n    </div>'
     return (
         '<section class="topic-block" id="topic-' + sc["id"] + '" aria-labelledby="topic-title-' + sc["id"] + '">\n'
-        '  <p class="topic-kicker">Question ' + str(pos) + ' of ' + str(g["scenarioCount"]) + '</p>\n'
-        '  <h2 id="topic-title-' + sc["id"] + '">' + esc(sc["title"]) + '</h2>\n'
+        '  <h3 id="topic-title-' + sc["id"] + '">' + esc(sc["title"]) + '</h3>\n'
         '  <div class="answer-box">\n'
-        '    <p class="answer-label">The short answer</p>\n'
         '    <p>' + esc(sc["answer"]) + '</p>\n'
         '  </div>\n'
         '  <div class="topic-detail">\n' + details_html + '\n  </div>\n'
-        '  <h3>What to check</h3>\n'
+        '  <h4>What to check</h4>\n'
         '  <ul class="article-checks">\n' + checks_html + '\n  </ul>' + pick_html + '\n'
         '</section>'
     )
 
 def article_topics_html(g):
-    return "\n\n".join(article_topic_html(g, sc, i) for i, sc in enumerate(g["scenarioObjs"], 1))
+    return "\n\n".join(article_topic_html(sc) for sc in g["scenarioObjs"])
 
 
 def article_toc_html(g):
@@ -1076,12 +1293,28 @@ def article_toc_html(g):
         '    <li><a href="#topic-' + sc["id"] + '">' + esc(sc["title"]) + '</a></li>'
         for sc in g["scenarioObjs"]
     )
-    more = '\n  <a class="toc-tools" href="#tools">Jump to the GARVEE tools <span aria-hidden="true">↓</span></a>' if g["productCount"] else ''
     return (
         '<nav class="article-toc" aria-label="In this guide">\n'
-        '  <p class="toc-label">In this guide</p>\n'
-        '  <ol>\n' + links + '\n  </ol>' + more + '\n'
+        '  <div class="article-jumps"><a href="#situations">Start with your situation</a>'
+        '<a href="#article-compare">Compare products</a>'
+        '<a href="#field-questions">Field questions</a>'
+        '<a href="#so-sources">Sources</a></div>\n'
+        '  <details class="article-question-index"><summary>Jump to a question</summary>'
+        '<ol>\n' + links + '\n  </ol></details>\n'
         '</nav>'
+    )
+
+
+def article_situations_html(g):
+    pairs = "\n".join(
+        '    <div><dt>' + esc(condition) + '</dt><dd>' + esc(decision)
+        + ' <a href="#topic-' + esc(topic) + '">' + esc(link_text) + '</a></dd></div>'
+        for condition, decision, topic, link_text in g["situations"]
+    )
+    return (
+        '<section class="article-situations" aria-labelledby="situations">\n'
+        '<h2 id="situations">Start with your situation</h2>\n'
+        '<dl>\n' + pairs + '\n</dl></section>'
     )
 
 
@@ -1119,7 +1352,8 @@ def article_safety_html(g):
         '  <p class="eyebrow">Before you cut, dig or burn</p>\n'
         '  <h2 id="safety-heading">Safety &amp; local rules.</h2>\n'
         '  ' + SAFETY_LEDE_HTML + '\n'
-        '  <div class="safety-rules safety-primer">\n' + rules_html + '\n  </div>\n'
+        '  <details class="article-safety-primer"><summary>General safety and local rules</summary>'
+        '<div class="safety-rules safety-primer">\n' + rules_html + '\n  </div></details>\n'
         '  ' + SAFETY_BOX_HTML + '\n'
         + alert_block +
         '  ' + SAFETY_SOURCES_HTML + '\n'
@@ -1130,7 +1364,9 @@ def article_safety_html(g):
 
 
 def article_words(g):
-    parts = [g["title"], g["dek"], g["takeaway"]] + g["intro"]
+    parts = [g["searchTitle"], g["dek"], g["takeaway"], g["decisionLimit"]["text"]] + g["intro"]
+    for condition, decision, _, _ in g["situations"]:
+        parts += [condition, decision]
     for sc in g["scenarioObjs"]:
         parts += [sc["title"], sc["answer"], " ".join(sc["checks"]), " ".join(sc["details"])]
     for slug in g["stages"]:
@@ -1143,7 +1379,7 @@ def article_json(g):
     return {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
-        "headline": g["title"],
+        "headline": g["searchTitle"],
         "description": clip_text(g["description"], 280),
         "datePublished": "2026-12-15",
         "dateModified": "2026-12-15",
@@ -1200,7 +1436,7 @@ BLOG_JSON_LD = ld_json({
     "description": BLOG_DESC, "inLanguage": "en-US",
     "publisher": {"@type": "Organization", "name": "GARVEE", "url": "https://www.garvee.com/"},
     "blogPost": [
-        {"@type": "BlogPosting", "headline": g["title"], "description": g["description"], "url": guide_url(g)} for g in BLOG_GROUPS
+        {"@type": "BlogPosting", "headline": g["searchTitle"], "description": g["description"], "url": guide_url(g)} for g in BLOG_GROUPS
     ],
 })
 blog_tokens = {
@@ -1311,17 +1547,16 @@ def so_block_html(g):
         html = html.replace("{{SPLITTER_TABLE}}", splitter_table_html())
     if "{{SPLITTER_PICKS}}" in html:
         html = html.replace("{{SPLITTER_PICKS}}", splitter_picks_html())
-    return html
+    # Keep per-article comparison IDs available to existing deep links.
+    return html.replace('<div class="so-compare-head">', '<div class="so-compare-head" id="article-compare">', 1)
 
 
 for g in BLOG_GROUPS:
     st = STAGE_BY_SLUG[g["stage"]]
-    story_meta = str(g["scenarioCount"]) + " question" + ("" if g["scenarioCount"] == 1 else "s")
-    if g["productCount"]:
-        story_meta += " · " + str(g["productCount"]) + " GARVEE tool" + ("" if g["productCount"] == 1 else "s")
+    limit = g["decisionLimit"]
     atokens = {
         "__ROOT__": "../",
-        "__TITLE_TAG__": esc(g["title"] + " | GARVEE Field Guide"),
+        "__TITLE_TAG__": esc(g["searchTitle"] + " | GARVEE"),
         "__META_DESC__": esc(clip_text(g["description"], 156)),
         "__JSON_LD__": ld_json(article_json(g)),
         "__STAGE_KICKER__": esc(g["stageKicker"]),
@@ -1330,10 +1565,11 @@ for g in BLOG_GROUPS:
         "__STAGE_LEDE__": esc(st["lede"]),
         "__STAGE_GUIDE_COUNT__": str(len(GUIDES_BY_STAGE[st["slug"]])),
         "__STAGE_PRODUCT_COUNT__": str(STAGE_TOTALS[st["slug"]]),
-        "__SUPPORT_Q__": str(g["supportQuestions"]),
-        "__STORY_META__": esc(story_meta),
-        "__H1__": esc(g["title"]), "__DEK__": esc(g["dek"]), "__TAKEAWAY__": esc(g["takeaway"]),
+        "__H1__": esc(g["searchTitle"]), "__DEK__": esc(g["dek"]), "__TAKEAWAY__": esc(g["takeaway"]),
+        "__DECISION_LIMIT__": esc(limit["text"]),
+        "__LIMIT_SOURCE_ID__": esc(limit["source"]), "__LIMIT_SOURCE_LABEL__": esc(limit["label"]),
         "__COVER_HTML__": article_cover_html(g), "__INTRO_HTML__": article_intro_html(g), "__TOC_HTML__": article_toc_html(g),
+        "__SITUATIONS_HTML__": article_situations_html(g),
         "__SO_BLOCK_HTML__": so_block_html(g),
         "__TOPICS_HTML__": article_topics_html(g), "__PRODUCTS_HTML__": article_products(g),
         "__SAFETY_HTML__": article_safety_html(g), "__RELATED_HTML__": article_related(g),
