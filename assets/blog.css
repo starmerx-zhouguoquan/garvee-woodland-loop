@@ -492,3 +492,67 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
   .article-main .so-pick-media { height: 145px; }
   .article-main .rec-card { grid-template-columns: 70px minmax(0, 1fr); }
 }
+
+/* Article reading and evidence */
+.article-hero { padding-top: 18px; }
+.article-hero h1 { margin-top: 17px; max-width: 30ch; font-size: clamp(2.65rem, 4.65vw, 3.85rem); text-wrap: balance; }
+.article-layout { gap: clamp(25px, 4vw, 54px); }
+.article-main .article-summary { padding: 14px 17px; border-radius: 6px; }
+.article-main .article-summary p:last-child { font-size: clamp(1.06rem, 1.6vw, 1.18rem); font-weight: 600; }
+.article-main > .article-decision-limit { font-size: 1rem; }
+.article-toc { margin-bottom: 20px; }
+.article-main > .article-cover { margin: 19px 0 14px; border-radius: 10px; }
+.article-main .article-cover-photo img { height: clamp(180px, 28vw, 310px); }
+.article-main .article-cover figcaption { font-size: .9rem; line-height: 1.5; }
+.article-intro { margin-bottom: 25px; }
+.article-main .so-brief { border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 23px 0 0; background: transparent; }
+.article-main .so-brief-head h2 { max-width: none; }
+.article-main .so-table { min-width: 620px; font-size: .9375rem; }
+.article-main .so-table :is(th, td) { white-space: normal; }
+.article-main .so-table tbody th { min-width: 155px; }
+.article-main .so-table :is(caption, thead th) { font-size: .875rem; }
+.article-main .so-table thead th { font-family: var(--sans); letter-spacing: 0; text-transform: none; }
+
+.article-disclosure { margin-top: 18px; padding: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.article-disclosure summary { padding: 12px 0; color: var(--navy); font-weight: 700; cursor: pointer; }
+.article-main .so-detail .so-questions { margin-top: 10px; padding-bottom: 12px; }
+.article-main .so-detail .so-questions > h2 { font-size: 1.6rem; }
+.article-main .so-sources { margin-top: 34px; padding-top: 16px; border-top: 1px solid var(--line); }
+.article-main .so-sources h2 { margin-top: 0; }
+.article-main .so-sources :is(.so-source-list, .so-method) { font-size: .9375rem; line-height: 1.62; }
+
+.article-main .topic-block { margin: 0; padding: 0; }
+.article-field-questions .topic-block:last-child { border-bottom: 1px solid var(--line); }
+.topic-block summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; min-height: 48px; padding: 11px 0; cursor: pointer; list-style: none; }
+.topic-block summary::-webkit-details-marker { display: none; }
+.topic-block summary::after { content: "+"; padding-right: 3px; color: var(--orange-deep); font-size: 1.4rem; line-height: 1; }
+.topic-block[open] summary::after { content: "−"; }
+.article-field-questions .topic-block h3 { margin: 0; font: 700 1.08rem/1.36 var(--sans); text-transform: none; letter-spacing: 0; }
+.topic-block p { max-width: 68ch; margin: 0 19px 13px 0; color: var(--ink-soft); line-height: 1.62; }
+.faq-source { color: var(--orange-deep); font-size: .9375rem; text-decoration: underline; text-underline-offset: .18em; }
+.article-main .article-safety { padding: 14px 17px; border-radius: 8px; }
+.article-main .article-safety h2 { font-size: 1.45rem; }
+.article-main .article-safety p { font-size: .9375rem; }
+.article-main .article-safety a { color: var(--navy); text-decoration: underline; text-underline-offset: .2em; }
+
+.article-media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 218px), 1fr)); gap: 12px; }
+.article-media-grid > * { margin: 0; min-width: 0; }
+.article-media-grid img { display: block; width: 100%; height: clamp(160px, 20vw, 235px); object-fit: contain; border-radius: 7px; background: var(--ice); }
+.article-media-grid figcaption, .article-video-reference p { margin-top: 5px; color: var(--muted); font-size: .9375rem; line-height: 1.52; }
+.article-media-grid a { color: var(--navy); text-decoration: underline; text-underline-offset: .2em; }
+.scene-video-link { display: block; font-weight: 700; }
+.scene-video-link img + span { display: block; margin-top: 7px; }
+.article-video-reference { padding: 13px 15px; border: 1px solid var(--line); border-radius: 7px; }
+
+.rail-related h3 { margin: 0 0 6px; color: var(--navy); font: 700 1.06rem/1.4 var(--sans); }
+.story-card .story-stage { min-height: auto; font-size: .875rem; letter-spacing: 0; text-transform: none; }
+.story-card .story-dek { display: block; font-size: .975rem; }
+.story-card .story-meta { padding-top: 9px; font-size: .9375rem; }
+@media (max-width: 600px) {
+  .article-hero h1 { margin-top: 12px; font-size: clamp(2.15rem, 9.5vw, 3rem); }
+  .article-layout { padding-bottom: 35px; }
+  .article-toc { margin-block: 12px 17px; padding-block: 4px; }
+  .article-main .article-summary { padding: 12px 14px; }
+  .article-main .topic-block summary { padding-block: 10px; }
+  .article-media-grid { grid-template-columns: minmax(0, 1fr); }
+}
