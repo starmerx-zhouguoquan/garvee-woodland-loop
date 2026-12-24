@@ -1675,17 +1675,18 @@ def scene_video_link_html(video, *, thumbnail=False):
     )
 
 
-def five_step_scene(scene, names):
+def five_step_scene(scene, names, *, banner=False):
     codes = scene["products"]
-    media = five_step_image(scene["image"])
-    photo = scene["media"]["photo"]
     figure = ""
-    if photo.get("url"):
-        figure = '<figure class="scene-image gallery-photo">' + gallery_image_html(photo) + gallery_credit_html(photo) + '</figure>'
-    elif all(GUIDE_CATALOG[code]["image"] != media["src"] for code in codes):
-        credit = media["credit_html"]
-        caption = '<figcaption>' + credit + '</figcaption>' if '<a ' in credit else ''
-        figure = '<figure class="scene-image">' + five_step_img(media) + caption + '</figure>'
+    if not banner:
+        media = five_step_image(scene["image"])
+        photo = scene["media"]["photo"]
+        if photo.get("url"):
+            figure = '<figure class="scene-image gallery-photo">' + gallery_image_html(photo) + gallery_credit_html(photo) + '</figure>'
+        elif all(GUIDE_CATALOG[code]["image"] != media["src"] for code in codes):
+            credit = media["credit_html"]
+            caption = '<figcaption>' + credit + '</figcaption>' if '<a ' in credit else ''
+            figure = '<figure class="scene-image">' + five_step_img(media) + caption + '</figure>'
 
     cards = "\n".join(five_step_product(code, names[code]) for code in codes)
     products = '<div class="products" aria-label="Tools to compare">\n' + cards + '\n</div>' if cards else ""
@@ -1701,6 +1702,7 @@ def five_step_scene(scene, names):
     )
     if scene.get("relatedStep"):
         related += '\n<a href="#step-' + esc(scene["relatedStep"]) + '">Review loader and attachment fit <span aria-hidden="true">→</span></a>'
+    scene_media = scenario_media_html(scene, heading_level=5) if banner else scene_video_link_html(scene["media"]["video"])
     return (
         '<article class="scene">\n'
         '<div class="scene-header' + (' has-photo' if figure else '') + '">'
@@ -1709,12 +1711,12 @@ def five_step_scene(scene, names):
         '<details class="fit-details"><summary>What to check</summary>\n'
         '<dl class="scene-checks">\n' + checks + '\n</dl></details></div>'
         + figure + '</div>\n' + products + scene_sku_note(scene)
-        + scene_video_link_html(scene["media"]["video"]) + '\n'
+        + scene_media + '\n'
         '<nav class="scene-guides" aria-label="Related field guides">\n' + related + '\n</nav>\n</article>'
     )
 
 
-def build_five_step_guide():
+def build_five_step_guide(*, banner=False):
     steps = json.loads((CONTENT / "five-step-guide.json").read_text(encoding="utf-8"))
     names = guide_product_names()
     step_cards = []
@@ -1732,7 +1734,7 @@ def build_five_step_guide():
             '<section class="step-panel" id="' + anchor + '" aria-labelledby="' + anchor + '-title">'
             '<h3 id="' + anchor + '-title">' + label + '</h3>\n'
             + summary
-            + "\n".join(five_step_scene(scene, names) for scene in step["scenes"]) + '\n</section>'
+            + "\n".join(five_step_scene(scene, names, banner=banner) for scene in step["scenes"]) + '\n</section>'
         )
 
     schema = {
@@ -1746,17 +1748,30 @@ def build_five_step_guide():
         ],
     }
     template = (HERE / "template-five-step.html").read_text(encoding="utf-8")
+    if banner:
+        slug = "five-step-guide-previous"
+        route = "guide-five-step-previous.html"
+        hero_copy = '    <h1 id="hero-title"><span>Clear the brush.</span> <span>Make more of every log.</span></h1>'
+    else:
+        slug = "five-step-guide"
+        route = "guide-five-step.html"
+        hero_copy = (
+            '    <div class="hero-copy">\n'
+            '      <h1 id="hero-title">Clear the brush. Make more of every log.</h1>\n'
+            '      <a class="primary-action" href="#guide">Find your step <span aria-hidden="true">↓</span></a>\n'
+            '    </div>'
+        )
     html = (template.replace("__FIVE_SCHEMA__", ld_json(schema))
+            .replace("__FIVE_STYLESHEET__", slug + ".css")
+            .replace("__FIVE_HERO_COPY__", hero_copy)
             .replace("__CHECKED__", esc(CHECKED))
             .replace("__STEP_CARDS__", "\n".join(step_cards))
             .replace("__STEP_PANELS__", "\n\n".join(panels)))
-    (HERE / "guide-five-step.html").write_text(html, encoding="utf-8")
-    print("built guide-five-step.html")
+    (HERE / route).write_text(html, encoding="utf-8")
+    print("built " + route)
 
 
-build_five_step_guide()
-
-def scenario_media_html(scene, *, heading="Scene media"):
+def scenario_media_html(scene, *, heading="Scene media", heading_level=4):
     media = scene["media"]
     photo = media["photo"]
     if photo.get("url"):
@@ -1783,9 +1798,14 @@ def scenario_media_html(scene, *, heading="Scene media"):
         visual += ('<div class="media-needed"><strong>Video needed</strong><p>'
                    + esc(video["needed"]) + '</p></div>')
     return (
-        '<section class="scenario-materials"><h4>' + esc(heading) + '</h4>'
+        '<section class="scenario-materials">'
+        + f'<h{heading_level}>' + esc(heading) + f'</h{heading_level}>'
         '<div class="scenario-media-grid">' + visual + '</div></section>'
     )
+
+
+build_five_step_guide()
+build_five_step_guide(banner=True)
 
 
 def scenario_reading_html(keys):
