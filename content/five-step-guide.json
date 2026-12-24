@@ -61,7 +61,10 @@
         ],
         "media": {
           "photo": {
-            "needed": "Side-by-side photo of the two edge-guard options, showing each mounting point and where to measure edge thickness."
+            "needed": "Side-by-side photo of the two edge-guard options, showing each mounting point and where to measure edge thickness.",
+            "url": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/71iKmx1z4cL.jpg?v=1764322266&width=900",
+            "alt": "GARVEE product illustration showing the yellow edge guards attached to the bucket and a close-up of the bolt-on mount.",
+            "listing": "https://www.garvee.com/products/garvee-tractor-bucket-protector-pho-0xqcglkf"
           },
           "video": {
             "needed": "Show where to measure the bucket edge and how to compare that measurement with each kit’s published fit limit."
@@ -164,7 +167,10 @@
         ],
         "media": {
           "photo": {
-            "needed": "Close-up of hedge stems and fence clearance beside the hand tool or hedge-trimmer head."
+            "needed": "Close-up of hedge stems and fence clearance beside the hand tool or hedge-trimmer head.",
+            "url": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_56218ecacea26525.jpg?v=1790565070&width=900",
+            "alt": "Close-up from the GARVEE product gallery showing the hedge trimmer blade beside a hedge.",
+            "listing": "https://www.garvee.com/products/garvee-gas-hedge-trimmer-43cc-engine-ppg-34eu7hcm"
           },
           "video": {
             "needed": "Show the two tool heads and how to read their listed cutting capacities."
@@ -267,7 +273,10 @@
         ],
         "media": {
           "photo": {
-            "needed": "Straight-on photo of the bucket opening and cutting edge, with both measurements visible."
+            "needed": "Straight-on photo of the bucket opening and cutting edge, with both measurements visible.",
+            "url": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/cimage_791fee05da396c17.jpg?v=1754892208&width=900",
+            "alt": "GARVEE product image showing a tooth bar across the front edge of a loader bucket.",
+            "listing": "https://www.garvee.com/products/garvee-48-steel-bucket-tooth-bar-pho-15l8zvw9"
           },
           "video": {
             "needed": "Show where to measure inside bucket width and cutting-edge thickness for the tooth-bar listing."
@@ -297,10 +306,17 @@
         ],
         "media": {
           "photo": {
-            "needed": "Show the rear blade and drag harrow from angles that make their different mounts visible."
+            "needed": "Show the rear blade and drag harrow from angles that make their different mounts visible.",
+            "url": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/61_OKPXBBhL.jpg?v=1718889333&width=900",
+            "alt": "GARVEE product photo showing the mounting pins on the rear grading blade.",
+            "listing": "https://www.garvee.com/products/3-point-rear-grading-blade-pho-119vz8vk"
           },
           "video": {
-            "needed": "Compare the rear-blade hitch and the harrow tow connection on stationary equipment."
+            "needed": "Compare the rear-blade hitch and the harrow tow connection on stationary equipment.",
+            "link": "https://cdn.shopify.com/videos/c/vp/24d981e5a0d74ad682029a88759b280b/24d981e5a0d74ad682029a88759b280b.SD-480p-1.5Mbps-96651128.mp4",
+            "title": "Watch the rear grading blade",
+            "poster": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/preview_images/24d981e5a0d74ad682029a88759b280b.thumbnail.0000000000.jpg?v=1791351609&width=480",
+            "listing": "https://www.garvee.com/products/3-point-rear-grading-blade-pho-119vz8vk"
           }
         }
       }
@@ -336,10 +352,17 @@
         ],
         "media": {
           "photo": {
-            "needed": "Show the log diameter and the opening of the exact tong model as separate measurements."
+            "needed": "Show the log diameter and the opening of the exact tong model as separate measurements.",
+            "url": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/91Fkob1N0FL.jpg?v=1753837969&width=900",
+            "alt": "GARVEE gallery illustration showing how the four red tong claws contact a log.",
+            "listing": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3"
           },
           "video": {
-            "needed": "Explain where to find the static and dynamic ratings in the product listing and show the listed opening."
+            "needed": "Explain where to find the static and dynamic ratings in the product listing and show the listed opening.",
+            "link": "https://cdn.shopify.com/videos/c/vp/9af2113181cb46249ea0ef0d1274def7/9af2113181cb46249ea0ef0d1274def7.SD-480p-1.5Mbps-49993508.mp4",
+            "title": "Watch the four-claw log tongs",
+            "poster": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/preview_images/9af2113181cb46249ea0ef0d1274def7.thumbnail.0000000000.jpg?v=1750821652&width=480",
+            "listing": "https://www.garvee.com/products/log-lifting-tongs-4-claw-pho-0zj3"
           }
         }
       },
@@ -398,7 +421,10 @@
         ],
         "media": {
           "photo": {
-            "needed": "Show a guide rail next to a marked log with the usable carriage travel indicated."
+            "needed": "Show a guide rail next to a marked log with the usable carriage travel indicated.",
+            "url": "https://cdn.shopify.com/s/files/1/0724/6698/9369/files/51Ice195XDL.jpg?v=1718889330&width=900",
+            "alt": "GARVEE product illustration showing a chainsaw mill carriage positioned on the rail guide.",
+            "listing": "https://www.garvee.com/products/9ft-rail-mill-guide-system-pho-12ai01sc"
           },
           "video": {
             "needed": "Show the difference between total rail length and usable carriage travel on the assembled setup."
@@ -467,7 +493,10 @@
             "Use the linked guide to check wood moisture before deciding it is ready."
           ]
         ],
-        "products": [],
+        "products": [
+          "PPG_36BXJA5H",
+          "PHO_10ISA0BQ"
+        ],
         "image": "after-the-last-split",
         "guides": [
           "after-the-last-split",
@@ -481,11 +510,7 @@
           "video": {
             "needed": "Show how the stack is arranged and where the firewood guide recommends checking moisture."
           }
-        },
-        "skuNote": [
-          "SKU needed",
-          "Outdoor firewood rack or ventilated stack cover. Confirm storage dimensions and fit before adding a model."
-        ]
+        }
       },
       {
         "title": "Store the splitter and attachments",

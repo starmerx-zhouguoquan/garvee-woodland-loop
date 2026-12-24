@@ -75,6 +75,12 @@ header a:focus-visible { outline-color: #ffbe94; }
 .scene-image img { aspect-ratio: 2.5; object-fit: cover; border-radius: 8px; background: #e9eff3; }
 .scene-image img.product-photo { object-fit: contain; }
 .scene-image figcaption { padding-top: 4px; font-size: 1rem; color: var(--muted); }
+.gallery-photo img { width: 100%; aspect-ratio: 1.5; object-fit: contain; border-radius: 8px; background: #edf2f5; }
+.scene-video-link { display: block; width: fit-content; margin-top: 10px; color: var(--navy); font-weight: 700; }
+.scene-video .scene-video-link { width: 100%; margin: 0; padding: 0 0 10px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.scene-video .scene-video-link img { width: 100%; aspect-ratio: 1.75; object-fit: contain; background: #edf2f5; }
+.scene-video .scene-video-link > span { display: block; padding: 8px 10px 0; }
+.scenario-materials .scene-video figcaption { padding-top: 4px; color: var(--muted); font-size: 1rem; }
 
 .fit-details { margin-top: 9px; }
 .fit-details summary { width: fit-content; padding-block: 10px; cursor: pointer; color: var(--accent); font-weight: 700; }

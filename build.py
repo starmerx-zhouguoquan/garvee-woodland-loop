@@ -544,6 +544,8 @@ BUYING_OPTIONS = {
     "PHO_33VUEB66": ("split-spring-return", "Compare the spring-return model with more handle reach", "Listed maximum 18.7″ long × 8″ diameter", "Both 18.7″ listings mention spring-assisted return. Compare the handle and cradle details on the listings."),
     "PTH_33PCIC5K": ("split-cradle-18", "Support shorter rounds with a built-in cradle", "Listed maximum 18″ long × 8″ diameter", "Check the longest rounds you plan to load onto the beam."),
     "PTH_33PCZPEJ": ("split-cradle-return", "Compare cradle and return features on an 18″ model", "Listed maximum 18″ long × 8″ diameter", "Compare the features of the two cradle models before picking one."),
+    "PPG_36BXJA5H": ("split-storage-rack-6", "Stack split wood with a separate carrier", "6 ft rack · log carrier included", "Check the space for the rack and whether you need a cover for the stack."),
+    "PHO_10ISA0BQ": ("split-storage-rack-85", "Compare a longer rack with a cover", "8.5 ft rack · cover included", "Check the listed footprint and clearance around the rack."),
 }
 
 
@@ -1614,8 +1616,16 @@ def five_step_img(cover, *, decorative=False):
     return '<img' + kind + loading + ' src="' + esc(cover["src"]) + '" alt="' + esc(alt) + '">'
 
 
+GUIDE_CATALOG = {**CATALOG, **json.loads((CONTENT / "guide-products.json").read_text(encoding="utf-8"))}
+
+
+def guide_price(product):
+    cents = product.get("priceCents")
+    return usd(cents) if cents is not None else "See listing"
+
+
 def five_step_product(code, name, *, shortlist=False):
-    product = CATALOG[code]
+    product = GUIDE_CATALOG[code]
     _, _, spec, _ = BUYING_OPTIONS[code]
     url = esc(product["url"])
     action = "View product" if product.get("available") is True else "Check availability"
@@ -1628,14 +1638,14 @@ def five_step_product(code, name, *, shortlist=False):
         '<div class="product-copy">'
         '<p class="product-name">' + esc(name) + '</p>'
         '<p class="product-spec">' + esc(spec) + '</p>'
-        '<div class="product-bottom"><p class="product-price">' + usd(product["priceCents"]) + '</p>'
+        '<div class="product-bottom"><p class="product-price">' + guide_price(product) + '</p>'
         '<a class="product-action" href="' + url + '" aria-label="' + action + ': ' + esc(name) + '">'
         + action + ' <span aria-hidden="true">→</span></a></div>' + save + '</div></article>'
     )
 
 
 def guide_product_names():
-    names = {code: product["name"] for code, product in CATALOG.items()}
+    names = {code: product["name"] for code, product in GUIDE_CATALOG.items()}
     names.update({code: name for stage in STAGES for code, name, _, _ in stage["picks"]})
     return names
 
@@ -1647,11 +1657,32 @@ def scene_sku_note(scene):
     return '<div class="sku-note"><strong>' + esc(label) + '</strong><p>' + esc(note) + '</p></div>'
 
 
+def gallery_image_html(photo):
+    return '<img loading="lazy" src="' + esc(photo["url"]) + '" alt="' + esc(photo["alt"]) + '">'
+
+
+def gallery_credit_html(photo):
+    return '<figcaption><a href="' + esc(photo["listing"]) + '">GARVEE product gallery</a></figcaption>'
+
+
+def scene_video_link_html(video, *, thumbnail=False):
+    if not video.get("link"):
+        return ""
+    poster = '<img loading="lazy" src="' + esc(video["poster"]) + '" alt="">' if thumbnail else ""
+    return (
+        '<a class="scene-video-link" href="' + esc(video["link"]) + '">'
+        + poster + '<span>' + esc(video["title"]) + ' <span aria-hidden="true">↗</span></span></a>'
+    )
+
+
 def five_step_scene(scene, names):
     codes = scene["products"]
     media = five_step_image(scene["image"])
+    photo = scene["media"]["photo"]
     figure = ""
-    if all(CATALOG[code]["image"] != media["src"] for code in codes):
+    if photo.get("url"):
+        figure = '<figure class="scene-image gallery-photo">' + gallery_image_html(photo) + gallery_credit_html(photo) + '</figure>'
+    elif all(GUIDE_CATALOG[code]["image"] != media["src"] for code in codes):
         credit = media["credit_html"]
         caption = '<figcaption>' + credit + '</figcaption>' if '<a ' in credit else ''
         figure = '<figure class="scene-image">' + five_step_img(media) + caption + '</figure>'
@@ -1677,7 +1708,8 @@ def five_step_scene(scene, names):
         + '<p class="scene-intro">' + esc(scene["description"]) + '</p>'
         '<details class="fit-details"><summary>What to check</summary>\n'
         '<dl class="scene-checks">\n' + checks + '\n</dl></details></div>'
-        + figure + '</div>\n' + products + scene_sku_note(scene) + '\n'
+        + figure + '</div>\n' + products + scene_sku_note(scene)
+        + scene_video_link_html(scene["media"]["video"]) + '\n'
         '<nav class="scene-guides" aria-label="Related field guides">\n' + related + '\n</nav>\n</article>'
     )
 
@@ -1727,7 +1759,9 @@ build_five_step_guide()
 def scenario_media_html(scene, *, heading="Scene media"):
     media = scene["media"]
     photo = media["photo"]
-    if photo.get("source"):
+    if photo.get("url"):
+        visual = '<figure class="scenario-photo gallery-photo">' + gallery_image_html(photo) + gallery_credit_html(photo) + '</figure>'
+    elif photo.get("source"):
         cover = five_step_image(photo["source"])
         credit = cover["credit_html"]
         caption = '<figcaption>' + credit + '</figcaption>' if '<a ' in credit else ''
@@ -1737,7 +1771,12 @@ def scenario_media_html(scene, *, heading="Scene media"):
                   + esc(photo["needed"]) + '</p></div>')
 
     video = media["video"]
-    if video.get("source"):
+    if video.get("link"):
+        visual += (
+            '<figure class="scene-video">' + scene_video_link_html(video, thumbnail=True)
+            + '<figcaption><a href="' + esc(video["listing"]) + '">GARVEE product video</a></figcaption></figure>'
+        )
+    elif video.get("source"):
         visual += ('<video class="scenario-video" controls preload="metadata" src="' + esc(video["source"]) + '">'
                    '<a href="' + esc(video["source"]) + '">Open video</a></video>')
     else:
@@ -1836,7 +1875,7 @@ SHOP_CAUTION_CODES = {"PAU_0HLGU4QH", "PPG_33GFPE2J", "PHO_155TBLQL"}
 
 
 def shop_card_html(code, name):
-    product = CATALOG[code]
+    product = GUIDE_CATALOG[code]
     _, use, spec, check = BUYING_OPTIONS[code]
     url = esc(product["url"])
     caution = '<p class="shop-caution">' + esc(check) + '</p>' if code in SHOP_CAUTION_CODES else ""
@@ -1847,7 +1886,7 @@ def shop_card_html(code, name):
         '<img src="' + esc(product["image"]) + '" width="420" height="420" loading="lazy" alt=""></a>'
         '<div class="shop-card-body"><h3>' + esc(name) + '</h3><p class="shop-use">' + esc(use) + '</p>'
         '<p class="shop-spec">' + esc(spec) + '</p>' + caution
-        + '<div class="shop-card-end"><p class="shop-price">' + usd(product["priceCents"]) + '</p>'
+        + '<div class="shop-card-end"><p class="shop-price">' + guide_price(product) + '</p>'
         '<a href="' + url + '" aria-label="' + action + ': ' + esc(name) + '">'
         + action + ' <span aria-hidden="true">→</span></a></div></div></article>'
     )

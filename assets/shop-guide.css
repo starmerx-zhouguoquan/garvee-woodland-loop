@@ -67,7 +67,7 @@
   .shop-reading { grid-template-columns: minmax(0, 1fr); }
 }
 .shop-media-group .scenario-media-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
-.shop-media-group .scenario-photo img, .shop-media-group .scenario-video { aspect-ratio: 2.6; object-fit: cover; border-radius: 6px; }
+.shop-media-group .scenario-photo:not(.gallery-photo) img, .shop-media-group video.scenario-video { aspect-ratio: 2.6; object-fit: cover; border-radius: 6px; }
 .shop-media-group .scenario-photo figcaption { font-size: 1rem; color: var(--muted); }
 .shop-media-group .media-needed { display: grid; align-content: center; min-height: 112px; padding: 10px; border: 1px dashed #879baa; border-radius: 6px; font-size: 1rem; }
 .shop-media-group .media-needed p { color: var(--muted); }
