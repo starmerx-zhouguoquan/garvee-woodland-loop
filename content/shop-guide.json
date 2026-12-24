@@ -1,0 +1,62 @@
+[
+  {
+    "id": "prepare",
+    "label": "Prepare & fit",
+    "title": "Will this attachment fit my loader?",
+    "answer": "Start with the mount. Compare clamp-on forks if you’re keeping the bucket on. Compare a fork frame if your loader has a matching quick-attach interface.",
+    "checks": [
+      ["Mount", "Read the loader’s mount type and measure the cutting edge where a clamp would sit."],
+      ["Load", "Check pallet openings and fork spread. Use the loader manual to confirm capacity for your setup."]
+    ],
+    "products": ["PPG_33GFGFNF", "PHO_132NA5B5", "PHO_0XQCGLKF", "PPG_33GF4Q7T", "PPG_35RPMWYW"],
+    "guides": ["loader-attachments-fit-and-buy", "clear-brush-without-a-dump-trailer"]
+  },
+  {
+    "id": "prune-clear",
+    "label": "Prune & clear",
+    "title": "Are you cutting branches or clearing the pile?",
+    "answer": "Choose the cutter by reach and cutting capacity. Once the branches are down, compare debris forks for loose brush and a compatible grapple for a tangled pile.",
+    "checks": [
+      ["Reach", "Check the actual work position and surrounding clearance. For limbs over structures or near lines, use the guidance in the linked field guides."],
+      ["Access", "Measure the narrowest gate and the width of the mounted setup, including the attachment."]
+    ],
+    "products": ["PPG_348QGGLV", "PPG_34EU7HCM", "PAU_0HLGU4QH", "PPG_34FXAW35", "PLS_3387XU9G", "PPG_345LAOSQ", "PPG_33GFPE2J", "PHO_155TBLQL", "PPG_348Q6IV9", "PPG_34EUF7HC"],
+    "guides": ["pruning-cuts-and-tree-health", "clear-brush-without-a-dump-trailer"]
+  },
+  {
+    "id": "stumps-grade",
+    "label": "Stumps & grading",
+    "title": "Break up the soil or finish the surface?",
+    "answer": "Treat stump removal as a separate job. For the soil around it, compare tooth bars by bucket fit. After backfilling, compare a rear blade and a drag harrow for surface work.",
+    "checks": [
+      ["Bucket", "Measure the opening and cutting-edge thickness where the tooth bar mounts."],
+      ["Finish", "Check the grading blade’s hitch class or the harrow’s tow connection before comparing working width."]
+    ],
+    "products": ["PHO_15L8ZVW9", "PHO_119VZ8VK", "PHO_15EYKU5K", "PHO_15L84NOT"],
+    "guides": ["from-stump-to-grade", "loader-attachments-fit-and-buy"]
+  },
+  {
+    "id": "logs-milling",
+    "label": "Logs & milling",
+    "title": "Grip it, turn it or lift one end?",
+    "answer": "Tongs grip a log for separate moving equipment. A cant hook turns it and a timberjack raises one end. If you’re milling, check rail travel separately.",
+    "checks": [
+      ["Diameter", "Measure where the tool will grip. A tong’s published opening and its listed log diameter are different measurements."],
+      ["Limits", "Compare static and dynamic ratings separately. For a mill, check usable rail travel against the cut length."]
+    ],
+    "products": ["PHO_0ZJ3Q0XK", "PHO_0ZJ84PP4", "PPG_35U7SY4E", "PHO_0ZJ3HK1R", "PHO_12AI01SC"],
+    "guides": ["loading-logs-and-hand-tools", "logs-to-lumber-mill-buck-and-dry"]
+  },
+  {
+    "id": "split-store",
+    "label": "Split & store",
+    "title": "Will the largest round fit the splitter?",
+    "answer": "Measure the round in both directions. The manual models below list openings of 18 or 18.7 inches long by 8 inches in diameter. Then decide whether you need a cradle or another loading setup.",
+    "checks": [
+      ["Length and diameter", "Compare both measurements with the exact model’s published limits."],
+      ["Loading and storage", "Check how the round gets onto the beam. Use the firewood guide for stacking and season-end storage."]
+    ],
+    "products": ["PHO_33VU45B3", "PTH_33PCIC5K", "PHO_33VUEB66", "PTH_33PCZPEJ"],
+    "guides": ["choosing-a-log-splitter", "after-the-last-split"]
+  }
+]

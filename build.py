@@ -519,8 +519,11 @@ BUYING_OPTIONS = {
     "PPG_33GF4Q7T": ("prep-forks-60", "Pick up pallets with a wider fork spread", "Clamp-on · listed spread 24.5–40.5″", "Check the spread and the space you have for 60″ forks."),
     "PHO_132NA5B5": ("prep-quick-tach", "Use a loader-mounted fork frame", "Quick-tach mount · 48″ forks", "Match the loader’s mount to this frame before comparing ratings."),
     "PHO_0XQCGLKF": ("prep-bucket-protector", "Protect the bucket cutting edge", "Fits cutting edges up to 3″ thick", "Measure the cutting-edge thickness where each protector will attach."),
+    "PPG_35RPMWYW": ("prep-bucket-protector-hook", "Compare a kit with a bucket hook", "Two edge protectors and a hook · edges under 2″", "Measure the edge at the mounting point. Check the listing for the included hardware."),
     "PPG_348QGGLV": ("prune-pole-saw", "Reach higher branches from a suitable position", "12″ bar · listed reach up to 16 ft", "Check the actual working position and the clearance around the limb."),
+    "PPG_348Q6IV9": ("prune-pole-saw-43", "Compare another gas pole saw", "43cc gas · 12″ bar", "Compare assembled weight and listed reach for the work position."),
     "PPG_34EU7HCM": ("prune-hedge-tool", "Trim hedges and switch to a pole-saw head", "43cc multi-tool · hedge and pole-saw heads", "Check that the included heads match both jobs you plan to do."),
+    "PPG_34EUF7HC": ("prune-hedge-24", "Compare a dedicated hedge trimmer", "26cc gas · 24″ blade", "Check the listed cutting capacity for the stems you need to trim."),
     "PPG_34FXAW35": ("prune-hand-shears", "Make small, close hand cuts", "8″ bypass pruners · two-pack", "The 8″ figure describes the tool. Check the listed cutting capacity for your stems."),
     "PPG_345LAOSQ": ("prune-ground-saw", "Compare a larger gas saw for ground work", "20″ bar · 52cc gas", "Compare bar length, saw weight and the cut you need to make."),
     "PLS_3387XU9G": ("prune-cordless-saw", "Cut smaller branches with a cordless saw", "6″ and 8″ bars · two listed batteries", "Check the bar and battery setup in the listing for the model you select."),
@@ -528,6 +531,7 @@ BUYING_OPTIONS = {
     "PPG_33GFPE2J": ("clear-forks-58", "58″ attachment for loose brush", "Clamp-on · confirm bucket fit for this model", "The 58″ figure is attachment width. Confirm the bucket dimensions with the listing."),
     "PHO_155TBLQL": ("clear-grapple-48", "Tangled brush and loose root balls", "Skid-steer quick attach (SSQA) and auxiliary hydraulics", "The listing gives two attachment weights. Confirm the weight before matching it to your loader."),
     "PHO_15L8ZVW9": ("stumps-tooth-bar-48", "Add teeth to a narrower bucket", "48″ bar · cutting edges up to ½″", "Check inside bucket width and cutting-edge thickness."),
+    "PHO_15L84NOT": ("stumps-tooth-bar-60", "Compare a wider tooth bar", "60″ model · bolt-on design", "Confirm the compatible inside bucket width and edge thickness before ordering."),
     "PHO_15L82IMF": ("stumps-tooth-bar-72", "Confirm fit before buying", "Bucket fit unconfirmed", "The 72″ title and bucket-width description differ. Ask GARVEE to confirm both bucket width and cutting-edge thickness."),
     "PHO_119VZ8VK": ("stumps-rear-blade", "Level or crown a gravel driveway", "52″ rear blade · Cat 0 / Cat 1 three-point hitch", "Check hitch class and the grading width you need."),
     "PHO_15EYKU5K": ("stumps-harrow", "Finish loose gravel or soil", "4 ft working width · towed harrow", "Confirm the tow connection and available turning space."),
@@ -1591,6 +1595,336 @@ for g in BLOG_GROUPS:
         raise SystemExit("Unresolved in article " + g["slug"] + ": " + repr(left))
     (BLOG_DIR / (g["slug"] + ".html")).write_text(text, encoding="utf-8")
 print("built", len(BLOG_GROUPS), "merged field guides in blog/")
+
+# Independent five-step layout built from the existing catalog and field guides.
+def five_step_image(ref):
+    if ref in GUIDE_BY_SLUG:
+        return GUIDE_BY_SLUG[ref]["cover"]
+    product = CATALOG[ref]
+    return {
+        "src": product["image"], "kind": "product",
+        "alt": product["name"], "credit_html": "GARVEE product photo.",
+    }
+
+
+def five_step_img(cover, *, decorative=False):
+    kind = ' class="product-photo"' if cover["kind"] == "product" else ""
+    alt = "" if decorative else cover["alt"]
+    loading = "" if decorative else ' loading="lazy"'
+    return '<img' + kind + loading + ' src="' + esc(cover["src"]) + '" alt="' + esc(alt) + '">'
+
+
+def five_step_product(code, name, *, shortlist=False):
+    product = CATALOG[code]
+    _, _, spec, _ = BUYING_OPTIONS[code]
+    url = esc(product["url"])
+    action = "View product" if product.get("available") is True else "Check availability"
+    save = ('<button type="button" class="save-button" data-save="' + esc(code)
+            + '" aria-pressed="false">Save to shortlist</button>') if shortlist else ''
+    return (
+        '<article class="product" data-sku="' + esc(code) + '">'
+        '<a class="product-media" href="' + url + '" aria-label="View ' + esc(name) + '">'
+        '<img src="' + esc(product["image"]) + '" width="420" height="420" loading="lazy" alt=""></a>'
+        '<div class="product-copy">'
+        '<p class="product-name">' + esc(name) + '</p>'
+        '<p class="product-spec">' + esc(spec) + '</p>'
+        '<div class="product-bottom"><p class="product-price">' + usd(product["priceCents"]) + '</p>'
+        '<a class="product-action" href="' + url + '" aria-label="' + action + ': ' + esc(name) + '">'
+        + action + ' <span aria-hidden="true">→</span></a></div>' + save + '</div></article>'
+    )
+
+
+def guide_product_names():
+    names = {code: product["name"] for code, product in CATALOG.items()}
+    names.update({code: name for stage in STAGES for code, name, _, _ in stage["picks"]})
+    return names
+
+
+def scene_sku_note(scene):
+    if "skuNote" not in scene:
+        return ""
+    label, note = scene["skuNote"]
+    return '<div class="sku-note"><strong>' + esc(label) + '</strong><p>' + esc(note) + '</p></div>'
+
+
+def five_step_scene(scene, names):
+    codes = scene["products"]
+    media = five_step_image(scene["image"])
+    figure = ""
+    if all(CATALOG[code]["image"] != media["src"] for code in codes):
+        credit = media["credit_html"]
+        caption = '<figcaption>' + credit + '</figcaption>' if '<a ' in credit else ''
+        figure = '<figure class="scene-image">' + five_step_img(media) + caption + '</figure>'
+
+    cards = "\n".join(five_step_product(code, names[code]) for code in codes)
+    products = '<div class="products" aria-label="Tools to compare">\n' + cards + '\n</div>' if cards else ""
+    notes = scene["checks"] + [[names[code], BUYING_OPTIONS[code][3]] for code in codes]
+    checks = "\n".join(
+        '<div><dt>' + esc(label) + '</dt><dd>' + esc(text) + '</dd></div>'
+        for label, text in notes
+    )
+    related = "\n".join(
+        '<a href="' + esc(guide_url(GUIDE_BY_SLUG[slug])) + '">'
+        + esc(GUIDE_BY_SLUG[slug]["searchTitle"]) + ' <span aria-hidden="true">↗</span></a>'
+        for slug in scene["guides"]
+    )
+    if scene.get("relatedStep"):
+        related += '\n<a href="#step-' + esc(scene["relatedStep"]) + '">Review loader and attachment fit <span aria-hidden="true">→</span></a>'
+    return (
+        '<article class="scene">\n'
+        '<div class="scene-header' + (' has-photo' if figure else '') + '">'
+        '<div class="scene-copy">' + ('<h4>' + esc(scene["title"]) + '</h4>' if scene.get("title") else '')
+        + '<p class="scene-intro">' + esc(scene["description"]) + '</p>'
+        '<details class="fit-details"><summary>What to check</summary>\n'
+        '<dl class="scene-checks">\n' + checks + '\n</dl></details></div>'
+        + figure + '</div>\n' + products + scene_sku_note(scene) + '\n'
+        '<nav class="scene-guides" aria-label="Related field guides">\n' + related + '\n</nav>\n</article>'
+    )
+
+
+def build_five_step_guide():
+    steps = json.loads((CONTENT / "five-step-guide.json").read_text(encoding="utf-8"))
+    names = guide_product_names()
+    step_cards = []
+    panels = []
+    for number, step in enumerate(steps, 1):
+        anchor = "step-" + esc(step["id"])
+        label = str(number) + ". " + esc(step["name"])
+        summary = '<p class="step-summary">' + esc(step["summary"]) + '</p>\n' if step.get("summary") else ''
+        step_cards.append(
+            '<a class="step-link" href="#' + anchor + '">'
+            + five_step_img(five_step_image(step["image"]), decorative=True)
+            + '<strong>' + label + '</strong></a>'
+        )
+        panels.append(
+            '<section class="step-panel" id="' + anchor + '" aria-labelledby="' + anchor + '-title">'
+            '<h3 id="' + anchor + '-title">' + label + '</h3>\n'
+            + summary
+            + "\n".join(five_step_scene(scene, names) for scene in step["scenes"]) + '\n</section>'
+        )
+
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Woodland clearing buying guide",
+        "numberOfItems": len(steps),
+        "itemListElement": [
+            {"@type": "ListItem", "position": n, "name": step["name"], "url": "#step-" + step["id"]}
+            for n, step in enumerate(steps, 1)
+        ],
+    }
+    template = (HERE / "template-five-step.html").read_text(encoding="utf-8")
+    html = (template.replace("__FIVE_SCHEMA__", ld_json(schema))
+            .replace("__CHECKED__", esc(CHECKED))
+            .replace("__STEP_CARDS__", "\n".join(step_cards))
+            .replace("__STEP_PANELS__", "\n\n".join(panels)))
+    (HERE / "guide-five-step.html").write_text(html, encoding="utf-8")
+    print("built guide-five-step.html")
+
+
+build_five_step_guide()
+
+def scenario_media_html(scene, *, heading="Scene media"):
+    media = scene["media"]
+    photo = media["photo"]
+    if photo.get("source"):
+        cover = five_step_image(photo["source"])
+        credit = cover["credit_html"]
+        caption = '<figcaption>' + credit + '</figcaption>' if '<a ' in credit else ''
+        visual = '<figure class="scenario-photo">' + five_step_img(cover) + caption + '</figure>'
+    else:
+        visual = ('<div class="media-needed"><strong>Photo needed</strong><p>'
+                  + esc(photo["needed"]) + '</p></div>')
+
+    video = media["video"]
+    if video.get("source"):
+        visual += ('<video class="scenario-video" controls preload="metadata" src="' + esc(video["source"]) + '">'
+                   '<a href="' + esc(video["source"]) + '">Open video</a></video>')
+    else:
+        visual += ('<div class="media-needed"><strong>Video needed</strong><p>'
+                   + esc(video["needed"]) + '</p></div>')
+    return (
+        '<section class="scenario-materials"><h4>' + esc(heading) + '</h4>'
+        '<div class="scenario-media-grid">' + visual + '</div></section>'
+    )
+
+
+def scenario_reading_html(keys):
+    links = []
+    for key in keys:
+        guide = GUIDE_BY_SLUG[key]
+        links.append(
+            '<a class="scenario-reading-card" href="' + esc(guide_url(guide)) + '">'
+            '<strong>' + esc(guide["searchTitle"]) + '</strong>'
+            '<span>' + esc(guide["dek"]) + '</span>'
+            '<span class="scenario-read-action">Read guide <span aria-hidden="true">→</span></span></a>'
+        )
+    return (
+        '<nav class="scenario-reading" aria-label="Related field guides">'
+        '<h4>Related field guides</h4><div class="scenario-reading-grid">'
+        + "\n".join(links) + '</div></nav>'
+    )
+
+
+def scenario_job_html(scene, scene_id, names):
+    codes = scene["products"]
+    options = "\n".join(five_step_product(code, names[code], shortlist=True) for code in codes)
+    cards = '<div class="products" aria-label="Tools to compare">\n' + options + '\n</div>' if options else ""
+    checks = scene["checks"] + [[names[code], BUYING_OPTIONS[code][3]] for code in codes]
+    checks_html = "\n".join(
+        '<div><dt>' + esc(label) + '</dt><dd>' + esc(value) + '</dd></div>'
+        for label, value in checks
+    )
+    return (
+        '<article class="job-scene" id="' + scene_id + '">'
+        + ('<h3>' + esc(scene["title"]) + '</h3>' if scene.get("title") else '')
+        + '<p>' + esc(scene["description"]) + '</p>'
+        '<details class="scene-specification"><summary>Check fit and limits</summary><dl>' + checks_html + '</dl></details>'
+        + cards + scene_sku_note(scene) + scenario_media_html(scene) + scenario_reading_html(scene["guides"]) + '</article>'
+    )
+
+
+def build_scenario_guide():
+    steps = json.loads((CONTENT / "five-step-guide.json").read_text(encoding="utf-8"))
+    names = guide_product_names()
+    rail = []
+    panels = []
+    items = []
+    for n, step in enumerate(steps, 1):
+        step_id = "job-" + esc(step["id"])
+        summary = '<p>' + esc(step["summary"]) + '</p>' if step.get("summary") else ''
+        scene_ids = [step_id + "-" + str(i) for i in range(1, len(step["scenes"]) + 1)]
+        next_id = "job-" + esc(steps[n]["id"]) + "-1" if n < len(steps) else "shortlist"
+        label = str(n) + ". " + esc(step["name"])
+        rail.append(
+            '<a class="scenario-step-link" href="#' + scene_ids[0] + '" data-step="' + step_id + '">'
+            + five_step_img(five_step_image(step["image"]), decorative=True) + '<span>' + label + '</span></a>'
+        )
+        scene_panels = "\n".join(
+            scenario_job_html(scene, scene_id, names)
+            for scene_id, scene in zip(scene_ids, step["scenes"])
+        )
+        next_label = "Next step" if n < len(steps) else "Review your shortlist"
+        panels.append(
+            '<section class="scenario-step" id="' + step_id + '" aria-labelledby="' + step_id + '-title">'
+            '<h2 id="' + step_id + '-title">' + label + '</h2>' + summary
+            + scene_panels
+            + '<div class="scenario-next"><a href="#guide">Back to steps</a><a href="#' + next_id + '">' + next_label
+            + ' <span aria-hidden="true">→</span></a></div></section>'
+        )
+        items.append({"@type": "ListItem", "position": n, "name": step["name"], "url": "#" + scene_ids[0]})
+
+    faq = "\n".join(
+        '<details><summary>' + esc(FAQ[i][0]) + '</summary><p>' + esc(FAQ[i][1]) + '</p></details>'
+        for i in (2, 1, 9)
+    )
+    schema = {"@context": "https://schema.org", "@type": "ItemList",
+              "name": "Woodland clearing by job", "numberOfItems": len(items), "itemListElement": items}
+    template = (HERE / "template-scenario-guide.html").read_text(encoding="utf-8")
+    html = (template.replace("__SCENARIO_SCHEMA__", ld_json(schema))
+            .replace("__SCENARIO_NAV__", "\n".join(rail))
+            .replace("__SCENARIO_PANELS__", "\n\n".join(panels))
+            .replace("__SCENARIO_FAQ__", faq)
+            .replace("__CHECKED__", esc(CHECKED)))
+    (HERE / "guide-scenario.html").write_text(html, encoding="utf-8")
+    print("built guide-scenario.html")
+
+
+build_scenario_guide()
+
+SHOP_CAUTION_CODES = {"PAU_0HLGU4QH", "PPG_33GFPE2J", "PHO_155TBLQL"}
+
+
+def shop_card_html(code, name):
+    product = CATALOG[code]
+    _, use, spec, check = BUYING_OPTIONS[code]
+    url = esc(product["url"])
+    caution = '<p class="shop-caution">' + esc(check) + '</p>' if code in SHOP_CAUTION_CODES else ""
+    action = "View product" if product.get("available") is True else "Check availability"
+    return (
+        '<article class="shop-card" data-sku="' + esc(code) + '">'
+        '<a class="shop-card-image" href="' + url + '" aria-label="View ' + esc(name) + '">'
+        '<img src="' + esc(product["image"]) + '" width="420" height="420" loading="lazy" alt=""></a>'
+        '<div class="shop-card-body"><h3>' + esc(name) + '</h3><p class="shop-use">' + esc(use) + '</p>'
+        '<p class="shop-spec">' + esc(spec) + '</p>' + caution
+        + '<div class="shop-card-end"><p class="shop-price">' + usd(product["priceCents"]) + '</p>'
+        '<a href="' + url + '" aria-label="' + action + ': ' + esc(name) + '">'
+        + action + ' <span aria-hidden="true">→</span></a></div></div></article>'
+    )
+
+
+def shop_grid_html(codes, names):
+    return ('<div class="shop-products" aria-label="Tools to compare">\n'
+            + "\n".join(shop_card_html(code, names[code]) for code in codes) + '\n</div>')
+
+
+def shop_panel_html(step, scenes, names):
+    codes = step["products"]
+    checks = "\n".join('<dt>' + esc(key) + '</dt><dd>' + esc(value) + '</dd>' for key, value in step["checks"])
+    products = shop_grid_html(codes[:3], names)
+    if len(codes) > 3:
+        products += (
+            '<details class="shop-disclosure shop-more"><summary>Compare ' + str(len(codes) - 3)
+            + ' more ' + ('option' if len(codes) == 4 else 'options') + '</summary>'
+            + shop_grid_html(codes[3:], names) + '</details>'
+        )
+    fits = "\n".join(
+        '<li><strong>' + esc(names[code]) + '</strong> ' + esc(BUYING_OPTIONS[code][3]) + '</li>'
+        for code in codes if code not in SHOP_CAUTION_CODES
+    )
+    reading = "\n".join(
+        '<a href="' + esc(guide_url(GUIDE_BY_SLUG[key])) + '">' + esc(GUIDE_BY_SLUG[key]["searchTitle"]) + '</a>'
+        for key in step["guides"]
+    )
+    media = "\n".join(
+        '<div class="shop-media-group">'
+        + scenario_media_html(scene, heading=scene["media"].get("title") or scene["title"])
+        + scene_sku_note(scene) + '</div>'
+        for scene in scenes
+    )
+    media_label = "Scene media and SKU notes" if any("skuNote" in scene for scene in scenes) else "Scene photos and video briefs"
+    anchor = "buy-" + esc(step["id"])
+    return (
+        '<section class="shop-stage" id="' + anchor + '" aria-labelledby="' + anchor + '-title">'
+        '<div class="shop-decision"><div><h2 id="' + anchor + '-title">' + esc(step["title"]) + '</h2>'
+        '<p>' + esc(step["answer"]) + '</p></div><dl class="shop-checks">' + checks + '</dl></div>\n'
+        + products + '\n'
+        '<details class="shop-disclosure"><summary>Fit notes by model</summary><ul class="shop-fit-list">'
+        + fits + '</ul></details>\n'
+        '<nav class="shop-reading" aria-label="Related field guides">' + reading + '</nav>\n'
+        '<details class="shop-disclosure"><summary>' + media_label + '</summary>' + media
+        + '</details></section>'
+    )
+
+
+def build_shop_guide():
+    steps = json.loads((CONTENT / "shop-guide.json").read_text(encoding="utf-8"))
+    scenes = {step["id"]: step["scenes"] for step in json.loads((CONTENT / "five-step-guide.json").read_text(encoding="utf-8"))}
+    names = guide_product_names()
+    nav = "\n".join(
+        '<a href="#buy-' + esc(step["id"]) + '"><span>' + str(n) + '</span>' + esc(step["label"]) + '</a>'
+        for n, step in enumerate(steps, 1)
+    )
+    panels = "\n\n".join(shop_panel_html(step, scenes[step["id"]], names) for step in steps)
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Woodland tool buying guide",
+        "numberOfItems": len(steps),
+        "itemListElement": [
+            {"@type": "ListItem", "position": n, "name": step["label"], "url": "#buy-" + step["id"]}
+            for n, step in enumerate(steps, 1)
+        ],
+    }
+    template = (HERE / "template-shop-guide.html").read_text(encoding="utf-8")
+    html = (template.replace("__SHOP_SCHEMA__", ld_json(schema))
+            .replace("__SHOP_NAV__", nav).replace("__SHOP_PANELS__", panels)
+            .replace("__CHECKED__", esc(CHECKED)))
+    (HERE / "guide-buying.html").write_text(html, encoding="utf-8")
+    print("built guide-buying.html")
+
+
+build_shop_guide()
 
 print(json.dumps({
     "stages": len(STAGES), "products": N_PRODUCTS, "families": N_FAMILIES,

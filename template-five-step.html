@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woodland Clearing Buying Guide in 5 Steps | GARVEE</title>
+<meta name="description" content="Choose equipment for five woodland jobs. Compare loader fit, pruning and clearing tools, grading attachments, log handling and firewood equipment.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Woodland Clearing Buying Guide in 5 Steps | GARVEE">
+<meta property="og:description" content="Match tools to your job, verify fit and read the relevant field guides.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/five-step-guide.css">
+<script type="application/ld+json">__FIVE_SCHEMA__</script>
+</head>
+<body>
+<a class="skip" href="#guide">Skip to the guide</a>
+<header class="store-header">
+  <div class="page header-inner">
+  <a class="brand" href="index.html">GARVEE</a>
+  <nav aria-label="Site navigation">
+    <a href="blog.html">Field guides</a>
+    <a href="products.html">Catalog</a>
+  </nav>
+  </div>
+</header>
+<main class="page">
+  <section class="frame hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">Clear the brush. Make more of every log.</h1>
+      <a class="primary-action" href="#guide">Find your step <span aria-hidden="true">↓</span></a>
+    </div>
+    <img class="hero-photo" src="assets/hero-logs.webp" width="1100" height="619" fetchpriority="high" alt="Cut logs stacked along a woodland edge">
+  </section>
+  <section class="frame guide" id="guide" aria-labelledby="guide-title">
+    <h2 id="guide-title">Woodland clearing in five steps</h2>
+    <nav class="step-rail" aria-label="Guide steps">
+__STEP_CARDS__
+    </nav>
+__STEP_PANELS__
+    <p class="catalog-note">Catalog prices as of __CHECKED__. See product pages for current prices.</p>
+  </section>
+</main>
+<footer class="page footer">
+  <a href="index.html#safety">Safety &amp; local rules</a>
+  <a href="blog.html">All field guides</a>
+  <a href="products.html">Browse products</a>
+</footer>
+<script>
+(() => {
+  const links = Array.from(document.querySelectorAll('.step-link'));
+  const steps = links.map(link => document.getElementById(link.hash.slice(1)));
+
+  function activate(index) {
+    steps.forEach((step, n) => {
+      step.hidden = n !== index;
+      if (n === index) links[n].setAttribute('aria-current', 'step');
+      else links[n].removeAttribute('aria-current');
+    });
+  }
+
+  function activateHash() {
+    const index = links.findIndex(link => link.hash === location.hash);
+    if (index < 0) return;
+    activate(index);
+    links[index].scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+
+  activate(0);
+  activateHash();
+
+  links.forEach((link, index) => link.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    activate(index);
+  }));
+
+  addEventListener('hashchange', activateHash);
+  addEventListener('popstate', () => {
+    if (!location.hash || location.hash === '#guide') activate(0);
+    else activateHash();
+  });
+})();
+</script>
+</body>
+</html>

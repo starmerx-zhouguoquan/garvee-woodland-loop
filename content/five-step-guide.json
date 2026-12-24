@@ -1,0 +1,526 @@
+[
+  {
+    "id": "prepare",
+    "name": "Prepare & fit",
+    "image": "clear-brush-without-a-dump-trailer",
+    "scenes": [
+      {
+        "description": "If you’re keeping the bucket on, check its cutting edge and the fork spread. If you’re using a fork frame, verify the loader’s quick-attach system.",
+        "products": [
+          "PPG_33GFGFNF",
+          "PHO_132NA5B5",
+          "PPG_33GF4Q7T"
+        ],
+        "image": "clear-brush-without-a-dump-trailer",
+        "guides": [
+          "loader-attachments-fit-and-buy",
+          "clear-brush-without-a-dump-trailer"
+        ],
+        "checks": [
+          [
+            "Mount",
+            "Read the loader model and mount type before comparing clamp-on forks with a quick-attach frame."
+          ],
+          [
+            "Dimensions",
+            "Measure the bucket’s cutting edge and the floor or pallet openings the forks need to reach."
+          ]
+        ],
+        "media": {
+          "title": "Fork mounting and measurement points",
+          "photo": {
+            "source": "clear-brush-without-a-dump-trailer",
+            "needed": "Close-up of the bucket edge and fork clamp, with the bucket width clearly marked."
+          },
+          "video": {
+            "needed": "Use a stationary loader to show where to measure the bucket edge, fork spread and quick-attach mount."
+          }
+        }
+      },
+      {
+        "title": "Protect the bucket edge",
+        "description": "If you’re scraping gravel or soil, check the cutting-edge thickness before choosing a protector.",
+        "products": [
+          "PHO_0XQCGLKF",
+          "PPG_35RPMWYW"
+        ],
+        "image": "PHO_0XQCGLKF",
+        "guides": [
+          "loader-attachments-fit-and-buy",
+          "from-stump-to-grade"
+        ],
+        "checks": [
+          [
+            "Bucket edge",
+            "Measure the cutting edge at the point where the protector would attach."
+          ],
+          [
+            "Job",
+            "Keep edge protection and adding digging teeth as two separate buying decisions."
+          ]
+        ],
+        "media": {
+          "photo": {
+            "needed": "Side-by-side photo of the two edge-guard options, showing each mounting point and where to measure edge thickness."
+          },
+          "video": {
+            "needed": "Show where to measure the bucket edge and how to compare that measurement with each kit’s published fit limit."
+          }
+        }
+      },
+      {
+        "title": "Decide whether to buy, rent or hire",
+        "description": "For a one-off clean-up, compare all three options against the equipment and access you already have.",
+        "checks": [
+          [
+            "Budget",
+            "Compare a purchase, a local rental quote and a contractor quote for the same scope."
+          ],
+          [
+            "Repeat use",
+            "Count the jobs you expect to do again and include attachment storage in the decision."
+          ]
+        ],
+        "products": [],
+        "image": "storm-cleanup-sort-and-stop",
+        "guides": [
+          "loader-attachments-fit-and-buy",
+          "storm-cleanup-sort-and-stop"
+        ],
+        "media": {
+          "photo": {
+            "needed": "Wide photo of a representative clean-up site showing the pile, gate and equipment access."
+          },
+          "video": {
+            "needed": "Walk through the site and show which details to include when requesting rental and contractor quotes."
+          }
+        },
+        "skuNote": [
+          "No SKU required",
+          "This step compares a purchase, a rental and a contractor quote for the same job."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prune-clear",
+    "name": "Prune & clear",
+    "image": "pruning-cuts-and-tree-health",
+    "scenes": [
+      {
+        "title": "Reach a higher limb",
+        "description": "Use the site and the work position to decide whether a pole tool is relevant. A listed reach is a tool specification.",
+        "checks": [
+          [
+            "Reach",
+            "Compare the listing’s working reach with the actual work position."
+          ],
+          [
+            "Access",
+            "Read the arborist and utility guidance if the limb is over a structure or near lines."
+          ]
+        ],
+        "products": [
+          "PPG_348QGGLV",
+          "PPG_348Q6IV9"
+        ],
+        "image": "pruning-cuts-and-tree-health",
+        "guides": [
+          "pruning-cuts-and-tree-health",
+          "power-lines-hedges-and-brush-disposal"
+        ],
+        "media": {
+          "photo": {
+            "source": "pruning-cuts-and-tree-health",
+            "needed": "Wide view showing the limb, work position and surrounding clearance."
+          },
+          "video": {
+            "needed": "Show how to document limb height and site constraints so a qualified arborist can assess access."
+          }
+        }
+      },
+      {
+        "title": "Trim a hedge or make small hand cuts",
+        "description": "Compare the hand tool for smaller stems with a hedge head for the fence line. Check the included heads before choosing a multi-tool.",
+        "checks": [
+          [
+            "Cut size",
+            "Use the listed cutting capacity when available. Tool length alone gives no stem capacity."
+          ],
+          [
+            "Clearance",
+            "Check the fence material and the space on each side before choosing a cutter."
+          ]
+        ],
+        "products": [
+          "PPG_34FXAW35",
+          "PPG_34EU7HCM",
+          "PPG_34EUF7HC"
+        ],
+        "image": "power-lines-hedges-and-brush-disposal",
+        "guides": [
+          "power-lines-hedges-and-brush-disposal",
+          "pruning-cuts-and-tree-health"
+        ],
+        "media": {
+          "photo": {
+            "needed": "Close-up of hedge stems and fence clearance beside the hand tool or hedge-trimmer head."
+          },
+          "video": {
+            "needed": "Show the two tool heads and how to read their listed cutting capacities."
+          }
+        }
+      },
+      {
+        "title": "Clear loose branches or tangled piles",
+        "description": "For loose brush, check clamp-on fork fit and gate clearance. For tangled brush, check the grapple’s mount, hydraulics and availability.",
+        "products": [
+          "PAU_0HLGU4QH",
+          "PPG_33GFPE2J",
+          "PHO_155TBLQL"
+        ],
+        "image": "clear-brush-without-a-dump-trailer",
+        "guides": [
+          "clear-brush-without-a-dump-trailer",
+          "storm-cleanup-sort-and-stop"
+        ],
+        "checks": [
+          [
+            "Gate",
+            "Measure the narrowest opening and the full width of the mounted setup."
+          ],
+          [
+            "Compatibility",
+            "Confirm a conflicting bucket size or grapple weight with GARVEE before ordering."
+          ]
+        ],
+        "media": {
+          "photo": {
+            "source": "clear-brush-without-a-dump-trailer",
+            "needed": "Show loose brush and a separate tangled pile so the material difference is visible."
+          },
+          "video": {
+            "needed": "Show the full mounted width of the attachment and the narrowest point of the gate."
+          }
+        }
+      }
+    ],
+    "summary": "Choose the cutter for the branch and the attachment for the pile it leaves behind."
+  },
+  {
+    "id": "stumps-grade",
+    "name": "Stumps & grading",
+    "image": "from-stump-to-grade",
+    "scenes": [
+      {
+        "title": "Decide how to remove the stump",
+        "description": "Compare grinding, removal and hiring by the number of stumps and what you need to do with the ground afterward.",
+        "checks": [
+          [
+            "Finished area",
+            "Decide whether you need to leave the surface clear for seed, gravel or another use."
+          ],
+          [
+            "Before digging",
+            "Check the utility guidance in Safety & local rules before planning work that disturbs the ground."
+          ]
+        ],
+        "products": [],
+        "image": "from-stump-to-grade",
+        "guides": [
+          "from-stump-to-grade"
+        ],
+        "media": {
+          "photo": {
+            "needed": "Wide photo of a stump and the area to be restored, with space around the roots visible."
+          },
+          "video": {
+            "needed": "Show the stump location and the planned finished surface for a removal or grinding quote."
+          }
+        },
+        "skuNote": [
+          "SKU needed",
+          "Stump grinder or a dedicated stump-removal attachment. Confirm machine compatibility and working range before adding a model."
+        ]
+      },
+      {
+        "title": "Compare a tooth bar for soil work",
+        "description": "Decide how the stump will be removed first. If you also need a tooth bar for soil work, verify the bucket opening and cutting edge.",
+        "products": [
+          "PHO_15L8ZVW9",
+          "PHO_15L84NOT"
+        ],
+        "image": "PHO_15L8ZVW9",
+        "guides": [
+          "from-stump-to-grade",
+          "loader-attachments-fit-and-buy"
+        ],
+        "checks": [
+          [
+            "Inside width",
+            "Measure the bucket at the mounting area."
+          ],
+          [
+            "Cutting edge",
+            "Use the exact tooth-bar listing to confirm the edge-thickness limit."
+          ]
+        ],
+        "media": {
+          "photo": {
+            "needed": "Straight-on photo of the bucket opening and cutting edge, with both measurements visible."
+          },
+          "video": {
+            "needed": "Show where to measure inside bucket width and cutting-edge thickness for the tooth-bar listing."
+          }
+        }
+      },
+      {
+        "title": "Level the surface after removal",
+        "description": "For finish grading, compare a rear blade and drag harrow by hitch type and the width of the area you need to cover.",
+        "products": [
+          "PHO_119VZ8VK",
+          "PHO_15EYKU5K"
+        ],
+        "image": "from-stump-to-grade",
+        "guides": [
+          "from-stump-to-grade"
+        ],
+        "checks": [
+          [
+            "Mount",
+            "Confirm the blade’s hitch class or the harrow’s tow connection."
+          ],
+          [
+            "Working width",
+            "Measure the area and the space available for turns."
+          ]
+        ],
+        "media": {
+          "photo": {
+            "needed": "Show the rear blade and drag harrow from angles that make their different mounts visible."
+          },
+          "video": {
+            "needed": "Compare the rear-blade hitch and the harrow tow connection on stationary equipment."
+          }
+        }
+      }
+    ],
+    "summary": "Separate stump removal from the soil work and final grading that follow."
+  },
+  {
+    "id": "logs-milling",
+    "name": "Logs & milling",
+    "image": "loading-logs-and-hand-tools",
+    "scenes": [
+      {
+        "title": "Grip a log for moving",
+        "description": "Start with the route, the log diameter and the equipment doing the move. Compare tong sizes after those are known.",
+        "checks": [
+          [
+            "Opening and diameter",
+            "Read both fields in the listing. The opening is a separate measurement."
+          ],
+          [
+            "Listed ratings",
+            "Keep the static and dynamic ratings separate and check the rest of the setup in its own documentation."
+          ]
+        ],
+        "products": [
+          "PHO_0ZJ3Q0XK",
+          "PHO_0ZJ3HK1R"
+        ],
+        "image": "loading-logs-and-hand-tools",
+        "guides": [
+          "moving-logs-traction-and-tongs",
+          "loading-logs-and-hand-tools"
+        ],
+        "media": {
+          "photo": {
+            "needed": "Show the log diameter and the opening of the exact tong model as separate measurements."
+          },
+          "video": {
+            "needed": "Explain where to find the static and dynamic ratings in the product listing and show the listed opening."
+          }
+        }
+      },
+      {
+        "title": "Turn a log or raise one end",
+        "description": "A cant hook turns the log. A timberjack adds a foot to raise one end. Check which motion you need before comparing handles.",
+        "checks": [
+          [
+            "Log size",
+            "Measure the diameter where the head will grip."
+          ],
+          [
+            "Unknown limits",
+            "Ask the manufacturer about a weight or lift-height limit that the listing leaves out."
+          ]
+        ],
+        "products": [
+          "PHO_0ZJ84PP4",
+          "PPG_35U7SY4E"
+        ],
+        "image": "loading-logs-and-hand-tools",
+        "guides": [
+          "loading-logs-and-hand-tools",
+          "moving-logs-traction-and-tongs"
+        ],
+        "media": {
+          "photo": {
+            "source": "loading-logs-and-hand-tools",
+            "needed": "Show the heads of a cant hook and a timberjack side by side so the support foot is visible."
+          },
+          "video": {
+            "needed": "Compare the two tool heads and show which measurements to check in each product listing."
+          }
+        }
+      },
+      {
+        "title": "Check rail travel for a milling cut",
+        "description": "Compare usable cutting travel with the length of the log and the setup allowance in your mill’s instructions.",
+        "products": [
+          "PHO_12AI01SC"
+        ],
+        "image": "logs-to-lumber-mill-buck-and-dry",
+        "guides": [
+          "logs-to-lumber-mill-buck-and-dry",
+          "loading-logs-and-hand-tools"
+        ],
+        "checks": [
+          [
+            "Cut length",
+            "Measure the log end to end."
+          ],
+          [
+            "Usable travel",
+            "Check the mill maker’s setup allowance and carriage travel for that length."
+          ]
+        ],
+        "media": {
+          "photo": {
+            "needed": "Show a guide rail next to a marked log with the usable carriage travel indicated."
+          },
+          "video": {
+            "needed": "Show the difference between total rail length and usable carriage travel on the assembled setup."
+          }
+        },
+        "skuNote": [
+          "In-stock SKU needed",
+          "Rail guide with confirmed stock, total rail length and usable cutting travel. The 9 ft model shown is listed for availability checks."
+        ]
+      }
+    ],
+    "summary": "Pick the tool for gripping, turning or milling and check the dimensions for that job."
+  },
+  {
+    "id": "split-store",
+    "name": "Split, store & maintain",
+    "image": "choosing-a-log-splitter",
+    "scenes": [
+      {
+        "title": "Check whether your rounds fit a splitter",
+        "description": "Measure length and diameter separately. Use the exact model’s listed limits and check how the rounds will get onto the beam.",
+        "products": [
+          "PHO_33VU45B3",
+          "PTH_33PCIC5K",
+          "PHO_33VUEB66"
+        ],
+        "image": "choosing-a-log-splitter",
+        "guides": [
+          "choosing-a-log-splitter",
+          "big-rounds-and-knotty-wood"
+        ],
+        "checks": [
+          [
+            "Length and diameter",
+            "Measure the largest round in both directions. The largest documented opening in the linked manual comparison is 18.7″ long by 8″ across."
+          ],
+          [
+            "Loading",
+            "Check how the model accepts the round and whether its manual lists the loading feature you need."
+          ]
+        ],
+        "media": {
+          "photo": {
+            "source": "choosing-a-log-splitter",
+            "needed": "Show a log round with the end-to-end length and the widest diameter marked separately."
+          },
+          "video": {
+            "needed": "Demonstrate measuring both dimensions and finding the matching limits in the exact splitter listing."
+          }
+        },
+        "skuNote": [
+          "SKU needed for larger rounds",
+          "Splitter with published maximum log length and diameter beyond the limits of the manual models shown."
+        ]
+      },
+      {
+        "title": "Stack and dry the split wood",
+        "description": "Plan where the wood will go before splitting the next pile. The firewood guide covers the stack, airflow and what to check before burning.",
+        "checks": [
+          [
+            "Storage space",
+            "Choose a spot with room for the stack, access and airflow."
+          ],
+          [
+            "Moisture",
+            "Use the linked guide to check wood moisture before deciding it is ready."
+          ]
+        ],
+        "products": [],
+        "image": "after-the-last-split",
+        "guides": [
+          "after-the-last-split",
+          "choosing-a-log-splitter"
+        ],
+        "media": {
+          "photo": {
+            "source": "after-the-last-split",
+            "needed": "Show the base, top cover and open sides of a firewood stack."
+          },
+          "video": {
+            "needed": "Show how the stack is arranged and where the firewood guide recommends checking moisture."
+          }
+        },
+        "skuNote": [
+          "SKU needed",
+          "Outdoor firewood rack or ventilated stack cover. Confirm storage dimensions and fit before adding a model."
+        ]
+      },
+      {
+        "title": "Store the splitter and attachments",
+        "description": "Follow the model’s manual for clean-up and storage. Check the equipment you already have before replacing a tool or attachment.",
+        "checks": [
+          [
+            "Forks and steel",
+            "Check the surfaces and mounting hardware before putting the attachment away."
+          ],
+          [
+            "Service",
+            "Use the manufacturer’s service instructions for a splitter with a recurring problem."
+          ]
+        ],
+        "products": [],
+        "image": "after-the-last-split",
+        "guides": [
+          "after-the-last-split",
+          "big-rounds-and-knotty-wood"
+        ],
+        "relatedStep": "prepare",
+        "media": {
+          "photo": {
+            "needed": "Show a stored splitter and attachments, with the manual and service points identifiable."
+          },
+          "video": {
+            "needed": "Walk through the storage checklist in the exact model’s manual using stationary equipment."
+          }
+        },
+        "skuNote": [
+          "Model-specific SKU needed",
+          "If service calls for a replacement part, match it to the splitter model and the part number in its manual."
+        ]
+      }
+    ],
+    "summary": "Check the splitter opening, plan the stack and use the manual for storage and service."
+  }
+]

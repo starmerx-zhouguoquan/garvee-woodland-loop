@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Woodland Clearing by Job | GARVEE</title>
+<meta name="description" content="Find a woodland clearing job, compare tools and fit requirements, and build a shortlist from the GARVEE field guides.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/five-step-guide.css">
+<link rel="stylesheet" href="assets/scenario-guide.css">
+<script type="application/ld+json">__SCENARIO_SCHEMA__</script>
+</head>
+<body class="scenario-page">
+<a class="skip" href="#guide">Skip to the guide</a>
+<header class="store-header">
+  <div class="page header-inner">
+    <a class="brand" href="index.html">GARVEE</a>
+    <nav aria-label="Site navigation">
+      <a href="guide-versions.html">Compare versions</a>
+      <a href="products.html">Catalog</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+  <section class="scenario-hero" aria-labelledby="hero-title">
+    <h1 id="hero-title"><span>Clear the brush.</span> <span>Make more of every log.</span></h1>
+    <img src="assets/hero-logs.webp" width="1100" height="619" fetchpriority="high" alt="Cut logs stacked along a woodland edge">
+  </section>
+  <div class="scenario-layout" id="guide">
+    <aside class="scenario-rail">
+      <h2 id="rail-heading">Five steps</h2>
+      <nav aria-labelledby="rail-heading">
+__SCENARIO_NAV__
+      </nav>
+      <a class="shortlist-jump" href="#shortlist">My shortlist <span aria-live="polite" data-list-count>0</span></a>
+    </aside>
+    <div class="scenario-content">
+__SCENARIO_PANELS__
+      <section class="shortlist" id="shortlist" aria-labelledby="shortlist-heading">
+        <h2 id="shortlist-heading">My shortlist</h2>
+        <p id="shortlist-empty">Save tools from any step to review them here.</p>
+        <ul id="shortlist-items"></ul>
+        <p class="price-note">Prices shown are catalog figures as of __CHECKED__. See product pages for current prices and availability.</p>
+      </section>
+      <section class="scenario-faq" id="faq" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Common questions</h2>
+__SCENARIO_FAQ__
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="page footer">
+  <a href="guide-versions.html">Compare versions</a>
+  <a href="index.html#safety">Safety &amp; local rules</a>
+  <a href="blog.html">Field guides</a>
+</footer>
+<script>
+(() => {
+  const steps = [...document.querySelectorAll('.scenario-step')];
+  const allScenes = [...document.querySelectorAll('.job-scene')];
+  const railLinks = [...document.querySelectorAll('.scenario-step-link')];
+  const buttons = [...document.querySelectorAll('[data-save]')];
+  const items = document.querySelector('#shortlist-items');
+  const selected = new Set();
+  const products = new Map(buttons.map(button => [button.dataset.save, button.closest('.product')]));
+
+  function activate(hash) {
+    const scene = allScenes.find(node => '#' + node.id === hash);
+    if (!scene && hash) return;
+    const active = scene ?? allScenes[0];
+    const step = active.closest('.scenario-step');
+
+    steps.forEach(node => { node.hidden = node !== step; });
+    railLinks.forEach(link => {
+      if (link.dataset.step === step.id) link.setAttribute('aria-current', 'step');
+      else link.removeAttribute('aria-current');
+    });
+
+  }
+
+  function drawShortlist() {
+    document.querySelector('#shortlist-empty').hidden = selected.size > 0;
+    document.querySelectorAll('[data-list-count]').forEach(node => { node.textContent = selected.size; });
+    buttons.forEach(button => {
+      const saved = selected.has(button.dataset.save);
+      button.setAttribute('aria-pressed', String(saved));
+      button.textContent = saved ? 'Saved' : 'Save to shortlist';
+    });
+
+    items.replaceChildren(...Array.from(selected, code => {
+      const base = products.get(code);
+      const row = document.createElement('li');
+      const link = document.createElement('a');
+      const remove = document.createElement('button');
+      link.href = base.querySelector('.product-action').href;
+      link.textContent = base.querySelector('.product-name').textContent;
+      remove.type = 'button';
+      remove.dataset.remove = code;
+      remove.textContent = 'Remove';
+      remove.setAttribute('aria-label', 'Remove ' + link.textContent);
+      row.append(link, remove);
+      return row;
+    }));
+  }
+
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a');
+    if (link && link.origin === location.origin && link.pathname === location.pathname && allScenes.some(node => link.hash === '#' + node.id)) {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+      activate(link.hash);
+      document.getElementById(link.hash.slice(1)).closest('.scenario-step').scrollIntoView({ block: 'start' });
+      return;
+    }
+    const button = event.target.closest('button');
+    if (!button) return;
+    const code = button.dataset.save ?? button.dataset.remove;
+    if (!code || !products.has(code)) return;
+    if (selected.has(code)) selected.delete(code);
+    else selected.add(code);
+    drawShortlist();
+  });
+
+  activate('');
+  activate(location.hash);
+  addEventListener('hashchange', () => activate(location.hash));
+  addEventListener('popstate', () => activate(location.hash));
+  drawShortlist();
+})();
+</script>
+</body>
+</html>

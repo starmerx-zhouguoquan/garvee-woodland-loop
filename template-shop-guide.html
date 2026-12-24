@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Woodland Tool Buying Guide | GARVEE</title>
+<meta name="description" content="Compare tools for five woodland jobs, from loader attachments and brush clearing to grading, log handling and splitting. Check fit by model before buying.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/five-step-guide.css">
+<link rel="stylesheet" href="assets/shop-guide.css">
+<script type="application/ld+json">__SHOP_SCHEMA__</script>
+</head>
+<body class="shop-page">
+<a class="skip" href="#guide">Skip to the guide</a>
+<header class="store-header">
+  <div class="page header-inner">
+    <a class="brand" href="index.html">GARVEE</a>
+    <nav aria-label="Site navigation">
+      <a href="guide-versions.html">Compare versions</a>
+      <a href="products.html">Catalog</a>
+    </nav>
+  </div>
+</header>
+<main class="page">
+  <section class="shop-hero" aria-labelledby="hero-title">
+    <img src="assets/hero-logs.webp" width="1100" height="619" fetchpriority="high" alt="Cut logs stacked along a woodland edge">
+    <h1 id="hero-title">Woodland tool buying guide</h1>
+  </section>
+  <div class="shop-workspace" id="guide">
+    <nav class="shop-steps" aria-label="Woodland jobs">
+__SHOP_NAV__
+    </nav>
+__SHOP_PANELS__
+    <p class="shop-price-note">Catalog prices as of __CHECKED__. See product pages for current prices and availability.</p>
+  </div>
+</main>
+<footer class="page footer">
+  <a href="guide-versions.html">Compare versions</a>
+  <a href="blog.html">All field guides</a>
+  <a href="index.html#safety">Safety &amp; local rules</a>
+</footer>
+<script>
+(() => {
+  const links = Array.from(document.querySelectorAll('.shop-steps a'));
+  const panels = links.map(link => document.getElementById(link.hash.slice(1)));
+  const activate = () => {
+    const index = Math.max(0, links.findIndex(link => link.hash === location.hash));
+    panels.forEach((panel, n) => {
+      panel.hidden = n !== index;
+      if (n === index) links[n].setAttribute('aria-current', 'step');
+      else links[n].removeAttribute('aria-current');
+    });
+  };
+  activate();
+  addEventListener('hashchange', activate);
+  links.forEach(link => link.addEventListener('click', event => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    activate();
+  }));
+  addEventListener('popstate', activate);
+})();
+</script>
+</body>
+</html>
